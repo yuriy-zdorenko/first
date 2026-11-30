@@ -1,0 +1,51 @@
+<html>
+<head>
+    <title>Сенсорне зображення природи</title>
+    <meta charset="UTF-8">
+</head>
+
+<body bgcolor="#F0F8FF" text="#000080">
+
+<h1 align="center">Сенсорне зображення природи</h1>
+
+<map name="map5">
+
+    <area shape="circle"
+          coords="525,70,45"
+          href="#"
+          title="Сонце освітлює та зігріває землю">
+
+    <area shape="poly"
+          coords="0,245,150,70,300,245,410,110,640,245,0,245"
+          href="#"
+          title="Мальовничі гори">
+
+    <area shape="poly"
+          coords="310,245,370,245,540,360,150,360,310,245"
+          href="#"
+          title="Річка, яка протікає між горами">
+
+    <area shape="rect"
+          coords="0,245,150,360"
+          href="#"
+          title="Зелений луг">
+
+    <area shape="rect"
+          coords="540,245,640,360"
+          href="#"
+          title="Зелений луг">
+
+</map>
+
+<center>
+
+    <p>Наведіть курсор на різні частини зображення.</p>
+
+    <img src="image/landscape.png"
+         width="640" height="360"
+         border="2" usemap="#map5">
+
+</center>
+
+</body>
+</html>

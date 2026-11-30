@@ -1,0 +1,24 @@
+<html>
+<head>
+    <title>Використання сенсорних зображень</title>
+    <meta charset="UTF-8">
+</head>
+
+<body bgcolor="#F0F8FF" text="#000080">
+
+<h1 align="center">Використання сенсорних зображень</h1>
+
+<map name="map1">
+    <area shape="rect" coords="0,0,300,260"
+          href="Primerlab05_1.html"
+          title="Водоспад">
+</map>
+
+<center>
+    <img src="image/vodopad.jpeg"
+         width="300" height="260"
+         border="2" usemap="#map1">
+</center>
+
+</body>
+</html>

@@ -1,0 +1,78 @@
+<html>
+<head>
+    <title>Моя Батьківщина</title>
+    <meta charset="UTF-8">
+</head>
+
+<body bgcolor="#F0F8FF" text="#000080">
+
+<h1 align="center">Моя Батьківщина</h1>
+
+<p align="justify">
+    Моя Батьківщина — Україна. Це прекрасна країна
+    з багатою історією, культурою та мальовничою природою.
+    Одним із найкрасивіших міст України є Полтава,
+    яка відома своїми історичними пам'ятками.
+</p>
+
+<map name="map1">
+    <area shape="rect" coords="0,0,400,280"
+          href="#"
+          title="Біла альтанка — відома пам'ятка Полтави">
+</map>
+
+<map name="map2">
+    <area shape="rect" coords="0,0,400,280"
+          href="#"
+          title="Кругла площа — історичний центр Полтави">
+</map>
+
+<map name="map3">
+    <area shape="rect" coords="0,0,400,280"
+          href="#"
+          title="Софійський собор — історична пам'ятка Києва">
+</map>
+
+<center>
+
+    <h2>Біла альтанка</h2>
+
+    <img src="image/poltava1.jpg"
+         width="400" height="280"
+         border="2" usemap="#map1">
+
+    <p>Біла альтанка є одним із символів міста Полтави.</p>
+
+    <h2>Кругла площа</h2>
+
+    <img src="image/poltava2.jpg"
+         width="400" height="280"
+         border="2" usemap="#map2">
+
+    <p>Кругла площа розташована в центральній частині міста.</p>
+
+    <h2>Софійський собор</h2>
+
+    <img src="image/kyiv.jpg"
+         width="400" height="280"
+         border="2" usemap="#map3">
+
+    <p>Софійський собор є визначною пам'яткою України.</p>
+
+</center>
+
+<hr>
+
+<p align="center">
+    <a href="KovtunLab01-9.htm">Домашня сторінка</a>
+    |
+    <a href="KovtunLab05-3.htm">Мої гіперпосилання</a>
+</p>
+
+<p align="right">
+    Студент групи 303 ТН<br>
+    Ковтун А.О.
+</p>
+
+</body>
+</html>
