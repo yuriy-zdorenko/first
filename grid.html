@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Адаптивна сторінка - Grid</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+        }
+
+        .wrapper {
+            width: 100%;
+            height: 100vh;
+            padding: 3px;
+
+            display: grid;
+            grid-template-columns: 20% 20% 40% 20%;
+            grid-template-rows: 30% 15% 30% 15%;
+        }
+
+        .block {
+            border: 1px solid white;
+        }
+
+        .top {
+            background: #5b9bd5;
+            grid-column: 1 / 4;
+            grid-row: 1;
+        }
+
+        .right {
+            background: #77868b;
+            grid-column: 4;
+            grid-row: 1 / 4;
+        }
+
+        .left {
+            background: #58c7ca;
+            grid-column: 1;
+            grid-row: 2;
+        }
+
+        .center {
+            background: #e46b6f;
+            grid-column: 2;
+            grid-row: 2;
+        }
+
+        .green {
+            background: #37a979;
+            grid-column: 1 / 3;
+            grid-row: 3;
+        }
+
+        .yellow {
+            background: #ffc000;
+            grid-column: 3;
+            grid-row: 2 / 4;
+        }
+
+        .bottom {
+            background: #c65911;
+            grid-column: 1 / 5;
+            grid-row: 4;
+        }
+
+        @media (max-width: 499px) {
+            .wrapper {
+                grid-template-columns: 1fr;
+                grid-template-rows: repeat(7, 1fr);
+            }
+
+            .block {
+                grid-column: 1 !important;
+                grid-row: auto !important;
+            }
+        }
+
+        @media (min-width: 500px) and (max-width: 749px) {
+            .wrapper {
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: repeat(4, 1fr);
+            }
+
+            .top {
+                grid-column: 1 / 3;
+            }
+
+            .right {
+                grid-column: 1 / 3;
+                grid-row: 2;
+            }
+
+            .left {
+                grid-column: 1;
+                grid-row: 3;
+            }
+
+            .center {
+                grid-column: 2;
+                grid-row: 3;
+            }
+
+            .green {
+                grid-column: 1;
+                grid-row: 4;
+            }
+
+            .yellow {
+                grid-column: 2;
+                grid-row: 4;
+            }
+
+            .bottom {
+                grid-column: 1 / 3;
+                grid-row: 5;
+            }
+        }
+
+        @media (min-width: 750px) and (max-width: 949px) {
+            .wrapper {
+                grid-template-columns: 25% 25% 25% 25%;
+                grid-template-rows: 30% 15% 30% 15%;
+            }
+
+            .top {
+                grid-column: 1 / 4;
+            }
+
+            .right {
+                grid-column: 4;
+                grid-row: 1 / 4;
+            }
+
+            .left {
+                grid-column: 1;
+            }
+
+            .center {
+                grid-column: 2;
+            }
+
+            .green {
+                grid-column: 1 / 3;
+            }
+
+            .yellow {
+                grid-column: 3;
+            }
+
+            .bottom {
+                grid-column: 1 / 5;
+            }
+        }
+
+        @media (min-width: 950px) {
+            .wrapper {
+                grid-template-columns: 20% 20% 40% 20%;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .wrapper {
+                padding: 3px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <div class="block top"></div>
+    <div class="block right"></div>
+
+    <div class="block left"></div>
+    <div class="block center"></div>
+
+    <div class="block green"></div>
+    <div class="block yellow"></div>
+
+    <div class="block bottom"></div>
+
+</div>
+
+</body>
+</html>
