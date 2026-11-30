@@ -1,0 +1,95 @@
+<html>
+<head>
+    <title>Мої друзі та одногрупники</title>
+    <meta charset="UTF-8">
+</head>
+
+<body bgcolor="#F0F8FF" text="#000080">
+
+<h1 align="center">Мої друзі та одногрупники</h1>
+
+<p align="justify">
+    Я навчаюся у групі 303 ТН. Під час навчання
+    я познайомився з багатьма цікавими людьми.
+    Разом ми виконуємо лабораторні роботи,
+    вивчаємо програмування та допомагаємо
+    один одному у навчанні.
+</p>
+
+<map name="friend1">
+    <area shape="rect" coords="0,0,200,250"
+          href="#info1"
+          title="Перший одногрупник">
+</map>
+
+<map name="friend2">
+    <area shape="rect" coords="0,0,200,250"
+          href="#info2"
+          title="Другий одногрупник">
+</map>
+
+<map name="friend3">
+    <area shape="rect" coords="0,0,200,250"
+          href="#info3"
+          title="Третій одногрупник">
+</map>
+
+<center>
+
+<table border="0" cellpadding="15">
+
+<tr>
+
+    <td align="center">
+        <img src="image/friend1.jpg"
+             width="200" height="250"
+             border="2" usemap="#friend1">
+        <p>Ім'я першого друга</p>
+    </td>
+
+    <td align="center">
+        <img src="image/friend2.jpg"
+             width="200" height="250"
+             border="2" usemap="#friend2">
+        <p>Ім'я другого друга</p>
+    </td>
+
+    <td align="center">
+        <img src="image/friend3.jpg"
+             width="200" height="250"
+             border="2" usemap="#friend3">
+        <p>Ім'я третього друга</p>
+    </td>
+
+</tr>
+
+</table>
+
+</center>
+
+<hr>
+
+<h2 id="info1">Перший одногрупник</h2>
+<p>Студент групи 303 ТН. .</p>
+
+<h2 id="info2">Другий одногрупник</h2>
+<p>Студент групи 303 ТН. .</p>
+
+<h2 id="info3">Третій одногрупник</h2>
+<p>Студент групи 303 ТН. .</p>
+
+<hr>
+
+<p align="center">
+    <a href="KovtunLab01-9.htm">Домашня сторінка</a>
+    |
+    <a href="KovtunLab06-4.htm">Навігаційна карта</a>
+</p>
+
+<p align="right">
+    Студент групи 303 ТН<br>
+    Ковтун А.О.
+</p>
+
+</body>
+</html>
