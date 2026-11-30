@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Ковтун А. О.">
+    <meta name="description" content="Лабораторна робота №4 — горизонтальні рядки, що біжать">
+    <title>Горизонтальні рядки — Ковтун А. О.</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; background: #f4f4f4; }
+        h1   { text-align: center; padding: 10px; }
+        .strip { height: 60px; line-height: 60px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+
+<h1>Завдання 4.1 — горизонтальні рядки (Ковтун А. О.)</h1>
+
+<!-- 1. Коливається з боку в бік -->
+<div class="strip" style="background:#ffdab9;">
+    <marquee behavior="alternate" direction="left"
+             scrollamount="6" scrolldelay="30" height="60">
+        <font color="#8b0000" face="Verdana" size="4">
+            <b>1. Рядок коливається з боку в бік (behavior="alternate")</b>
+        </font>
+    </marquee>
+</div>
+
+<!-- 2. Справа наліво та з'являється знову -->
+<div class="strip" style="background:#add8e6;">
+    <marquee behavior="scroll" direction="left"
+             scrollamount="8" scrolldelay="20" height="60">
+        <font color="#00008b" face="Tahoma" size="4">
+            <i>2. Текст пробігає справа наліво та з'являється знову (behavior="scroll")</i>
+        </font>
+    </marquee>
+</div>
+
+<!-- 3. Зліва направо та зупиняється -->
+<div class="strip" style="background:#98fb98;">
+    <marquee behavior="slide" direction="right"
+             scrollamount="10" scrolldelay="25" height="60">
+        <font color="#006400" face="Georgia" size="4">
+            <b>3. Текст пробігає зліва направо та зупиняється (behavior="slide")</b>
+        </font>
+    </marquee>
+</div>
+
+<!-- 4а. Різні режими запізнення — швидкий -->
+<div class="strip" style="background:#fffacd;">
+    <marquee behavior="scroll" direction="left"
+             scrollamount="4" scrolldelay="10" height="60">
+        <font color="#b8860b" face="Courier New" size="4">
+            4а. Швидкий рядок (scrolldelay="10", scrollamount="4")
+        </font>
+    </marquee>
+</div>
+
+<!-- 4б. Різні режими запізнення — повільний -->
+<div class="strip" style="background:#e6e6fa;">
+    <marquee behavior="scroll" direction="left"
+             scrollamount="4" scrolldelay="150" height="60">
+        <font color="#4b0082" face="Courier New" size="4">
+            4б. Повільний рядок (scrolldelay="150", scrollamount="4")
+        </font>
+    </marquee>
+</div>
+
+</body>
+</html>
