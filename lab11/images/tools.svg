@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430">
+<rect width="1100" height="430" rx="28" fill="#edf1ff"/>
+<g font-family="Arial" font-weight="bold" text-anchor="middle"><rect x="90" y="75" width="210" height="250" rx="28" fill="#4357a5"/><text x="195" y="220" font-size="72" fill="white">F</text><text x="195" y="275" font-size="25" fill="white">Figma</text>
+<rect x="445" y="75" width="210" height="250" rx="28" fill="#7d62bd"/><text x="550" y="220" font-size="72" fill="white">Ps</text><text x="550" y="275" font-size="25" fill="white">Photoshop</text>
+<rect x="800" y="75" width="210" height="250" rx="28" fill="#e18a54"/><text x="905" y="220" font-size="72" fill="white">&lt;/&gt;</text><text x="905" y="275" font-size="25" fill="white">HTML / CSS</text></g>
+</svg>
