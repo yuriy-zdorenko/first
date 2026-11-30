@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №7 — Замовлення товару</title>
+</head>
+<body>
+    <h2>Завдання 4. Форма для заповнення замовлення на товар</h2>
+
+    <form action="BazhanLab07-response.htm" method="get" target="_blank">
+        <p>
+            Номер банківського рахунку:
+            <input type="text" name="bank_account" size="35">
+        </p>
+
+        <p>
+            Особистий номер користувача:
+            <input type="text" name="personal_number" size="35">
+        </p>
+
+        <p>Список товарів (можна вибрати один або декілька):</p>
+    <input type="checkbox" name="tovar" value="yes"> Товар 1
+    <br>
+    <input type="checkbox" name="ещмфк" value="yes"> Товар 2
+    <br>
+    <input type="checkbox" name="ещмфк" value="yes"> Товар 3
+    <br>
+    <input type="checkbox" name="ещмфк" value="yes"> Товар 4
+
+        <p>Коментарі користувача:</p>
+        <textarea name="comments" rows="6" cols="60" wrap="virtual"></textarea>
+
+        <p>Вид оплати:</p>
+        <input type="radio" name="payment" value="cash"> Готівковий розрахунок
+        <br>
+        <input type="radio" name="payment" value="cashless"> Безготівковий розрахунок
+
+        <p>Додаткова інформація, яку бажаєте одержати:</p>
+        <input type="checkbox" name="balance" value="yes"> Дані про залишки на рахунку
+        <br>
+        <input type="checkbox" name="payments" value="yes"> Список останніх виплат по рахунку
+
+        <p>
+            <input type="reset" value="Очистити форму">
+            <input type="submit" value="Відправити замовлення">
+        </p>
+    </form>
+</body>
+</html>

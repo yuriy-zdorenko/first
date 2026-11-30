@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №7 — Завдання 2</title>
+</head>
+<body>
+    <h2>Завдання 2. Форма з використанням елементів HTML</h2>
+
+    <form action="BazhanLab07-response.htm" method="get" target="_blank">
+        <p>
+            Текстове поле:
+            <input type="text" name="text" value="" size="30">
+        </p>
+
+        <p>
+            Поле пароля:
+            <input type="password" name="password" size="30" maxlength="40">
+        </p>
+
+        <p>
+            Текстова область:
+            <br>
+            <textarea name="message" cols="50" rows="5" wrap="virtual"></textarea>
+        </p>
+
+        <p>
+            Список:
+            <select name="week" size="1">
+                <option value="1">Понеділок</option>
+                <option value="2">Вівторок</option>
+                <option value="3">Середа</option>
+                <option value="4">Четвер</option>
+                <option value="5">П'ятниця</option>
+                <option value="6">Субота</option>
+                <option value="7">Неділя</option>
+            </select>
+        </p>
+
+        <p>
+            Прапорці — навички:
+            <br>
+            <input type="checkbox" name="skill_html" value="HTML" checked> HTML
+            <br>
+            <input type="checkbox" name="skill_js" value="JavaScript"> JavaScript
+            <br>
+            <input type="checkbox" name="skill_perl" value="Perl"> Perl
+            <br>
+            <input type="checkbox" name="skill_xml" value="XML"> XML
+            <br>
+            <input type="checkbox" name="skill_flash" value="FLASH"> FLASH
+        </p>
+
+        <p>
+            Радіокнопки — стать:
+            <br>
+            <input type="radio" name="pol" value="male"> Чоловіча
+            <br>
+            <input type="radio" name="pol" value="female"> Жіноча
+        </p>
+
+        <p>
+            Вибрати файл:
+            <input type="file" name="friend" size="50">
+        </p>
+
+        <p>
+            <input type="button" value="Показати сьогоднішнє число" onclick="alert(Date());">
+        </p>
+
+        <p>
+            <input type="reset" value="Очистити форму">
+            <input type="submit" value="Відправити дані">
+        </p>
+    </form>
+</body>
+</html>
