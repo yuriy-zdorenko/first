@@ -1,0 +1,172 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    padding: 3px;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.wrapper {
+    width: 100%;
+    min-height: calc(100vh - 6px);
+}
+
+.block {
+    margin: 3px;
+    padding: 22px 12px;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    text-align: center;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.header {
+    min-height: 100px;
+    background-color: #e63946;
+}
+
+.menu {
+    background-color: #7048a8;
+}
+
+.content {
+    min-height: 230px;
+    background-color: #168aad;
+}
+
+.sidebar {
+    min-height: 230px;
+    background-color: #2a9d8f;
+}
+
+.extra {
+    background-color: #ffb703;
+    color: #30264a;
+}
+
+.footer {
+    min-height: 85px;
+    background-color: #343a40;
+}
+
+
+@media (max-width: 499px) {
+    .block {
+        width: calc(100% - 6px);
+    }
+}
+
+@media (min-width: 500px) {
+    .block {
+        padding: 24px 14px;
+    }
+}
+
+
+@media (min-width: 750px) {
+    .block {
+        font-size: 20px;
+    }
+}
+
+
+@media (min-width: 950px) {
+    .wrapper {
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+}
+
+@media (min-width: 1200px) {
+    .block {
+        padding: 28px 18px;
+    }
+}
+
+
+.wrapper {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "header"
+        "menu"
+        "content"
+        "sidebar"
+        "extra"
+        "footer";
+}
+
+.header {
+    grid-area: header;
+}
+
+.menu {
+    grid-area: menu;
+}
+
+.content {
+    grid-area: content;
+}
+
+.sidebar {
+    grid-area: sidebar;
+}
+
+.extra {
+    grid-area: extra;
+}
+
+.footer {
+    grid-area: footer;
+}
+
+@media (min-width: 500px) {
+    .wrapper {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "header header"
+            "menu menu"
+            "content content"
+            "sidebar sidebar"
+            "extra extra"
+            "footer footer";
+    }
+}
+
+@media (min-width: 750px) {
+    .wrapper {
+        grid-template-columns: 1fr 2fr;
+        grid-template-areas:
+            "header header"
+            "menu content"
+            "sidebar sidebar"
+            "extra extra"
+            "footer footer";
+    }
+}
+
+@media (min-width: 950px) {
+    .wrapper {
+        grid-template-columns: 20% 55% 25%;
+        grid-template-areas:
+            "header header header"
+            "menu content sidebar"
+            "extra extra extra"
+            "footer footer footer";
+    }
+}
+
+@media (min-width: 1200px) {
+    .wrapper {
+        grid-template-columns: 20% 55% 25%;
+    }
+}

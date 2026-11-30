@@ -1,0 +1,172 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    padding: 3px;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.wrapper {
+    width: 100%;
+    min-height: calc(100vh - 6px);
+}
+
+.block {
+    margin: 3px;
+    padding: 22px 12px;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    text-align: center;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.header {
+    min-height: 100px;
+    background-color: #e63946;
+}
+
+.menu {
+    background-color: #7048a8;
+}
+
+.content {
+    min-height: 230px;
+    background-color: #168aad;
+}
+
+.sidebar {
+    min-height: 230px;
+    background-color: #2a9d8f;
+}
+
+.extra {
+    background-color: #ffb703;
+    color: #30264a;
+}
+
+.footer {
+    min-height: 85px;
+    background-color: #343a40;
+}
+
+
+@media (max-width: 499px) {
+    .block {
+        width: calc(100% - 6px);
+    }
+}
+
+
+@media (min-width: 500px) {
+    .block {
+        padding: 24px 14px;
+    }
+}
+
+
+@media (min-width: 750px) {
+    .block {
+        font-size: 20px;
+    }
+}
+
+
+@media (min-width: 950px) {
+    .wrapper {
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+}
+
+
+@media (min-width: 1200px) {
+    .block {
+        padding: 28px 18px;
+    }
+}
+
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.layout {
+    display: flex;
+    flex: 1 1 auto;
+    min-height: 300px;
+}
+
+.layout .block {
+    margin-top: 3px;
+    margin-bottom: 3px;
+}
+
+.menu {
+    flex: 0 0 22%;
+}
+
+.content {
+    flex: 1 1 56%;
+}
+
+.sidebar {
+    flex: 0 0 22%;
+}
+
+@media (max-width: 749px) {
+    .layout {
+        flex-direction: column;
+        min-height: 0;
+    }
+
+    .layout .block {
+        min-height: 75px;
+    }
+
+    .content, .sidebar {
+        min-height: 150px;
+    }
+}
+
+@media (min-width: 750px) and (max-width: 949px) {
+    .layout {
+        flex-wrap: wrap;
+    }
+
+    .menu {
+        flex: 0 0 calc(25% - 6px);
+    }
+
+    .content {
+        flex: 1 1 calc(75% - 6px);
+    }
+
+    .sidebar {
+        flex: 1 1 100%;
+        min-height: 120px;
+    }
+}
+
+@media (min-width: 950px) {
+    .menu {
+        flex-basis: calc(20% - 6px);
+    }
+
+    .content {
+        flex-basis: calc(55% - 6px);
+    }
+
+    .sidebar {
+        flex-basis: calc(25% - 6px);
+    }
+}
