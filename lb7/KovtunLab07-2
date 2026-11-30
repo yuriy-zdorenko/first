@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Реєстрація студента</title>
+</head>
+<body>
+
+<h2>Завдання 2. Використання всіх елементів форм</h2>
+
+<form action="result.htm" method="post" target="_blank"
+      onsubmit="window.open('result.htm', '_blank'); return false;">
+
+    Прізвище та ім'я:
+    <input type="text" name="fio" size="40" maxlength="50">
+
+    <p>
+        Логін:
+        <input type="text" name="login" size="25">
+    </p>
+
+    <p>
+        Пароль:
+        <input type="password" name="password" size="20" maxlength="20">
+    </p>
+
+    <p>
+        Ваша стать:<br>
+        <input type="radio" name="gender" value="male">Чоловіча<br>
+        <input type="radio" name="gender" value="female">Жіноча
+    </p>
+
+    <p>
+        Оберіть курс навчання:
+        <select name="course">
+            <option value="1">Перший</option>
+            <option value="2">Другий</option>
+            <option value="3">Третій</option>
+            <option value="4">Четвертий</option>
+            <option value="5">П'ятий</option>
+        </select>
+    </p>
+
+    <p>
+        Якими мовами програмування Ви володієте?<br>
+        <input type="checkbox" name="html" value="yes">HTML<br>
+        <input type="checkbox" name="cpp" value="yes">C++<br>
+        <input type="checkbox" name="javascript" value="yes">JavaScript<br>
+        <input type="checkbox" name="python" value="yes">Python<br>
+        <input type="checkbox" name="java" value="yes">Java
+    </p>
+
+    <p>
+        Розкажіть про себе:<br>
+        <textarea name="about" cols="50" rows="5"></textarea>
+    </p>
+
+    <p>
+        Прикріпіть фотографію:
+        <input type="file" name="photo" accept="image/*">
+    </p>
+
+    <p>
+        <input type="button" value="Показати сьогоднішнє число"
+               onclick="alert(new Date().toLocaleDateString('uk-UA'))">
+    </p>
+
+    <input type="submit" value="Відправити дані">
+    <input type="reset" value="Очистити форму">
+
+</form>
+
+</body>
+</html>
