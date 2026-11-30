@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Замовлення товару</title>
+</head>
+<body>
+
+<h2 align="center">Завдання 4. Форма замовлення товару</h2>
+
+<form action="result.htm" method="post" target="_blank"
+      onsubmit="window.open('result.htm', '_blank'); return false;">
+
+<table border="2" bgcolor="#DFFFFF" align="center"
+       width="650" cellpadding="10">
+
+    <tr>
+        <td colspan="2" align="center">
+            <h2 style="color: darkblue;">Замовлення товару</h2>
+        </td>
+    </tr>
+
+    <tr>
+        <td>Номер банківського рахунку</td>
+        <td>
+            <input type="text" name="account" size="35" maxlength="29">
+        </td>
+    </tr>
+
+    <tr>
+        <td>Особистий номер користувача</td>
+        <td>
+            <input type="text" name="user_number" size="35">
+        </td>
+    </tr>
+
+    <tr>
+        <td>Оберіть товари</td>
+        <td>
+            <select name="products" size="6" multiple>
+                <option value="laptop">Ноутбук</option>
+                <option value="monitor">Монітор</option>
+                <option value="keyboard">Клавіатура</option>
+                <option value="mouse">Комп'ютерна миша</option>
+                <option value="headphones">Навушники</option>
+                <option value="printer">Принтер</option>
+            </select>
+            <br>
+            Для вибору декількох товарів утримуйте Ctrl.
+        </td>
+    </tr>
+
+    <tr>
+        <td>Вид оплати</td>
+        <td>
+            <input type="radio" name="payment" value="cash" checked>
+            Готівковий розрахунок
+            <br>
+            <input type="radio" name="payment" value="cashless">
+            Безготівковий розрахунок
+        </td>
+    </tr>
+
+    <tr>
+        <td>Додаткова інформація</td>
+        <td>
+            <input type="checkbox" name="balance" value="yes">
+            Дані про залишки на рахунку
+            <br>
+            <input type="checkbox" name="payments" value="yes">
+            Список останніх виплат по рахунку
+        </td>
+    </tr>
+
+    <tr>
+        <td>Коментарі користувача</td>
+        <td>
+            <textarea name="comment" rows="5" cols="35"></textarea>
+        </td>
+    </tr>
+
+    <tr>
+        <td colspan="2" align="center">
+            <input type="submit" value="Відправити замовлення">
+            <input type="reset" value="Очистити форму">
+        </td>
+    </tr>
+
+</table>
+
+</form>
+</body>
+</html>
