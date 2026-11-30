@@ -1,0 +1,41 @@
+<html>
+<head>
+    <title>Навігаційна карта</title>
+    <meta charset="UTF-8">
+</head>
+
+<body bgcolor="#F0F8FF" text="#000080">
+
+<h1 align="center">Навігаційна карта</h1>
+
+<map name="map4">
+
+    <area shape="poly"
+          coords="35,230,155,30,300,230,35,230"
+          href="KovtunLab01-9.htm"
+          title="Про мене">
+
+    <area shape="circle"
+          coords="560,145,120"
+          href="KovtunLab05-3.htm"
+          title="Мої гіперпосилання">
+
+    <area shape="rect"
+          coords="170,275,550,375"
+          href="KovtunLab06-3.htm"
+          title="Моя Батьківщина">
+
+</map>
+
+<center>
+
+    <p>Натисніть на відповідну геометричну фігуру</p>
+
+    <img src="image/navigation.png"
+         width="720" height="400"
+         border="1" usemap="#map4">
+
+</center>
+
+</body>
+</html>
