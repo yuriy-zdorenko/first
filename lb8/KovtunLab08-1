@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Внутрішні таблиці стилів</title>
+</head>
+<body>
+
+<h1 style="text-align: center; color: darkblue;">
+    Інформаційні технології
+</h1>
+
+<p style="font-family: Arial;
+          font-size: 18pt;
+          font-weight: bold;
+          color: blue;
+          text-align: center;
+          background-color: yellow;">
+    Інформаційні технології відіграють важливу
+    роль у житті сучасної людини.
+</p>
+
+<p style="font-family: Times New Roman;
+          font-size: 16pt;
+          font-style: italic;
+          color: green;
+          text-align: justify;
+          text-indent: 5%;">
+    Комп'ютери використовуються для навчання,
+    роботи, спілкування та обробки інформації.
+    Вони допомагають швидко виконувати складні
+    завдання.
+</p>
+
+<p style="font-family: Verdana;
+          font-size: 14pt;
+          color: red;
+          text-decoration: underline;
+          text-align: right;">
+    Інтернет забезпечує доступ до великої
+    кількості інформаційних ресурсів.
+</p>
+
+<p style="font-family: Arial;
+          font-size: 15pt;
+          font-weight: bold;
+          color: purple;
+          text-transform: uppercase;
+          background-color: lightblue;">
+    Сучасні технології відкривають нові
+    можливості для розвитку суспільства.
+</p>
+
+<p style="font-family: Georgia;
+          font-size: 16pt;
+          font-style: italic;
+          color: brown;
+          text-decoration: overline;
+          text-align: left;
+          line-height: 30pt;
+          text-transform: capitalize;">
+    Знання інформаційних технологій є
+    важливими для майбутніх фахівців.
+</p>
+
+</body>
+</html>
