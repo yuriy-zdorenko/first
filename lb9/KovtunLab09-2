@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Вільні стильові класи</title>
+    <style>
+        body {
+            background-color: #f5f5f5;
+        }
+
+        .section {
+            font-family: Arial;
+            font-size: 22pt;
+            font-weight: bold;
+            color: purple;
+            text-align: center;
+        }
+
+        .normal {
+            font-family: Times New Roman;
+            font-size: 14pt;
+            color: black;
+            text-align: justify;
+            text-indent: 4%;
+            margin-left: 3%;
+            margin-right: 3%;
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+
+        .note {
+            font-family: Arial;
+            font-size: 12pt;
+            font-style: italic;
+            color: blue;
+            background-color: #e0e8ff;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<h1 align="center">
+    Приклад використання вільних класів
+</h1>
+
+<h2 class="section">Мова HTML</h2>
+
+<p class="normal">
+    HTML — це мова розмітки, яка використовується
+    для створення вебсторінок. Вона дозволяє
+    розміщувати текст, таблиці, зображення
+    та інші елементи.
+</p>
+
+<div class="note">
+    Примітка: HTML визначає структуру вебсторінки.
+</div>
+
+<div class="section">Каскадні таблиці стилів</div>
+
+<p class="normal">
+    CSS використовується для оформлення
+    HTML-документів. За допомогою стилів можна
+    змінювати кольори, шрифти, розміри тексту
+    та розташування елементів.
+</p>
+
+<p class="note">
+    Примітка: CSS дозволяє відокремити оформлення
+    від структури документа.
+</p>
+
+<h2 class="section">Стильові класи</h2>
+
+<div class="normal">
+    Вільні стильові класи не прив'язані до
+    конкретних тегів. Їх можна застосовувати
+    до різних елементів HTML-документа.
+</div>
+
+<div class="note">
+    Примітка: для застосування класу
+    використовується атрибут class.
+</div>
+
+</body>
+</html>
