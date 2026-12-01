@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+        }
+
+        .wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+            min-height: 100vh;
+        }
+
+        .block {
+            border: 1px solid white;
+        }
+
+        .main, .left, .middle, .small {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+
+        .main {
+            flex: 4;
+        }
+
+        .left, .middle, .small {
+            flex: 1;
+        }
+
+        .b1 { background: #5B9BD5; }
+        .b2 { background: #5BD1D1; }
+        .b3 { background: #E16B6B; }
+        .b4 { background: #31A475; }
+        .b5 { background: #FFC000; }
+        .b6 { background: #6E7D82; }
+        .b7 { background: #C55A11; }
+
+        .block {
+            min-height: calc((100vh - 18px) / 7);
+            flex: 1;
+        }
+
+        @media (min-width: 500px) {
+            .small {
+                flex-direction: row;
+            }
+
+            .block {
+                min-height: calc((100vh - 15px) / 6);
+            }
+        }
+
+        @media (min-width: 750px) {
+            .middle {
+                flex-direction: row;
+                flex: 2;
+            }
+
+            .column {
+                display: flex;
+                flex-direction: column;
+                gap: 3px;
+                flex: 3;
+            }
+
+            .b5 {
+                flex: 2;
+            }
+
+            .block {
+                min-height: calc((100vh - 12px) / 5);
+            }
+        }
+
+        @media (min-width: 950px) {
+            .main {
+                flex-direction: row;
+                height: calc(80vh - 3px);
+                flex: none;
+            }
+
+            .left {
+                flex: 3;
+            }
+
+            .b6 {
+                flex: 1;
+            }
+
+            .b1 {
+                flex: 3;
+            }
+
+            .middle {
+                flex: 5;
+            }
+
+            .block {
+                min-height: 0;
+            }
+
+            .b7 {
+                flex: none;
+                height: 20vh;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .left {
+                flex: 4;
+            }
+
+            .b6 {
+                flex: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrapper">
+
+        <div class="main">
+
+            <div class="left">
+
+                <div class="block b1"></div>
+
+                <div class="middle">
+
+                    <div class="column">
+
+                        <div class="small">
+                            <div class="block b2"></div>
+                            <div class="block b3"></div>
+                        </div>
+
+                        <div class="block b4"></div>
+
+                    </div>
+
+                    <div class="block b5"></div>
+
+                </div>
+
+            </div>
+
+            <div class="block b6"></div>
+
+        </div>
+
+        <div class="block b7"></div>
+
+    </div>
+</body>
+</html>
