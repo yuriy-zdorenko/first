@@ -1,0 +1,85 @@
+body {
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-color: #e5f0df;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    color: #222222;
+}
+
+p {
+    text-indent: 40px;
+    text-align: justify;
+    margin-left: 5%;
+    margin-right: 5%;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+h1 {
+    font-weight: bold;
+    text-align: center;
+    color: darkgreen;
+    font-style: normal;
+    font-size: 36px;
+}
+
+h2 {
+    text-align: center;
+    color: darkgreen;
+}
+
+img {
+    width: 350px;
+    max-width: 90%;
+    border: 3px solid darkgreen;
+}
+
+.left {
+    float: left;
+    margin: 10px 20px 10px 5%;
+}
+
+.right {
+    float: right;
+    margin: 10px 5% 10px 20px;
+}
+
+nav {
+    text-align: center;
+    padding: 15px;
+    background-color: #d9edcf;
+}
+
+nav a {
+    margin: 15px;
+    font-weight: bold;
+}
+
+a:link {
+    color: green;
+    text-decoration: none;
+}
+
+a:visited {
+    color: darkblue;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+a:active {
+    color: blue;
+    text-decoration: none;
+}
+
+.content {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    margin: 30px 5%;
+    display: flow-root;
+}
