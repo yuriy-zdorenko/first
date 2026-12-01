@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Стильові класи заголовків</title>
+    <style>
+        body {
+            background-color: #f5f5f5;
+            font-family: Times New Roman;
+        }
+
+        h2.redtext {
+            color: red;
+            font-size: 24pt;
+            text-align: center;
+        }
+
+        h2.greentext {
+            color: green;
+            font-size: 20pt;
+            font-style: italic;
+            text-align: left;
+        }
+
+        h2.bluetext {
+            color: blue;
+            font-size: 22pt;
+            text-decoration: underline;
+            text-align: right;
+        }
+
+        p {
+            font-size: 14pt;
+            text-align: justify;
+            text-indent: 4%;
+        }
+    </style>
+</head>
+<body>
+
+<h1 align="center">
+    Приклад використання стильових класів
+</h1>
+
+<h2 class="redtext">Мова HTML</h2>
+<p>HTML використовується для створення структури
+вебсторінок.</p>
+
+<h2 class="greentext">Каскадні таблиці стилів</h2>
+<p>CSS дозволяє змінювати зовнішній вигляд
+елементів вебсторінки.</p>
+
+<h2 class="bluetext">Стильові класи</h2>
+<p>Стильові класи використовуються для оформлення
+окремих елементів документа.</p>
+
+<h2 class="redtext">Форматування тексту</h2>
+<p>За допомогою CSS можна змінювати колір,
+розмір та шрифт тексту.</p>
+
+<h2 class="greentext">Оформлення сторінки</h2>
+<p>Стилі дозволяють створювати єдине оформлення
+вебсторінок.</p>
+
+<h2 class="bluetext">Використання CSS</h2>
+<p>Один стильовий клас можна використовувати
+декілька разів.</p>
+
+</body>
+</html>
