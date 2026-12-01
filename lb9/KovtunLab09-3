@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Використання класів menu та small</title>
+    <style>
+        body {
+            background-color: #f0f5fa;
+            font-family: Times New Roman;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+            font-size: 28pt;
+        }
+
+        .menu {
+            font-family: Arial;
+            font-size: 16pt;
+            font-weight: bold;
+            color: white;
+            background-color: #336699;
+            text-decoration: none;
+            display: inline-block;
+            padding: 12px 20px;
+            margin: 5px;
+        }
+
+        .menu:hover {
+            background-color: #224466;
+            color: yellow;
+        }
+
+        .small {
+            font-family: Arial;
+            font-size: 10pt;
+            font-style: italic;
+            color: gray;
+        }
+
+        p {
+            font-size: 14pt;
+            text-align: justify;
+            text-indent: 4%;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Моя вебсторінка</h1>
+
+<div align="center">
+
+    <a class="menu" href="KovtunLab09-1.htm">
+        Завдання 1
+    </a>
+
+    <a class="menu" href="KovtunLab09-2.htm">
+        Завдання 2
+    </a>
+
+    <a class="menu" href="KovtunLab09-3.htm">
+        Головна
+    </a>
+
+</div>
+
+<hr>
+
+<h2 align="center">Лабораторна робота №9</h2>
+
+<p>
+    На цій вебсторінці представлено приклад
+    використання стильових класів для оформлення
+    меню та невеликих інформаційних повідомлень.
+</p>
+
+<p>
+    За допомогою класу menu створено елементи
+    навігаційного меню, а за допомогою класу small
+    оформлено додаткову інформацію про сторінку.
+</p>
+
+<hr>
+
+<div class="small">
+    Автор: Ковтун Антон
+</div>
+
+<div class="small">
+    Адреса сторінки: KovtunLab09-3.htm
+</div>
+
+<div class="small">
+    Лабораторна робота №9.
+    Управління стилем. Стильові класи.
+</div>
+
+<div class="small">
+    2026 рік
+</div>
+
+</body>
+</html>
