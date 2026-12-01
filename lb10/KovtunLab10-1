@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Float</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+        }
+
+        .wrapper {
+            width: 100%;
+            min-height: 100vh;
+        }
+
+        .block {
+            border: 1px solid white;
+            margin: 1.5px;
+            float: left;
+        }
+
+        .b1 { background: #5B9BD5; }
+        .b2 { background: #5BD1D1; }
+        .b3 { background: #E16B6B; }
+        .b4 { background: #31A475; }
+        .b5 { background: #FFC000; }
+        .b6 { background: #6E7D82; }
+        .b7 { background: #C55A11; }
+
+        .block {
+            width: calc(100% - 3px);
+            height: calc(100vh / 7 - 3px);
+        }
+
+        .wrapper::after {
+            content: "";
+            display: block;
+            clear: both;
+        }
+
+        @media (min-width: 500px) {
+            .block {
+                height: calc(100vh / 6 - 3px);
+            }
+
+            .b2, .b3 {
+                width: calc(50% - 3px);
+            }
+        }
+
+        @media (min-width: 750px) {
+            .b1, .b6, .b7 {
+                width: calc(100% - 3px);
+                height: calc(20vh - 3px);
+            }
+
+            .b2, .b3 {
+                width: calc(30% - 3px);
+                height: calc(20vh - 3px);
+            }
+
+            .b4 {
+                width: calc(60% - 3px);
+                height: calc(20vh - 3px);
+            }
+
+            .b5 {
+                float: right;
+                width: calc(40% - 3px);
+                height: calc(40vh - 3px);
+            }
+        }
+
+        @media (min-width: 950px) {
+            .b1 {
+                width: calc(75% - 3px);
+                height: calc(30vh - 3px);
+            }
+
+            .b2, .b3 {
+                width: calc(22.5% - 3px);
+                height: calc(25vh - 3px);
+            }
+
+            .b4 {
+                width: calc(45% - 3px);
+                height: calc(25vh - 3px);
+            }
+
+            .b5 {
+                width: calc(30% - 3px);
+                height: calc(50vh - 3px);
+            }
+
+            .b6 {
+                float: right;
+                width: calc(25% - 3px);
+                height: calc(80vh - 3px);
+            }
+
+            .b7 {
+                clear: both;
+                width: calc(100% - 3px);
+                height: calc(20vh - 3px);
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .b1 {
+                width: calc(80% - 3px);
+            }
+
+            .b2, .b3 {
+                width: calc(24% - 3px);
+            }
+
+            .b4 {
+                width: calc(48% - 3px);
+            }
+
+            .b5 {
+                width: calc(32% - 3px);
+            }
+
+            .b6 {
+                width: calc(20% - 3px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="block b6"></div>
+        <div class="block b1"></div>
+        <div class="block b5"></div>
+        <div class="block b2"></div>
+        <div class="block b3"></div>
+        <div class="block b4"></div>
+        <div class="block b7"></div>
+    </div>
+</body>
+</html>
