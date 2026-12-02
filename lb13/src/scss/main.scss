@@ -1,0 +1,218 @@
+// Змінні кольорів
+$bg-body: #210b3d;
+$bg-main: #17191b;
+$bg-header: #101216;
+$bg-panel: #252729;
+$bg-series: #223747;
+$text: #f2f2f2;
+$muted: #c4c8cc;
+$accent: #f0a14a;
+$badge: #bd553f;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: $bg-body;
+  color: $text;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.35;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s;
+
+  &:hover {
+    color: $accent;
+  }
+}
+
+.wrapper {
+  max-width: 1600px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: $bg-main;
+}
+
+// Шапка та горизонтальне меню
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 70px;
+  padding: 0 30px;
+  background: $bg-header;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 900;
+  color: $accent;
+
+  span {
+    color: #fff;
+  }
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  a {
+    font-size: 13px;
+    font-weight: 700;
+  }
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 13px;
+}
+
+.login-btn {
+  padding-left: 15px;
+  border-left: 1px solid #30343a;
+}
+
+// Заголовки секцій
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 40px;
+  background: $bg-panel;
+
+  h2 {
+    margin: 0;
+    font-size: 20px;
+  }
+}
+
+.all-link {
+  color: $muted;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+// Сітка карток (8 в ряд)
+.grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 14px;
+  padding: 18px 30px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  transition: transform 0.2s;
+
+  &:hover {
+    transform: translateY(-3px);
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 2px;
+  }
+}
+
+.card-title {
+  padding: 8px 4px 0;
+  color: $muted;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+// Блок мультсеріалів
+#series {
+  background: $bg-series;
+}
+
+.poster-wrap {
+  position: relative;
+  display: block;
+}
+
+.badge {
+  position: absolute;
+  left: 5px;
+  right: 5px;
+  bottom: 8px;
+  width: fit-content;
+  margin: 0 auto;
+  padding: 3px 7px;
+  border-radius: 2px;
+  background: $badge;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+// Нижній блок (Новини та коментарі)
+.bottom-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid #292c30;
+}
+
+.news-block,
+.comments-block {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 40px;
+}
+
+.title-link {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+// Адаптивність
+@media (max-width: 1200px) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .menu {
+    justify-content: center;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 15px;
+  }
+
+  .section-header,
+  .news-block,
+  .comments-block {
+    padding: 12px 15px;
+  }
+
+  .bottom-bar {
+    grid-template-columns: 1fr;
+  }
+}
