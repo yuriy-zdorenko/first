@@ -1,0 +1,22 @@
+.main-box, .blocks-row {
+  min-height: 100vh;
+}
+
+.block {
+  border: 1px solid lightgray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 64px;
+}
+
+.block-1 {
+  background-color: #4f81bd;
+}
+.block-2 {
+  background-color: #ffc000;
+}
+.block-3 {
+  background-color: #c00000;
+}
