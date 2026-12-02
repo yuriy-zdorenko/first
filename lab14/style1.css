@@ -1,0 +1,63 @@
+.main-box {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Висота рядків, щоб блоки заповнювали весь екран */
+.row-header, .row-footer {
+  min-height: 25vh;
+}
+.row-middle {
+  flex-grow: 1; /* Займає весь простір між шапкою і підвалом */
+}
+
+/* Базовий вигляд усіх блоків */
+.block {
+  border: 1px solid lightgray;
+  text-align: center;
+  padding-top: 15px;
+  color: green;
+  font-size: 20px;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .block {
+    color: black;
+    font-size: 16px;
+  }
+  .header-right, .content {
+    font-size: 24px;
+  }
+  .menu-left, .menu-right {
+    background-color: #f3a6f8; /* рожево-фіолетовий */
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .block {
+    color: black;
+    font-size: 16px;
+  }
+  .header-right, .content, .footer-left {
+    background-color: #f8c6d0; /* ніжно-рожевий */
+  }
+}
+
+@media (min-width: 1200px) {
+  .block {
+    color: black;
+    font-size: 16px;
+  }
+  .header-left, .footer-right {
+    background-color: #f5deb3; /* бежево-жовтий */
+  }
+  .header-right {
+    color: red;
+    font-weight: bold;
+  }
+  .footer-left {
+    color: blue;
+    font-weight: bold;
+  }
+}
