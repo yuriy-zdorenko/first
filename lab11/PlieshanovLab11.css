@@ -1,0 +1,14 @@
+/* Спільна зовнішня таблиця стилів лабораторної №11 */
+body{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-style:italic;color:#253b4b;background-color:#f6f9fc;background-image:url("images/background.png");max-width:860px;margin:20px auto;padding:22px}
+h1{font-family:Arial,sans-serif;font-size:29px;font-style:normal;font-weight:bold;color:#215474;text-align:center;margin:5px 0 16px}
+h2{font-family:Arial,sans-serif;font-size:20px;font-style:normal;color:#366d88;margin:18px 0 8px}
+p{text-indent:3%;text-align:justify;margin-left:5%;margin-right:5%;line-height:1.45}
+nav{text-align:center;padding:10px;border-top:1px solid #b9d2df;border-bottom:1px solid #b9d2df;font:normal 15px Arial,sans-serif}
+nav a{margin:0 8px}
+a:link{color:#14814f;text-decoration:none}
+a:visited{color:#49388c;text-decoration:none}
+a:active{color:#1559dd;text-decoration:none}
+a:hover{color:#c7323c;text-decoration:underline}
+figure{text-align:center;margin:18px 5%}figure img{max-width:100%;height:auto;border:1px solid #b8d1de}figcaption{font:normal 12px Arial,sans-serif;color:#526d7d;margin-top:5px}
+.note{background:#eaf3f8;border-left:4px solid #79aac4;margin:12px 5%;padding:10px 14px}
+footer{text-align:center;border-top:1px solid #b9d2df;margin-top:18px;padding:10px;color:#5e7280;font:normal 11px Arial,sans-serif}
