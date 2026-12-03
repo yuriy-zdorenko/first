@@ -1,0 +1,8 @@
+{
+  "name": "plieshanov-lab10-adaptive",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Адаптивна розмітка float, flexbox, grid для заняття 10",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2"}
+}

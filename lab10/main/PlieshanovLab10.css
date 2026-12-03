@@ -1,0 +1,11 @@
+/* Спільна зовнішня таблиця стилів трьох сторінок */
+body{font-family:Georgia,"Times New Roman",serif;font-size:15px;font-style:italic;color:#243747;background-color:#f7fbfd;background-image:url("images/background.png");max-width:820px;margin:20px auto;padding:20px}
+h1{font-family:Arial,sans-serif;font-size:28px;font-weight:bold;font-style:normal;color:#204c68;text-align:center;margin:5px 0 15px}
+h2{font-family:Arial,sans-serif;font-size:20px;font-style:normal;color:#3b6982;margin:18px 0 7px}
+p{text-indent:2%;text-align:justify;margin-left:5%;margin-right:5%;line-height:1.35}
+nav{text-align:center;padding:7px 0;border-top:1px solid #c8dce7;border-bottom:1px solid #c8dce7;font:normal 15px Arial,sans-serif}
+nav a{margin:0 10px}
+a:link{color:#146c50;text-decoration:none}a:visited{color:#493c91;text-decoration:none}a:active{color:#1f53c2;text-decoration:none}a:hover{color:#c52d3d;text-decoration:underline}
+figure{text-align:center;margin:14px 4%}figure img{width:430px;height:auto;border:1px solid #bfd5e0}figcaption{font:normal 12px Arial,sans-serif;color:#5a7080;margin-top:5px}
+.note{background-color:#edf5f9;border-left:4px solid #79aac4;padding:7px 12px;margin:10px 5%;font-size:14px}
+footer{font:normal 11px Arial,sans-serif;color:#60717b;border-top:1px solid #c8dce7;margin-top:18px;padding-top:8px;text-align:center}
