@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Приклад форми з основними елементами</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  <nav class="lab-nav" aria-label="Файли лабораторної роботи №7">
+    <a href="KulykLab07-2.htm">Завдання №2</a>
+    <a href="KulykLab07-4.htm">Замовлення товару</a>
+  </nav>
+  <main>
+    <section class="register-section" id="form-elements">
+      <div class="register-copy">
+        <p class="eyebrow">Лабораторна робота №7</p>
+        <h2>Форма з основними елементами</h2>
+        <p>Заповніть поля анкети та виберіть потрібні параметри.</p>
+      </div>
+
+      <form class="register-form" action="#" method="post">
+        <div class="form-title">
+          <span>Анкетні дані</span>
+          <span>Завдання №2</span>
+        </div>
+
+        <div class="form-grid">
+          <label>ПІБ
+            <input name="fullname" type="text" placeholder="Іваненко Іван Іванович" required>
+          </label>
+          <label>Пароль
+            <input name="password" type="password" required>
+          </label>
+          <label class="form-wide">Електронна пошта
+            <input name="email" type="email" placeholder="name@example.com" required>
+          </label>
+          <label>Вік
+            <input name="age" type="number" min="1" max="120">
+          </label>
+          <label>Дата народження
+            <input name="birth-date" type="date">
+          </label>
+
+          <fieldset class="form-wide choice-group">
+            <legend>Стать</legend>
+            <label><input type="radio" name="gender" value="female"> Жіноча</label>
+            <label><input type="radio" name="gender" value="male"> Чоловіча</label>
+          </fieldset>
+
+          <fieldset class="form-wide choice-group">
+            <legend>Інтереси</legend>
+            <label><input type="checkbox" name="interest" value="web"> Вебтехнології</label>
+            <label><input type="checkbox" name="interest" value="design"> Дизайн</label>
+            <label><input type="checkbox" name="interest" value="programming"> Програмування</label>
+          </fieldset>
+
+          <label class="form-wide">Освіта
+            <select name="education">
+              <option value="basic">Базова загальна</option>
+              <option value="secondary">Повна загальна</option>
+              <option value="professional">Професійна</option>
+              <option value="higher">Вища</option>
+            </select>
+          </label>
+
+          <label class="form-wide">Додаткові відомості
+            <textarea name="about" rows="4" placeholder="Кілька слів про себе"></textarea>
+          </label>
+
+          <label class="form-wide">Фотографія
+            <input name="photo" type="file" accept="image/*">
+          </label>
+        </div>
+
+        <input type="hidden" name="lab" value="Lab07-2">
+        <div class="form-actions">
+          <button class="button button-dark" type="submit">Надіслати <span>↗</span></button>
+          <button class="reset-button" type="reset">Очистити поля</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
