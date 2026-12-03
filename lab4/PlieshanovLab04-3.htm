@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Плєшанов А.А., 301-ТН">
+<meta name="description" content="Лабораторна робота №4: рядки, що біжать">
+<title>Вертикальні рядки — завдання 4.2</title>
+<style>
+body { font-family: Arial, sans-serif; color: #233144; max-width: 1050px; margin: 22px auto;
+       padding: 18px 26px; line-height: 1.4; background: #f1f6fa; }
+h1 { color: #163b5f; text-align: center; margin: 6px 0 10px; }
+h2 { color: #1a5271; margin: 20px 0 10px; }
+.intro, .note { background: #fff; border-radius: 9px; padding: 10px 14px; }
+.signature { text-align: right; margin-top: 18px; }
+.lane { margin: 9px 0; padding: 5px 12px 9px; border-radius: 8px; }
+.lane-label { font-size: 13px; font-weight: bold; margin: 0 0 3px; }
+.strip { border-radius: 6px; display: block; line-height: 50px; }
+.vertical-grid { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.vertical { width: 185px; border-radius: 9px; padding: 8px; box-sizing: border-box; }
+.vertical marquee { display: block; margin: auto; border-radius: 6px; }
+.vertical p { margin: 0 0 6px; font-size: 12px; font-weight: bold; min-height: 35px; }
+.vertical img { display: block; margin: 4px auto; object-fit: cover; }
+</style>
+
+</head>
+<body>
+<h1>П’ять вертикальних рядків</h1>
+<p class="intro">Рух тексту та зображень за завданням 4.2. Фото є навчальними ілюстраціями.</p>
+<div class="vertical-grid"><section class="vertical" style="background:#e5f0ff">
+  <p>1. Коливання тексту й рисунка</p>
+  <marquee width="165" height="220" bgcolor="#c5dcff" behavior="alternate" direction="up" scrollamount="4"
+           style="color:#17405c;font-family:Georgia,serif;font-size:17px;text-align:center"><strong>Час для навчання</strong><br><img src="image/clock.jpg" width="105" height="80" alt="Аналоговий годинник"><br>Час для відпочинку</marquee>
+</section>
+<section class="vertical" style="background:#e9f8e9">
+  <p>2. Рисунки вгору, повторення</p>
+  <marquee width="165" height="220" bgcolor="#c9edcb" behavior="scroll" direction="up" loop="-1" scrollamount="4"
+           style="color:#17405c;font-family:Georgia,serif;font-size:17px;text-align:center"><img src="image/ball.jpg" width="105" height="80" alt="Баскетбольний м’яч"><br><img src="image/court.jpg" width="105" height="80" alt="Баскетбольний майданчик"></marquee>
+</section>
+<section class="vertical" style="background:#fff4dd">
+  <p>3. Рисунки вниз, зупинка</p>
+  <marquee width="165" height="220" bgcolor="#ffe3a8" behavior="slide" direction="down" scrollamount="4"
+           style="color:#17405c;font-family:Georgia,serif;font-size:17px;text-align:center"><img src="image/court.jpg" width="105" height="80" alt="Баскетбольний майданчик"><br><img src="image/ball.jpg" width="105" height="80" alt="Баскетбольний м’яч"></marquee>
+</section>
+<section class="vertical" style="background:#f0e9fa">
+  <p>4. Текст вгору, 60 мс</p>
+  <marquee width="165" height="220" bgcolor="#dec7f4" behavior="scroll" direction="up" scrolldelay="60" scrollamount="4"
+           style="color:#17405c;font-family:Georgia,serif;font-size:17px;text-align:center"><strong>Маленькі кроки<br>щодня приводять<br>до великих результатів.</strong></marquee>
+</section>
+<section class="vertical" style="background:#ffedf0">
+  <p>5. Текст вниз, 180 мс</p>
+  <marquee width="165" height="220" bgcolor="#ffcbd3" behavior="scroll" direction="down" scrolldelay="180" scrollamount="4"
+           style="color:#17405c;font-family:Georgia,serif;font-size:17px;text-align:center"><em>Командна робота<br>допомагає знайти<br>краще рішення.</em></marquee>
+</section></div>
+<p class="signature">Плєшанов А.А., група 301-ТН</p>
+</body>
+</html>
