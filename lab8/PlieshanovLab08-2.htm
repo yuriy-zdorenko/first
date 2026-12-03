@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Спільний стиль для розділів — лабораторна робота №8</title><style>
+body {font-family:Arial,sans-serif;max-width:850px;margin:20px auto;padding:20px;color:#263d50;background:#f4f8fb}
+h1 {color:#244b62;text-align:center;font-size:28px;margin:0 0 18px}
+div.section {background:#fff;border:1px solid #c9dce7;border-left:6px solid #6ba6c5;border-radius:9px;margin:14px 0;padding:12px 18px}
+div.section h2 {font-size:20px;color:#2b617c;margin:0 0 7px}
+div.section p {font-size:16px;line-height:1.5;text-align:justify;text-indent:2%;margin:7px 0}
+.emphasis {font-weight:bold;color:#855183}.note {font-size:12px;color:#60717e}
+</style></head>
+<body>
+<h1>Єдиний стиль навчального вебпроєкту</h1>
+<div class="section"><h2>Планування</h2>
+<p>Перед створенням сторінки потрібно визначити її тему й основні розділи. Для навчального проєкту достатньо короткого плану: вступ, приклади та висновок.</p>
+<p>Однакова структура полегшує перегляд матеріалу й допомагає послідовно додавати нові частини.</p></div>
+<div class="section"><h2>Оформлення</h2>
+<p>Спільні правила CSS задають <span class="emphasis">однаковий вигляд</span> для всіх розділів. Колір заголовків, рамка, відступи й шрифт визначаються один раз у контейнері style.</p>
+<p>Коли правило змінюється, усі відповідні елементи документа змінюють вигляд одночасно.</p></div>
+<div class="section"><h2>Перевірка</h2>
+<p>Після збереження HTML варто перевірити текст, заголовки та читабельність. Також потрібно переконатися, що всі абзаци всередині блоків мають узгоджене оформлення.</p></div>
+<p class="note">Кожний розділ є контейнером div із кількома абзацами p; спільні правила містяться в head документа.</p>
+</body></html>
