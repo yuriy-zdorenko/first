@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Лабораторна робота №6: карти зображень">
+<title>Навігація геометричним зображенням — лабораторна робота №6</title><style>
+body {font-family:Arial,sans-serif; color:#263d50; max-width:900px; margin:18px auto; padding:18px; line-height:1.4;}
+h1 {color:#244b62; margin:0 0 10px;} h2 {color:#315b72;} p {margin:7px 0 12px;}
+.card {background:#f5f9fc; border:1px solid #d6e6ef; border-radius:10px; padding:12px 16px; margin:12px 0;}
+.center {text-align:center;} .note {font-size:12px; color:#60717e;} .photos {width:100%; border-spacing:10px;}
+.photos td {width:33%; vertical-align:top; text-align:center;} .photos img {width:240px; height:180px; object-fit:cover;}
+.mapimg {border:2px solid #9bb9c7;} a {color:#1467a4;}
+</style></head><body>
+<h1>Геометрична карта навігації</h1>
+<p>Клацніть трикутник «Про мене», коло «Посилання» або багатокутник «Моя Батьківщина».</p>
+<map name="geometric-nav" id="geometric-nav">
+<area shape="circle" coords="420,126,102" href="PlieshanovLab05-3.htm" alt="Посилання" title="Мої гіперпосилання">
+<area shape="poly" coords="28,241,143,40,320,158,28,241" href="PlieshanovLab01-9.htm" alt="Про мене" title="Головна сторінка про мене">
+<area shape="poly" coords="112,202,454,164,462,286,128,326,112,202" href="PlieshanovLab06-3.htm"
+      alt="Моя Батьківщина — Полтава" title="Моя Батьківщина — Полтава">
+</map>
+<p class="center"><img class="mapimg" src="image/geometry.png" width="581" height="342"
+ alt="Геометрична карта: Про мене, Посилання, Моя Батьківщина" usemap="#geometric-nav"></p>
+<div class="card"><h2>Текстові переходи</h2>
+<p><a href="PlieshanovLab01-9.htm">Про мене</a> · <a href="PlieshanovLab05-3.htm">Мої гіперпосилання</a> ·
+<a href="PlieshanovLab06-3.htm">Моя Батьківщина — Полтава</a></p></div>
+<p class="note">Геометричне зображення взято з наданої методички. Копії сторінок лабораторних №1 і №5 додано до цього комплекту.</p>
+</body></html>

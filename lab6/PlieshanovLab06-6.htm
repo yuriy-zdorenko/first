@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Лабораторна робота №6: карти зображень">
+<title>Ілюстративна сторінка про групове навчання — лабораторна робота №6</title><style>
+body {font-family:Arial,sans-serif; color:#263d50; max-width:900px; margin:18px auto; padding:18px; line-height:1.4;}
+h1 {color:#244b62; margin:0 0 10px;} h2 {color:#315b72;} p {margin:7px 0 12px;}
+.card {background:#f5f9fc; border:1px solid #d6e6ef; border-radius:10px; padding:12px 16px; margin:12px 0;}
+.center {text-align:center;} .note {font-size:12px; color:#60717e;} .photos {width:100%; border-spacing:10px;}
+.photos td {width:33%; vertical-align:top; text-align:center;} .photos img {width:240px; height:180px; object-fit:cover;}
+.mapimg {border:2px solid #9bb9c7;} a {color:#1467a4;}
+</style></head><body>
+<h1>Спільна навчальна робота</h1>
+<p>Ця сторінка показує, як можна розмістити карту з підказками на груповій фотографії. Зображені люди не є моїми друзями чи студентами групи 301-ТН.</p>
+<map name="classmates" id="classmates">
+<area shape="poly" coords="21,105,95,91,153,143,166,286,13,290,21,105" href="#participant1"
+      alt="Учасник ліворуч" title="Учасник ліворуч: працює з навчальними матеріалами">
+<area shape="poly" coords="192,113,283,105,362,154,385,300,167,300,192,113" href="#participant2"
+      alt="Учасник посередині" title="Учасник посередині: обговорює завдання">
+<area shape="poly" coords="411,73,514,57,599,153,599,416,394,395,411,73" href="#participant3"
+      alt="Учасник праворуч" title="Учасник праворуч: робить нотатки">
+</map>
+<p class="center"><img class="mapimg" src="image/classroom.jpg" width="600" height="417"
+ alt="Ілюстративне фото трьох студентів у бібліотеці" usemap="#classmates"></p>
+<div class="card"><p id="participant1"><b>Учасник ліворуч.</b> Робота з матеріалами та книжками.</p>
+<p id="participant2"><b>Учасник посередині.</b> Обговорення спільного завдання.</p>
+<p id="participant3"><b>Учасник праворуч.</b> Запис результатів.</p></div>
+<p class="note">Ілюстративне фото: Morshedhasan12, CC0, Wikimedia Commons. Це фото не з особистого архіву студента.</p>
+</body></html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Лабораторна робота №6: карти зображень">
+<title>Карта довільних областей — лабораторна робота №6</title><style>
+body {font-family:Arial,sans-serif; color:#263d50; max-width:900px; margin:18px auto; padding:18px; line-height:1.4;}
+h1 {color:#244b62; margin:0 0 10px;} h2 {color:#315b72;} p {margin:7px 0 12px;}
+.card {background:#f5f9fc; border:1px solid #d6e6ef; border-radius:10px; padding:12px 16px; margin:12px 0;}
+.center {text-align:center;} .note {font-size:12px; color:#60717e;} .photos {width:100%; border-spacing:10px;}
+.photos td {width:33%; vertical-align:top; text-align:center;} .photos img {width:240px; height:180px; object-fit:cover;}
+.mapimg {border:2px solid #9bb9c7;} a {color:#1467a4;}
+</style></head><body>
+<h1>Карта довільних областей</h1>
+<p>Три багатокутні ділянки ілюструють етапи командної гри в баскетбол. Наведіть курсор для підказки.</p>
+<map name="freeform" id="freeform">
+<area shape="poly" coords="35,95,220,55,250,160,150,215,45,185,35,95" href="#pass"
+      alt="Подача м’яча" title="Подача м’яча">
+<area shape="poly" coords="275,60,540,70,565,168,480,235,290,198,275,60" href="#defense"
+      alt="Захист" title="Захист">
+<area shape="poly" coords="80,245,215,220,400,250,500,230,530,305,80,305,80,245" href="#team"
+      alt="Командна взаємодія" title="Командна взаємодія">
+</map>
+<p class="center"><img class="mapimg" src="image/freeform_map.png" width="600" height="340"
+ alt="Кольорова карта з ділянками Подача, Захист і Команда" usemap="#freeform"></p>
+<div class="card"><p id="pass"><b>Подача:</b> передача м’яча партнерові.</p>
+<p id="defense"><b>Захист:</b> узгоджене повернення команди.</p>
+<p id="team"><b>Команда:</b> спільні рішення на майданчику.</p></div>
+</body></html>
