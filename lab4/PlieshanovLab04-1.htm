@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Плєшанов А.А., 301-ТН">
+<meta name="description" content="Лабораторна робота №4: рядки, що біжать">
+<title>Рядок, що біжить — завдання 1</title>
+<style>
+body { font-family: Arial, sans-serif; color: #233144; max-width: 1050px; margin: 22px auto;
+       padding: 18px 26px; line-height: 1.4; background: #f1f6fa; }
+h1 { color: #163b5f; text-align: center; margin: 6px 0 10px; }
+h2 { color: #1a5271; margin: 20px 0 10px; }
+.intro, .note { background: #fff; border-radius: 9px; padding: 10px 14px; }
+.signature { text-align: right; margin-top: 18px; }
+.lane { margin: 9px 0; padding: 5px 12px 9px; border-radius: 8px; }
+.lane-label { font-size: 13px; font-weight: bold; margin: 0 0 3px; }
+.strip { border-radius: 6px; display: block; line-height: 50px; }
+.vertical-grid { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.vertical { width: 185px; border-radius: 9px; padding: 8px; box-sizing: border-box; }
+.vertical marquee { display: block; margin: auto; border-radius: 6px; }
+.vertical p { margin: 0 0 6px; font-size: 12px; font-weight: bold; min-height: 35px; }
+.vertical img { display: block; margin: 4px auto; object-fit: cover; }
+</style>
+<style>body { background: #eaf6ec url("image/backgrnd.gif") repeat; }</style>
+</head>
+<body>
+<h1>Рядок, що біжить</h1>
+<p class="intro">Приклад для завдання 1: смуга заввишки 50 px, завширшки 800 px,
+кольоровий фон і текст, шрифт Verdana. Рух: коливання з боку в бік.</p>
+<div style="margin: 34px auto; max-width: 800px; text-align: center">
+<marquee class="strip" width="800" height="50" bgcolor="#ccff99"
+         behavior="alternate" direction="left" scrollamount="6"
+         style="color: #5d2177; font-family: Verdana, sans-serif; font-size: 22px; font-weight: bold">
+    Вітаю на сторінці лабораторної роботи №4!
+</marquee>
+</div>
+<p class="note">Текст рухається в межах смуги та повертається після досягнення її краю.</p>
+<p class="signature">Плєшанов А.А., група 301-ТН</p>
+</body>
+</html>
