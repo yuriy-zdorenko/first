@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Навігаційна карта Полтави</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="topline">
+      <a class="brand" href="index1.html"><span class="brand-mark">П</span><span><strong>Полтава</strong></span></a>
+      <nav class="main-nav" aria-label="Навігація сторінками">
+        <a href="index1.html">Головна</a>
+        <a href="index1.html#city">Місто</a>
+        <a href="KulykLab06-4.html">Карта посилань</a>
+        <a href="KulykLab06-6.html">Друзі</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow eyebrow-dark">Навігаційна карта</p>
+        <h2>Розділи сторінки</h2>
+        <p class="section-summary">Наведіть курсор на область для підказки або натисніть її для переходу.</p>
+      </div>
+      <div class="table-scroll">
+        <div class="image-map-container">
+          <img class="image-map" src="Image/lab06-poltava-map.png" width="900" height="280" usemap="#poltava-map" alt="Фонове зображення трьох фігур для посилань на місто, освіту та автора">
+          <a class="image-map-label map-label-city" href="index1.html#top">Місто</a>
+          <a class="image-map-label map-label-education" href="index1.html#universities">Освіта</a>
+          <a class="image-map-label map-label-author" href="index1.html#about">Про автора</a>
+        </div>
+        <map name="poltava-map">
+          <area shape="poly" coords="56,78,139,22,230,76,297,163,263,232,175,232,72,190,31,142" href="index1.html#top" title="Початок головної сторінки" alt="Місто">
+          <area shape="poly" coords="344,68,431,31,514,78,564,161,541,232,453,232,356,201,312,148" href="index1.html#universities" title="Університети Полтави" alt="Освіта">
+          <area shape="poly" coords="629,79,706,31,804,70,847,148,832,221,744,236,647,201,601,148" href="index1.html#about" title="Про автора — Максим Кулик" alt="Про автора">
+        </map>
+      </div>
+      <p><a href="index1.html#top">Головна</a> · <a href="index1.html#universities">Освіта</a> · <a href="index1.html#about">Про автора</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="footer-home" href="#top"><img src="Image/home.svg" alt="На початок сторінки"></a>
+    <a class="back-top" href="#top">На початок <span>↑</span></a>
+  </footer>
+</body>
+</html>
