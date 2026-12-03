@@ -1,0 +1,14 @@
+/* Зовнішня таблиця стилів для PlieshanovLab08-3.htm */
+html {scroll-behavior:smooth}
+body {font-family:Georgia,"Times New Roman",serif;max-width:900px;margin:20px auto;padding:24px;
+background-color:#f7f3ef;color:#000;background-image:linear-gradient(180deg,#fffaf4,#f4f0f8)}
+h1 {font-family:Arial,sans-serif;font-weight:bold;color:#8b0000;font-size:35pt;text-align:center;margin:0 0 18px}
+h2 {font-family:Arial,sans-serif;font-weight:bold;color:#800080;font-size:20pt;margin:18px 0 8px}
+.contents {background:#fff;border:1px solid #d9cdd9;padding:10px 20px;margin:18px 0}
+.contents h3 {font-family:Arial,sans-serif;color:#5a3b5a;margin:5px 0}
+.contents ul {margin:6px 0;padding-left:25px}
+.flower {border-top:1px solid #d6c7d6;margin:16px 0;padding:7px 0}
+.flower p {color:#000;font-style:italic;font-size:14pt;text-indent:2%;text-align:justify;line-height:1.4;margin:8px 0}
+a {color:#6f317d} a:hover {color:#8b0000;text-decoration:none}
+.flower p.back {font-family:Arial,sans-serif;font-size:11pt;font-style:normal;text-indent:0;text-align:left;margin:5px 0 7px}
+.note {font-family:Arial,sans-serif;font-size:10pt;color:#5f5964}
