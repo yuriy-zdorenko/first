@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Лабораторна робота №7: створення і використання форм">
+<title>Замовлення товару — лабораторна робота №7</title><style>
+* {box-sizing:border-box} body {font-family:Arial,sans-serif; max-width:880px; margin:18px auto; padding:18px;
+color:#253d4d; line-height:1.35; background:#fbfdff} h2 {color:#244b62; margin:0 0 13px}
+form {background:#f3f9fc; border:1px solid #bcd6e3; border-radius:10px; padding:16px 19px}
+fieldset {border:1px solid #b6d0db; margin:10px 0; padding:8px 12px} legend {font-weight:bold; color:#315b72}
+label {display:block; margin:7px 0} input,select,textarea,button {font:inherit}
+input[type=text],input[type=password],input[type=email],input[type=tel],input[type=date],textarea,select {
+ border:1px solid #95b1bf; border-radius:4px; padding:5px; max-width:100%}
+textarea {width:100%} .row {display:flex; gap:14px; flex-wrap:wrap; align-items:center}
+.row label {flex:1 1 210px} .inline {display:inline-block; margin-right:14px}
+.buttons {margin-top:14px} button,input[type=submit],input[type=reset] {padding:7px 12px; margin-right:7px}
+.note {font-size:12px; color:#627481; margin:12px 0}.questionnaire {border-collapse:collapse; width:100%}
+.questionnaire td,.questionnaire th {border:1px solid #93bec4; background:#e0f7f8; padding:5px}
+.questionnaire th {color:#c32b2b; font-size:21px}.questionnaire td:first-child {width:34px; text-align:center}
+.questionnaire td:nth-child(2) {width:40%}.questionnaire input {width:100%}
+</style><script>
+function showDemoResult(event) {
+  event.preventDefault();
+  window.open('accepted.txt', '_blank', 'noopener');
+  return false;
+}
+function showToday() {
+  document.getElementById('today').textContent = new Date().toLocaleDateString('uk-UA');
+}
+</script></head>
+<body>
+<h2>Завдання 4. Навчальна форма замовлення товару</h2>
+<form action="accepted.txt" method="post" target="_blank" onsubmit="return showDemoResult(event)" autocomplete="off">
+<label>Номер банківського рахунку (навчальне поле):
+<input type="text" name="account_number" inputmode="numeric" maxlength="34" placeholder="Номер рахунку"></label><br>
+<label>Особистий номер користувача (навчальне поле):
+<input type="text" name="personal_number" maxlength="20" placeholder="Ваш номер"></label><br>
+<label>Товари (можна вибрати декілька):
+<select name="products" multiple size="4">
+<option value="notebook">Ноутбук</option><option value="mouse">Миша</option>
+<option value="keyboard">Клавіатура</option><option value="headphones">Навушники</option>
+</select></label><br>
+<label>Коментар до замовлення:<textarea name="comment" rows="3" cols="50" placeholder="Додаткова інформація"></textarea></label><br>
+<fieldset><legend>Вид оплати</legend>
+<label class="inline"><input type="radio" name="payment" value="cash" checked> Готівковий розрахунок</label><br>
+<label class="inline"><input type="radio" name="payment" value="cashless"> Безготівковий розрахунок</label><br></fieldset>
+<fieldset><legend>Яку інформацію надати у відповіді?</legend>
+<label><input type="checkbox" name="balance" value="yes"> Дані про залишок на рахунку</label><br>
+<label><input type="checkbox" name="payments" value="yes"> Список останніх виплат по рахунку</label><br></fieldset>
+<div class="buttons"><input type="submit" value="Відправити замовлення"><input type="reset" value="Очистити форму"></div>
+</form><p class="note">Це лише демонстрація HTML-полів. Не вводьте справжні банківські реквізити: дані не передаються, замовлення не створюється.</p>
+</body></html>

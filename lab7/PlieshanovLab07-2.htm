@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Лабораторна робота №7: створення і використання форм">
+<title>Усі елементи форми — лабораторна робота №7</title><style>
+* {box-sizing:border-box} body {font-family:Arial,sans-serif; max-width:880px; margin:18px auto; padding:18px;
+color:#253d4d; line-height:1.35; background:#fbfdff} h2 {color:#244b62; margin:0 0 13px}
+form {background:#f3f9fc; border:1px solid #bcd6e3; border-radius:10px; padding:16px 19px}
+fieldset {border:1px solid #b6d0db; margin:10px 0; padding:8px 12px} legend {font-weight:bold; color:#315b72}
+label {display:block; margin:7px 0} input,select,textarea,button {font:inherit}
+input[type=text],input[type=password],input[type=email],input[type=tel],input[type=date],textarea,select {
+ border:1px solid #95b1bf; border-radius:4px; padding:5px; max-width:100%}
+textarea {width:100%} .row {display:flex; gap:14px; flex-wrap:wrap; align-items:center}
+.row label {flex:1 1 210px} .inline {display:inline-block; margin-right:14px}
+.buttons {margin-top:14px} button,input[type=submit],input[type=reset] {padding:7px 12px; margin-right:7px}
+.note {font-size:12px; color:#627481; margin:12px 0}.questionnaire {border-collapse:collapse; width:100%}
+.questionnaire td,.questionnaire th {border:1px solid #93bec4; background:#e0f7f8; padding:5px}
+.questionnaire th {color:#c32b2b; font-size:21px}.questionnaire td:first-child {width:34px; text-align:center}
+.questionnaire td:nth-child(2) {width:40%}.questionnaire input {width:100%}
+</style><script>
+function showDemoResult(event) {
+  event.preventDefault();
+  window.open('accepted.txt', '_blank', 'noopener');
+  return false;
+}
+function showToday() {
+  document.getElementById('today').textContent = new Date().toLocaleDateString('uk-UA');
+}
+</script></head>
+<body>
+<h2>Завдання 2. Приклади елементів HTML-форми</h2>
+<form action="accepted.txt" method="post" target="_blank" enctype="multipart/form-data" onsubmit="return showDemoResult(event)">
+<div class="row"><label>Ім’я: <input type="text" name="full_name" maxlength="40" placeholder="Введіть ім’я"></label><br>
+<label>Умовний пароль: <input type="password" name="demo_password" maxlength="16" autocomplete="new-password"></label><br></div>
+<label>Текстова область:<textarea name="message" rows="3" cols="50" placeholder="Введіть навчальне повідомлення"></textarea></label><br>
+<label>Оберіть день тижня: <select name="week" size="1">
+<option value="monday">Понеділок</option><option value="tuesday">Вівторок</option>
+<option value="wednesday">Середа</option><option value="thursday">Четвер</option>
+<option value="friday">П’ятниця</option><option value="saturday">Субота</option>
+<option value="sunday">Неділя</option></select></label><br>
+<fieldset><legend>Навички — декілька варіантів</legend>
+<label class="inline"><input type="checkbox" name="skill" value="html" checked> HTML</label><br>
+<label class="inline"><input type="checkbox" name="skill" value="css"> CSS</label><br>
+<label class="inline"><input type="checkbox" name="skill" value="js"> JavaScript</label><br></fieldset>
+<fieldset><legend>Зручний формат роботи — один варіант</legend>
+<label class="inline"><input type="radio" name="format" value="alone" checked> Самостійно</label><br>
+<label class="inline"><input type="radio" name="format" value="team"> У команді</label><br></fieldset>
+<label>Файл для прикладу: <input type="file" name="attachment" accept=".pdf,.txt,.png,.jpg"></label><br>
+<div class="buttons"><input type="button" value="Показати сьогоднішню дату" onclick="showToday()">
+<span id="today" aria-live="polite"></span><br><br>
+<input type="reset" value="Скасувати ввід"><input type="submit" value="Надіслати приклад"></div>
+</form><p class="note">Навчальна форма: введені дані й вибраний файл не передаються та не зберігаються. Після натискання кнопки відкривається лише текст підтвердження.</p></body></html>
