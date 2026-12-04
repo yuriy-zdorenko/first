@@ -1,0 +1,24 @@
+:root { color-scheme: light; font-family: Arial, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; color: #203044; background: #f2f5f9; }
+.page-header { color: #fff; background: linear-gradient(120deg,#15243b,#284968); }
+.header-inner { max-width: 1120px; margin: auto; padding: 38px 22px 43px; }
+.eyebrow { display: block; color: #b8d5f4; font-size: 12px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+h1 { margin: 13px 0 8px; font-size: clamp(28px,4vw,42px); }
+.page-header p { margin: 0 0 22px; color: #d8e9fa; font-size: 18px; }
+.author { font-size: 13px; color: #b6cde3; }
+.workspace { max-width: 1120px; margin: 30px auto 42px; padding: 0 18px; }
+.intro { padding: 16px 20px; border-left: 4px solid #348fe5; border-radius: 6px; background: #e6f1fd; }
+.intro p { margin: 7px 0 0; line-height: 1.45; }
+.task-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 17px; margin-top: 22px; }
+.task-card { display: flex; flex-direction: column; min-height: 285px; padding: 20px; border: 1px solid #d6e0eb; border-radius: 10px; background: #fff; box-shadow: 0 5px 15px #16334d0d; }
+.task-number { color: #1863ad; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; }
+h2 { margin: 12px 0 8px; font-size: 19px; line-height: 1.2; }
+.task-card p { margin: 0 0 18px; color: #53677a; font-size: 14px; line-height: 1.45; }
+code { padding: 2px 4px; border-radius: 3px; background: #edf2f6; color: #245177; }
+button { align-self: flex-start; margin-top: auto; padding: 9px 13px; border: 0; border-radius: 6px; background: #1c6db8; color: #fff; font: 700 13px Arial,sans-serif; cursor: pointer; }
+button:hover, button:focus-visible { background: #14538e; }
+.result { display: block; width: 100%; min-height: 46px; margin: 12px 0 0; padding: 10px 12px; border: 1px solid #dfe7ef; border-radius: 6px; background: #f7f9fc; color: #2d4357; font: 12px/1.5 monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+footer { padding: 18px; text-align: center; color: #6e8295; font-size: 12px; }
+@media (max-width: 900px) { .task-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 600px) { .task-grid { grid-template-columns: 1fr; } .task-card { min-height: 235px; } }
