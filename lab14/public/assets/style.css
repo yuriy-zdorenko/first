@@ -1,0 +1,62 @@
+/* Навчальні макети з презентації до заняття №14. Сітка розмірів — Bootstrap. */
+html, body { min-height: 100%; }
+.home-page { background: #f3f6fa; color: #1e2b3b; }
+.home-page main { max-width: 920px; }
+.home-card { display: flex; flex-direction: column; gap: .5rem; height: 100%; padding: 1.5rem; background: #fff; border: 1px solid #d7e0e9; border-radius: .75rem; color: inherit; text-decoration: none; box-shadow: 0 7px 24px #24364b12; }
+.home-card:hover, .home-card:focus-visible { border-color: #4e85c1; color: #185795; }
+.home-card strong { font-size: 1.25rem; }
+.return-link { position: fixed; right: 10px; bottom: 10px; z-index: 2; padding: 5px 9px; background: #ffffffdb; border: 1px solid #b7c2ce; border-radius: 4px; color: #344b61; font: 12px Arial, sans-serif; text-decoration: none; }
+
+/* Завдання 1. Рамка є у кожного блока, зовнішній контейнер заповнює viewport. */
+.task1-main { min-height: 100vh; display: flex; flex-direction: column; background: #fff; }
+.task1-main > .row { flex-shrink: 0; }
+.task1-main .body-row { flex: 1; }
+.task1-main .block { display: flex; align-items: center; justify-content: center; min-height: 72px; padding: 10px; border: 1px solid #c6c6c6; text-align: center; font: 16px Arial, sans-serif; }
+.task1-main .body-row .block { min-height: 120px; }
+
+@media (min-width: 1200px) {
+  .task1-main .header-left, .task1-main .footer-right { background: #f7d996; }
+  .task1-main .header-right { color: #e33131; }
+  .task1-main .footer-left { color: #144bb2; }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .task1-main .header-right, .task1-main .content-block, .task1-main .footer-left { background: #f5bac9; }
+}
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .task1-main .menu-left, .task1-main .menu-right { background: #edacf2; }
+}
+@media (max-width: 767.98px) {
+  .task1-main .block { color: #249e32; min-height: 62px; }
+  .task1-main .body-row .block { min-height: 62px; }
+}
+
+/* Завдання 2. Bootstrap задає ширину колонок; власні @media задають палітру. */
+.task2-page { background: #e0e0e0; }
+.task2-main { min-height: 100vh; display: flex; flex-direction: column; }
+.viewport-label { background: #e4e4e4; color: #949494; border: 1px solid #c4c4c4; text-align: center; font: 20px Arial, sans-serif; padding: 12px 0; }
+.tiles-row { flex: 1; }
+.tile { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 150px; border: 1px solid #c9c9c9; text-align: center; color: #fff; font-family: Arial, sans-serif; }
+.tile-number { font-size: clamp(42px, 8vw, 90px); line-height: 1.1; }
+.column-count { margin-top: 1rem; font-size: 20px; }
+.total-columns { padding: 18px 0; border: 1px solid #c6c6c6; color: #333; text-align: center; font: 20px Arial, sans-serif; }
+@media (min-width: 1200px) {
+  .tile-one { background: #4f86bf; } .tile-two { background: #ffc000; } .tile-three { background: #c60000; }
+  .viewport-range::after { content: '≥1200px'; }
+  .tile-one .column-count::after { content: '6 колонок'; } .tile-two .column-count::after, .tile-three .column-count::after { content: '3 колонки'; }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .tile-one { background: #4f86bf; } .tile-two { background: #ffc000; } .tile-three { background: #c60000; }
+  .viewport-range::after { content: '992–1199px'; }
+  .tile-one .column-count::after { content: '8 колонок'; } .tile-two .column-count::after { content: '4 колонки'; } .tile-three .column-count::after { content: '12 колонок'; }
+}
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .tile-one { background: #4f86bf; } .tile-two { background: #ffc000; } .tile-three { background: #c60000; }
+  .viewport-range::after { content: '768–991px'; }
+  .tile-one .column-count::after { content: '12 колонок'; } .tile-two .column-count::after, .tile-three .column-count::after { content: '6 колонок'; }
+}
+@media (max-width: 767.98px) {
+  .tile-one { background: #4f86bf; } .tile-two { background: #ffc000; } .tile-three { background: #c60000; }
+  .viewport-range::after { content: '≤767px'; }
+  .tile .column-count { display: none; }
+  .tile-number { font-size: 54px; }
+}

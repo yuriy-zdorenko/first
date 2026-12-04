@@ -1,0 +1,13 @@
+{
+  "name": "plieshanov-lab14-bootstrap",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "node scripts/copy-bootstrap.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bootstrap": "5.3.8",
+    "express": "5.1.0"
+  }
+}
