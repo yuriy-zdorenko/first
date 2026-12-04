@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторне заняття №15 — JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="page-header">
+    <div class="header-inner">
+      <span class="eyebrow">Веб-програмування · 301-ТН</span>
+      <h1>Лабораторне заняття №15</h1>
+      <p>Умовні конструкції та цикли в JavaScript</p>
+      <span class="author">Плєшанов Андрій Анатолійович · №13 за журналом</span>
+    </div>
+  </header>
+  <main class="workspace">
+    <section class="intro" aria-label="Інструкція">
+      <strong>Як перевірити роботу</strong>
+      <p>Натисніть кнопку в картці. Для завдань 4–6 браузер відкриє вікно введення. Завдання 3 також записує результат у консоль розробника.</p>
+    </section>
+    <div class="task-grid">
+      <article class="task-card">
+        <div class="task-number">01 · while</div>
+        <h2>Прості числа від 0 до 100</h2>
+        <p>Перебір і перевірка дільників виконуються циклами <code>while</code>.</p>
+        <button type="button" id="run-primes">Показати числа</button>
+        <pre id="primes-output" class="result" aria-live="polite">Результат з’явиться тут</pre>
+      </article>
+      <article class="task-card">
+        <div class="task-number">02 · do…while</div>
+        <h2>Нуль, парні й непарні</h2>
+        <p>Функція виводить підписи для кожного числа від 0 до 10.</p>
+        <button type="button" id="run-parity">Показати рядки</button>
+        <pre id="parity-output" class="result" aria-live="polite">Результат з’явиться тут</pre>
+      </article>
+      <article class="task-card">
+        <div class="task-number">03 · while</div>
+        <h2>Ділення числа 10000</h2>
+        <p>Ділення на 2 триває, поки результат не стане меншим за 50.</p>
+        <button type="button" id="run-division">Виконати обчислення</button>
+        <pre id="division-output" class="result" aria-live="polite">Результат з’явиться тут</pre>
+      </article>
+      <article class="task-card">
+        <div class="task-number">04 · prompt + alert</div>
+        <h2>Місяць і пора року</h2>
+        <p>Введіть ціле число від 1 до 12 в модальному вікні браузера.</p>
+        <button type="button" id="run-month">Визначити місяць</button>
+        <output id="month-output" class="result" aria-live="polite">Результат з’явиться тут</output>
+      </article>
+      <article class="task-card">
+        <div class="task-number">05 · prompt + alert</div>
+        <h2>Цельсій → Фаренгейт</h2>
+        <p>Використано формулу <code>Tf = (9/5) × Tc + 32</code>.</p>
+        <button type="button" id="run-temperature">Перевести температуру</button>
+        <output id="temperature-output" class="result" aria-live="polite">Результат з’явиться тут</output>
+      </article>
+      <article class="task-card">
+        <div class="task-number">06 · prompt + сторінка</div>
+        <h2>День тижня за номером</h2>
+        <p>Введіть число від 1 до 7: понеділок — 1, неділя — 7.</p>
+        <button type="button" id="run-weekday">Показати день</button>
+        <output id="weekday-output" class="result" aria-live="polite">Результат з’явиться тут</output>
+      </article>
+    </div>
+  </main>
+  <footer>Навчальна реалізація за презентацією до заняття №15</footer>
+</body>
+</html>
