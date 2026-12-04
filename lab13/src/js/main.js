@@ -1,0 +1,1 @@
+(function(){var input=document.getElementById('search');if(!input){return;}input.addEventListener('input',function(){var q=input.value.toLowerCase().trim();var cards=document.querySelectorAll('.poster-card');for(var i=0;i<cards.length;i++){var title=cards[i].getAttribute('data-title')||FILM_TITLES[i]||'';cards[i].hidden=q!==''&&title.indexOf(q)===-1;}});}());
