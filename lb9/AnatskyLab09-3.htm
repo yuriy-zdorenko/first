@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8">
+        <title>Про сайт: класи menu та small</title>
+        <meta name="Description" content="Лабораторна робота 9. Класи menu для меню та small для коротких інформаційних повідомлень">
+        <meta name="Keywords" content="CSS, menu, small, меню, клас">
+
+        <style type="text/css">
+            body {
+                background-color: #FFFDE7;
+                background-image: url(paper.jpg);
+                font-family: Cambria, Georgia, serif;
+                margin: 0;
+            }
+            h1 {
+                font-family: "Trebuchet MS", Arial, sans-serif;
+                color: #004D40;
+                font-size: 28pt;
+                margin-top: 0;
+            }
+            p { font-size: 13pt; line-height: 19pt; color: #212121; text-align: justify; }
+
+            /* клас menu - для пунктів меню */
+            .menu {
+                display: block;
+                font-family: "Trebuchet MS", Arial, sans-serif;
+                font-size: 12pt;
+                font-weight: bold;
+                color: #FFFFFF;
+                text-decoration: none;
+                background-color: #00796B;
+                padding: 8px 14px;
+                margin: 0 0 3px 0;
+            }
+            a.menu:hover { background-color: #FF6F00; }
+            .menu-title { background-color: #004D40; text-transform: uppercase; letter-spacing: 1px; }
+            .small {
+                font-family: Arial, sans-serif;
+                font-size: 9pt;
+                color: #607D8B;
+                margin: 2px 0;
+            }
+        </style>
+    </head>
+    <body>
+        <table width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tr valign="top">
+                <td width="190" bgcolor="#B2DFDB">
+                    <span class="menu menu-title">Меню сайту</span>
+                    <a class="menu" href="AnatskyLab09-1.htm">Планети</a>
+                    <a class="menu" href="AnatskyLab09-2.htm">Освоєння космосу</a>
+                    <a class="menu" href="AnatskyLab09-3.htm">Про сайт</a>
+                    <br>
+                    <p class="small">&nbsp;Адреса: AnatskyLab09-3.htm</p>
+                </td>
+                <td style="padding: 0 36px;">
+                    <h1>Про цей сайт</h1>
+                    <p>Сайт створено в межах лабораторної роботи з web-програмування. На сторінках зібрано короткі
+                    відомості про Сонячну систему та історію освоєння космосу.</p>
+                    <p>Ліворуч розташоване меню. Усі його пункти оформлені одним стильовим класом <b>menu</b>, тому
+                    мають однаковий вигляд і змінюють колір при наведенні курсору. Дрібні службові повідомлення -
+                    адреса сторінки, автор і дата - оформлені класом <b>small</b>.</p>
+                    <hr>
+                    <p class="small">Адреса поточної сторінки: AnatskyLab09-3.htm</p>
+                    <p class="small">Автор: Анатський</p>
+                    <p class="small">Дата останнього оновлення: грудень 2026</p>
+                </td>
+            </tr>
+        </table>
+    </body>
+</html>
