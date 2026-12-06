@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Адаптивна сторінка - Flexbox</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+        }
+
+        .wrapper {
+            width: 100%;
+            height: 100vh;
+            padding: 3px;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .block {
+            border: 1px solid white;
+        }
+
+        .top {
+            width: 80%;
+            height: 30%;
+            background: #5b9bd5;
+        }
+
+        .right {
+            width: 20%;
+            height: 60%;
+            background: #77868b;
+        }
+
+        .left {
+            width: 20%;
+            height: 15%;
+            background: #58c7ca;
+        }
+
+        .center {
+            width: 20%;
+            height: 15%;
+            background: #e46b6f;
+        }
+
+        .green {
+            width: 40%;
+            height: 30%;
+            background: #37a979;
+        }
+
+        .yellow {
+            width: 30%;
+            height: 45%;
+            background: #ffc000;
+        }
+
+        .bottom {
+            width: 100%;
+            height: 15%;
+            background: #c65911;
+        }
+
+        @media (max-width: 499px) {
+            .block {
+                width: 100%;
+                height: 14.28%;
+            }
+        }
+
+        @media (min-width: 500px) and (max-width: 749px) {
+            .top,
+            .right,
+            .bottom {
+                width: 100%;
+                height: 25%;
+            }
+
+            .left,
+            .center,
+            .green,
+            .yellow {
+                width: 50%;
+                height: 12.5%;
+            }
+        }
+
+        @media (min-width: 750px) and (max-width: 949px) {
+            .top {
+                width: 75%;
+                height: 30%;
+            }
+
+            .right {
+                width: 25%;
+                height: 60%;
+            }
+
+            .left,
+            .center {
+                width: 25%;
+                height: 15%;
+            }
+
+            .green {
+                width: 50%;
+                height: 30%;
+            }
+
+            .yellow {
+                width: 25%;
+                height: 30%;
+            }
+
+            .bottom {
+                width: 100%;
+                height: 15%;
+            }
+        }
+
+        @media (min-width: 950px) {
+            .top {
+                width: 80%;
+            }
+
+            .right {
+                width: 20%;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .wrapper {
+                padding: 3px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <div class="block top"></div>
+    <div class="block right"></div>
+
+    <div class="block left"></div>
+    <div class="block center"></div>
+
+    <div class="block green"></div>
+    <div class="block yellow"></div>
+
+    <div class="block bottom"></div>
+
+</div>
+
+</body>
+</html>
