@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота № 10 — Grid Layout</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; }
+        .wrapper { --h: max(90px, calc((100vh - 18px) / 7)); }
+        .block { border: 1px solid white; height: var(--h); }
+        .blue { background: #5b9bd5; }
+        .gray { background: #6e7d82; }
+        .cyan { background: #5bd1d1; }
+        .red { background: #e16b6b; }
+        .green { background: #31a475; }
+        .yellow { background: #ffc000; }
+        .orange { background: #c55a11; }
+
+        @media (min-width: 500px) {
+            .wrapper { --h: max(90px, calc((100vh - 15px) / 6)); }
+        }
+        @media (min-width: 750px) {
+            .wrapper { --h: max(90px, calc((100vh - 12px) / 5)); }
+        }
+        @media (min-width: 950px) {
+            .wrapper { --h: max(105px, calc((100vh - 9px) / 4)); }
+        }
+
+        .wrapper {
+            display: grid;
+            gap: 3px;
+            grid-template-areas: "b" "c" "r" "g" "y" "s" "o";
+            grid-auto-rows: var(--h);
+        }
+        .wrapper .block { height: auto; }
+        .blue { grid-area: b; }
+        .cyan { grid-area: c; }
+        .red { grid-area: r; }
+        .green { grid-area: g; }
+        .yellow { grid-area: y; }
+        .gray { grid-area: s; }
+        .orange { grid-area: o; }
+
+        @media (min-width: 500px) {
+            .wrapper {
+                grid-template-columns: 1fr 1fr;
+                grid-template-areas: "b b" "c r" "g g" "y y" "s s" "o o";
+            }
+        }
+        @media (min-width: 750px) {
+            .wrapper {
+                grid-template-columns: 3fr 3fr 4fr;
+                grid-template-areas: "b b b" "c r y" "g g y" "s s s" "o o o";
+            }
+        }
+        @media (min-width: 950px) {
+            .wrapper {
+                grid-template-columns: 2.25fr 2.25fr 3fr 2.5fr;
+                grid-template-rows: calc(var(--h) * 1.2) calc(var(--h) * .85) calc(var(--h) * 1.05) calc(var(--h) * .9);
+                grid-template-areas: "b b b s" "c r y s" "g g y s" "o o o o";
+            }
+        }
+        @media (min-width: 1200px) {
+            .wrapper { grid-template-columns: 2.4fr 2.4fr 3.2fr 2fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="block blue"></div>
+        <div class="block cyan"></div>
+        <div class="block red"></div>
+        <div class="block green"></div>
+        <div class="block yellow"></div>
+        <div class="block gray"></div>
+        <div class="block orange">
+            <br><hr width="90%">
+            <p align="right">Студент групи <i>302-ТН</i> <b>Завялов Денис</b></p>
+        </div>
+    </div>
+</body>
+</html>
