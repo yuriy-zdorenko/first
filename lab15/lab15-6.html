@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №15. Завдання 6</title>
+</head>
+<body>
+    <h2>Завдання 6. День тижня</h2>
+    <p id="result"></p>
+    <script>
+    let day = Number(prompt("Введіть число від 1 до 7:"));
+    let result;
+
+    switch (day) {
+        case 1: result = "Понеділок"; break;
+        case 2: result = "Вівторок"; break;
+        case 3: result = "Середа"; break;
+        case 4: result = "Четвер"; break;
+        case 5: result = "П’ятниця"; break;
+        case 6: result = "Субота"; break;
+        case 7: result = "Неділя"; break;
+        default: result = "Введіть ціле число від 1 до 7.";
+    }
+
+    document.getElementById("result").textContent = result;
+    </script>
+    <br><hr width="90%">
+    <p align="right">Студент групи <i>302-ТН</i> <b>Завялов Д.</b></p>
+</body>
+</html>
