@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Команди Git</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div>
+            <h1>Мій особистий блог</h1>
+            <p class="author">Денис Завялов</p>
+        </div>
+        <nav>
+            <a href="index.html">Вхід</a>
+            <a href="register.html">Реєстрація</a>
+        </nav>
+    </header>
+    <main>
+        <div class="commands">
+            <div class="column">
+                <section>
+                    <h2 class="blue">Create a Repository</h2>
+                    <p>From scratch — Create a new local repository<code>$ git init [project name]</code></p>
+                    <p>Download from an existing repository<code>$ git clone my_url</code></p>
+                </section>
+                <section>
+                    <h2 class="blue">Observe your Repository</h2>
+                    <p>List new or modified files not yet committed<code>$ git status</code></p>
+                    <p>Show the changes to files not yet staged<code>$ git diff</code></p>
+                    <p>Show the changes to staged files<code>$ git diff --cached</code></p>
+                    <p>Show all staged and unstaged file changes<code>$ git diff HEAD</code></p>
+                    <p>Show the changes between two commit ids<code>$ git diff commit1 commit2</code></p>
+                    <p>List the change dates and authors for a file<code>$ git blame [file]</code></p>
+                    <p>Show the file changes for a commit id and/or file<code>$ git show [commit]:[file]</code></p>
+                    <p>Show full change history<code>$ git log</code></p>
+                    <p>Show change history for file/directory including diffs<code>$ git log -p [file/directory]</code></p>
+                </section>
+            </div>
+            <div class="column">
+                <section>
+                    <h2 class="green">Working with Branches</h2>
+                    <p>List all local branches<code>$ git branch</code></p>
+                    <p>List all branches, local and remote<code>$ git branch -av</code></p>
+                    <p>Switch to a branch, my_branch, and update working directory<code>$ git checkout my_branch</code></p>
+                    <p>Create a new branch called new_branch<code>$ git branch new_branch</code></p>
+                    <p>Delete the branch called my_branch<code>$ git branch -d my_branch</code></p>
+                    <p>Merge branch_a into branch_b<code>$ git checkout branch_b</code><code>$ git merge branch_a</code></p>
+                    <p>Tag the current commit<code>$ git tag my_tag</code></p>
+                </section>
+            </div>
+            <div class="column">
+                <section>
+                    <h2 class="darkgreen">Make a change</h2>
+                    <p>Stages the file, ready for commit<code>$ git add [file]</code></p>
+                    <p>Stage all changed files, ready for commit<code>$ git add .</code></p>
+                    <p>Commit all staged files to versioned history<code>$ git commit -m &quot;commit message&quot;</code></p>
+                    <p>Commit all your tracked files to versioned history<code>$ git commit -am &quot;commit message&quot;</code></p>
+                    <p>Unstages file, keeping the file changes<code>$ git reset [file]</code></p>
+                    <p>Revert everything to the last commit<code>$ git reset --hard</code></p>
+                </section>
+            </div>
+            <div class="column">
+                <section>
+                    <h2 class="orange">Synchronize</h2>
+                    <p>Get the latest changes from origin (no merge)<code>$ git fetch</code></p>
+                    <p>Fetch the latest changes from origin and merge<code>$ git pull</code></p>
+                    <p>Fetch the latest changes from origin and rebase<code>$ git pull --rebase</code></p>
+                    <p>Push local changes to the origin<code>$ git push</code></p>
+                </section>
+                <section>
+                    <h2 class="orange">Finally!</h2>
+                    <p>When in doubt, use git help<code>$ git command --help</code></p>
+                    <p>Or visit <a href="https://training.github.com/">https://training.github.com/</a> for official GitHub training.</p>
+                </section>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>Розробник: студент групи 302-ТН Завялов Д.</p>
+    </footer>
+</body>
+</html>
