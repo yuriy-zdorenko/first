@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №15. Завдання 4</title>
+</head>
+<body>
+    <h2>Завдання 4. Місяць та пора року</h2>
+    <p>Для повторного введення оновіть сторінку.</p>
+    <script>
+    let month = Number(prompt("Введіть номер місяця від 1 до 12:"));
+    let months = ["Січень", "Лютий", "Березень", "Квітень", "Травень", "Червень",
+                  "Липень", "Серпень", "Вересень", "Жовтень", "Листопад", "Грудень"];
+    let season;
+
+    if (Number.isInteger(month) && month >= 1 && month <= 12) {
+        if (month == 12 || month <= 2) {
+            season = "зима";
+        } else if (month <= 5) {
+            season = "весна";
+        } else if (month <= 8) {
+            season = "літо";
+        } else {
+            season = "осінь";
+        }
+        alert(months[month - 1] + " – " + season);
+    } else {
+        alert("Введіть ціле число від 1 до 12.");
+    }
+    </script>
+    <br><hr width="90%">
+    <p align="right">Студент групи <i>302-ТН</i> <b>Завялов Д.</b></p>
+</body>
+</html>

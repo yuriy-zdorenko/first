@@ -1,0 +1,107 @@
+$title-bg: #202122;
+$link-color: #aaaaaa;
+
+.section-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: $title-bg;
+    padding: 14px 40px 14px 58px;
+}
+.section-title h2 {
+    margin: 0;
+    font-size: 24px;
+}
+.section-title a {
+    color: $link-color;
+    font-weight: bold;
+    font-size: 17px;
+}
+.gallery {
+    position: relative;
+    padding: 12px 33px;
+    background: #141414;
+}
+#series .section-title {
+    background: #2b2d2e;
+}
+#series .gallery {
+    background: #223442;
+}
+.films {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+.films::-webkit-scrollbar {
+    display: none;
+}
+.film {
+    flex: 0 0 calc((100% - 168px) / 8);
+    min-width: 130px;
+    text-align: center;
+    color: $link-color;
+    font-size: 17px;
+    line-height: 1.35;
+    font-weight: bold;
+    padding-bottom: 5px;
+}
+.film img {
+    width: 100%;
+    aspect-ratio: 165 / 250;
+    display: block;
+    margin-bottom: 5px;
+}
+.film a {
+    display: block;
+}
+.arrow {
+    position: absolute;
+    top: 38%;
+    border: none;
+    background: transparent;
+    color: #777777;
+    font-size: 30px;
+    cursor: pointer;
+    padding: 0;
+}
+.left {
+    left: 3px;
+}
+.right {
+    right: 3px;
+}
+.bottom {
+    display: flex;
+}
+#news {
+    width: 60%;
+}
+#comments {
+    width: 40%;
+}
+@media (max-width: 700px) {
+    header {
+        padding: 10px;
+    }
+    nav ul {
+        gap: 12px;
+    }
+    .section-title {
+        padding: 12px;
+    }
+    .section-title h2 {
+        font-size: 18px;
+    }
+    .section-title a {
+        font-size: 14px;
+    }
+    .bottom {
+        display: block;
+    }
+    #news, #comments {
+        width: 100%;
+    }
+}

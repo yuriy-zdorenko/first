@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №15. Завдання 5</title>
+</head>
+<body>
+    <h2>Завдання 5. Температура за Фаренгейтом</h2>
+    <p>Для повторного введення оновіть сторінку.</p>
+    <script>
+    let input = prompt("Введіть температуру за Цельсієм:");
+    if (input !== null && input.trim() !== "" && Number.isFinite(Number(input))) {
+        let Tc = Number(input);
+        let Tf = (9 / 5) * Tc + 32;
+        alert("Температура за Фаренгейтом: " + Tf + " °F");
+    } else {
+        alert("Введіть числове значення температури.");
+    }
+    </script>
+    <br><hr width="90%">
+    <p align="right">Студент групи <i>302-ТН</i> <b>Завялов Д.</b></p>
+</body>
+</html>

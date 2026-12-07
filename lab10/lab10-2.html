@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота № 10 — Flexbox</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; }
+        .wrapper { --h: max(90px, calc((100vh - 18px) / 7)); }
+        .block { border: 1px solid white; height: var(--h); }
+        .blue { background: #5b9bd5; }
+        .gray { background: #6e7d82; }
+        .cyan { background: #5bd1d1; }
+        .red { background: #e16b6b; }
+        .green { background: #31a475; }
+        .yellow { background: #ffc000; }
+        .orange { background: #c55a11; }
+
+        @media (min-width: 500px) {
+            .wrapper { --h: max(90px, calc((100vh - 15px) / 6)); }
+        }
+        @media (min-width: 750px) {
+            .wrapper { --h: max(90px, calc((100vh - 12px) / 5)); }
+        }
+        @media (min-width: 950px) {
+            .wrapper { --h: max(105px, calc((100vh - 9px) / 4)); }
+            .blue { height: calc(var(--h) * 1.2); }
+            .cyan, .red { height: calc(var(--h) * .85); }
+            .green { height: calc(var(--h) * 1.05); }
+            .yellow { height: calc(var(--h) * 1.9 + 3px); }
+            .gray { height: calc(var(--h) * 3.1 + 6px); }
+            .orange { height: calc(var(--h) * .9); }
+        }
+
+        .wrapper, .main, .left, .middle, .stack, .pair {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+        @media (min-width: 500px) {
+            .pair { flex-direction: row; }
+            .cyan, .red { flex: 1; }
+        }
+        @media (min-width: 750px) {
+            .middle { flex-direction: row; }
+            .stack { flex: 3; }
+            .yellow { flex: 2; height: calc(var(--h) * 2 + 3px); }
+        }
+        @media (min-width: 950px) {
+            .main { flex-direction: row; }
+            .left { flex: 3; }
+            .gray { flex: 1; }
+            .yellow { height: calc(var(--h) * 1.9 + 3px); }
+        }
+        @media (min-width: 1200px) {
+            .left { flex: 4; }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="main">
+            <div class="left">
+                <div class="block blue"></div>
+                <div class="middle">
+                    <div class="stack">
+                        <div class="pair">
+                            <div class="block cyan"></div>
+                            <div class="block red"></div>
+                        </div>
+                        <div class="block green"></div>
+                    </div>
+                    <div class="block yellow"></div>
+                </div>
+            </div>
+            <div class="block gray"></div>
+        </div>
+        <div class="block orange">
+            <br><hr width="90%">
+            <p align="right">Студент групи <i>302-ТН</i> <b>Завялов Денис</b></p>
+        </div>
+    </div>
+</body>
+</html>

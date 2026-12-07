@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    background: white;
+    color: black;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+header {
+    background: #42a5ed;
+    border-bottom: 3px solid #e65342;
+    padding: 8px 2%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h1 { margin: 0; font-size: 26px; }
+.author { color: white; font-weight: bold; margin: 0 0 0 25px; }
+nav a { color: black; text-decoration: none; margin-left: 15px; }
+nav a:hover { text-decoration: underline; }
+main { flex: 1; }
+footer {
+    background: #243238;
+    color: white;
+    text-align: center;
+    padding: 24px 10px;
+    font-size: 13px;
+}
+footer p { margin: 4px; }
+.registration {
+    width: 330px;
+    max-width: 90%;
+    margin: 18px auto 32px;
+    border: 1px solid #aaa;
+    background: #fafafa;
+}
+.registration h2 {
+    background: #42a5ed;
+    color: white;
+    font-size: 17px;
+    text-align: center;
+    margin: 0;
+    padding: 10px;
+}
+form { padding: 15px; }
+label { display: block; font-size: 12px; margin-bottom: 5px; }
+input, select {
+    width: 100%;
+    box-sizing: border-box;
+    height: 30px;
+    border: 1px solid #ddd;
+    background: white;
+    margin-bottom: 12px;
+}
+.submit { text-align: right; }
+.commands {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 12px 0;
+}
+.column { width: 25%; padding: 0 10px; box-sizing: border-box; }
+.column h2 { font-size: 22px; margin: 0 0 8px; }
+.column section { margin-bottom: 24px; }
+.column p { margin: 0 0 12px; font-size: 14px; }
+code { display: block; font-weight: bold; overflow-wrap: anywhere; }
+.blue { color: #579db5; }
+.green { color: #78af26; }
+.darkgreen { color: #59852d; }
+.orange { color: #ed5a29; }
+@media (max-width: 750px) {
+    .column { width: 50%; }
+}
+@media (max-width: 500px) {
+    .column { width: 100%; }
+    header { flex-wrap: wrap; }
+}

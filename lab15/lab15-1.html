@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №15. Завдання 1</title>
+</head>
+<body>
+    <h2>Завдання 1. Прості числа від 0 до 100</h2>
+    <p id="result"></p>
+    <script>
+    let n = 2;
+    let result = "";
+
+    while (n <= 100) {
+        let d = 2;
+        let prime = true;
+
+        while (d < n) {
+            if (n % d == 0) {
+                prime = false;
+                break;
+            }
+            d++;
+        }
+
+        if (prime) {
+            result += n + " ";
+        }
+        n++;
+    }
+
+    document.getElementById("result").textContent = result;
+    </script>
+    <br><hr width="90%">
+    <p align="right">Студент групи <i>302-ТН</i> <b>Завялов Д.</b></p>
+</body>
+</html>

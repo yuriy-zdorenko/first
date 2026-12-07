@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Лабораторна робота 14. Завдання 1</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        .block {
+            border: 1px solid #ccc;
+            background-color: white;
+            text-align: center;
+            min-height: 60px;
+            padding: 5px;
+            color: green;
+            font-size: 22px;
+        }
+        .top, .bottom { flex: 2; }
+        .middle { flex: 3; }
+
+        @media (min-width: 768px) {
+            .block { color: black; font-size: 16px; }
+            .top, .bottom { flex: 1; }
+            .left-menu, .right-menu { background-color: #f2b0fa; }
+            .right-header, .content { font-size: 24px; }
+        }
+        @media (min-width: 992px) {
+            .middle { flex: 1; }
+            .block { font-size: 16px; background-color: white; }
+            .right-header, .content, .left-footer { background-color: pink; }
+        }
+        @media (min-width: 1200px) {
+            .block { background-color: white; }
+            .left-header, .right-footer { background-color: #f5d799; }
+            .right-header { color: red; font-weight: bold; }
+            .left-footer { color: blue; font-weight: bold; }
+        }
+    </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <div class="container-fluid px-0 d-flex flex-column flex-grow-1" id="wrapper">
+        <div class="row g-0 top">
+            <div class="col-12 col-md-6 col-lg-4 col-xl-8 block left-header">Левая часть шапки</div>
+            <div class="col-12 col-md-6 col-lg-8 col-xl-4 block right-header">Правая часть шапки</div>
+        </div>
+        <div class="row g-0 middle">
+            <div class="col-12 col-lg-2 block left-menu">Левое меню</div>
+            <div class="col-12 col-lg-8 block content">Контент</div>
+            <div class="col-12 col-lg-2 block right-menu">Правое меню</div>
+        </div>
+        <div class="row g-0 bottom">
+            <div class="col-12 col-md-6 col-lg-8 col-xl-3 block left-footer">Левая часть подвала</div>
+            <div class="col-12 col-md-6 col-lg-4 col-xl-9 block right-footer">Правая часть подвала</div>
+        </div>
+    </div>
+    <br><hr width="90%" class="mx-auto my-1">
+    <p align="right" class="mb-1 me-2">Студент групи <i>302-ТН</i> <b>Завялов Д.</b></p>
+</body>
+</html>

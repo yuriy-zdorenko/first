@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Реєстрація</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div>
+            <h1>Мій особистий блог</h1>
+            <p class="author">Денис Завялов</p>
+        </div>
+        <nav>
+            <a href="index.html">Вхід</a>
+            <a href="register.html">Реєстрація</a>
+        </nav>
+    </header>
+    <main>
+        <div class="registration">
+            <h2>Реєстрація користувача</h2>
+            <form onsubmit="return false;">
+                <label for="surname">Прізвище</label>
+                <input type="text" id="surname" name="surname" required>
+
+                <label for="name">Ім’я</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="login">Логін</label>
+                <input type="text" id="login" name="login" required>
+
+                <label for="group">Навчальна група</label>
+                <select id="group" name="group">
+                    <option>302-ТН</option>
+                </select>
+
+                <label for="password">Пароль</label>
+                <input type="password" id="password" name="password" required>
+
+                <label for="confirm">Підтвердження паролю</label>
+                <input type="password" id="confirm" name="confirm" required>
+
+                <div class="submit"><button type="submit">Зареєструватись</button></div>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <p>Розробник: студент групи 302-ТН Завялов Д.</p>
+    </footer>
+</body>
+</html>
