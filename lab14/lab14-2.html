@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Лабораторна робота 14. Завдання 2</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        .block {
+            border: 1px solid #ccc;
+            color: white;
+            font-size: 40px;
+            text-align: center;
+            min-height: 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .one { background-color: #4f81be; }
+        .two { background-color: #ffc001; }
+        .three { background-color: #c10001; }
+        .info {
+            background-color: #e5e5e5;
+            color: #777;
+            text-align: center;
+            border: 1px solid #ccc;
+            padding: 4px;
+        }
+        .columns { display: none; font-size: 18px; }
+        .width-lg, .width-md, .width-xl { display: none; }
+
+        @media (min-width: 768px) {
+            .block { color: white; font-size: 48px; }
+            .width-xs { display: none; }
+            .width-md { display: inline; }
+            .two .columns, .three .columns { display: block; }
+        }
+        @media (min-width: 992px) {
+            .width-md { display: none; }
+            .width-lg { display: inline; }
+            .one .columns { display: block; }
+            .three .columns { display: none; }
+        }
+        @media (min-width: 1200px) {
+            .block { color: white; font-size: 64px; }
+            .width-lg { display: none; }
+            .width-xl { display: inline; }
+            .three .columns { display: block; }
+        }
+        @media (max-width: 767.98px) {
+            .block { color: white; font-size: 32px; }
+        }
+    </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <div class="container-fluid px-0 d-flex flex-column flex-grow-1" id="wrapper">
+        <div class="info">
+            <span class="width-xl">ширина viewport ≥ 1200px</span>
+            <span class="width-lg">ширина viewport 992px – 1199.98px</span>
+            <span class="width-md">768px – 991.98px</span>
+            <span class="width-xs">≤ 767.98px</span>
+        </div>
+        <div class="row g-0 flex-grow-1">
+            <div class="col-12 col-lg-8 col-xl-6 block one">
+                #1
+                <span class="columns"><span class="d-none d-xl-inline">6 колонок</span><span class="d-xl-none">8 колонок</span></span>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 col-xl-3 block two">
+                #2
+                <span class="columns"><span class="d-lg-none">6 колонок</span><span class="d-none d-lg-inline d-xl-none">4 колонки</span><span class="d-none d-xl-inline">3 колонки</span></span>
+            </div>
+            <div class="col-12 col-md-6 col-lg-12 col-xl-3 block three">
+                #3
+                <span class="columns"><span class="d-lg-none">6 колонок</span><span class="d-none d-xl-inline">3 колонки</span></span>
+            </div>
+        </div>
+        <div class="info" style="color: black;">12 колонок</div>
+    </div>
+    <br><hr width="90%" class="mx-auto my-1">
+    <p align="right" class="mb-1 me-2">Студент групи <i>302-ТН</i> <b>Завялов Д.</b></p>
+</body>
+</html>
