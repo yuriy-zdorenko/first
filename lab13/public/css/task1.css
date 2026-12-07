@@ -1,0 +1,27 @@
+html, body { height: 100%; margin: 0; }
+.main { min-height: 100vh; display: flex; flex-direction: column; }
+.block {
+    border: 1px solid #ccc;
+    padding: 20px;
+    text-align: center;
+    background: white;
+    color: green;
+}
+
+@media (min-width: 768px) {
+    .block { color: black; }
+    .menu-left, .menu-right { background: #f0b3f5; }
+}
+
+@media (min-width: 992px) {
+    .main .row:nth-child(2) { flex: 1; }
+    .menu-left, .menu-right { background: white; }
+    .header-right, .content, .footer-left { background: pink; }
+}
+
+@media (min-width: 1200px) {
+    .header-right, .content, .footer-left { background: white; }
+    .header-left, .footer-right { background: #f5d799; }
+    .header-right { color: red; }
+    .footer-left { color: blue; }
+}
