@@ -1,0 +1,38 @@
+html, body { height: 100%; margin: 0; }
+.main { height: 100vh; }
+.box {
+    border: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    min-height: 33.33vh;
+    color: white;
+}
+.row { align-content: stretch; }
+
+@media (max-width: 767px) {
+    .box1 { background: #4f81bd; color: white; }
+    .box2 { background: #ffc000; color: white; }
+    .box3 { background: #c00000; color: white; }
+    .box { width: 100%; flex: 0 0 100%; }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .box1 { background: #4f81bd; }
+    .box2 { background: #ffc000; }
+    .box3 { background: #c00000; }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    .box1 { background: #4f81bd; }
+    .box2 { background: #ffc000; }
+    .box3 { background: #c00000; }
+}
+
+@media (min-width: 1200px) {
+    .box { min-height: 100vh; }
+    .box1 { background: #4f81bd; }
+    .box2 { background: #ffc000; }
+    .box3 { background: #c00000; }
+}
