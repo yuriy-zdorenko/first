@@ -1,0 +1,136 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #333;
+}
+
+.site-header {
+    background: #2196f3;
+    color: #fff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.site-header h1 { font-size: 20px; margin-bottom: 3px; }
+.site-header .author { font-size: 13px; opacity: .9; }
+.top-nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+.top-nav a:hover { text-decoration: underline; }
+
+.register-wrap {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 15px;
+}
+
+.register-form {
+    background: #fff;
+    padding: 30px;
+    width: 420px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+
+.register-form h2 {
+    text-align: center;
+    color: #2196f3;
+    background: #e3f2fd;
+    padding: 12px;
+    margin: -30px -30px 25px;
+    border-bottom: 1px solid #ddd;
+    font-size: 18px;
+}
+
+.register-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 13px;
+    color: #555;
+}
+
+.register-form input,
+.register-form select {
+    width: 100%;
+    padding: 9px 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 14px;
+    background: #fff;
+}
+
+.form-actions { text-align: right; }
+
+.register-form button {
+    padding: 9px 18px;
+    background: #e0e0e0;
+    border: 1px solid #bbb;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.register-form button:hover { background: #d0d0d0; }
+
+.git-title {
+    text-align: center;
+    margin: 30px 0 10px;
+    color: #37474f;
+}
+
+.git-section {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin: 25px auto;
+    max-width: 850px;
+    padding: 20px 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.06);
+}
+.git-section h2 {
+    color: #2196f3;
+    border-bottom: 2px solid #2196f3;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+.cmd-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 8px 0;
+    border-bottom: 1px dashed #e0e0e0;
+    font-size: 14px;
+}
+.cmd-row:last-child { border-bottom: none; }
+.cmd-desc { color: #333; }
+.cmd-code {
+    background: #263238;
+    color: #a5d6a7;
+    padding: 3px 10px;
+    border-radius: 3px;
+    font-family: Consolas, monospace;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+.site-footer {
+    background: #37474f;
+    color: #fff;
+    text-align: center;
+    padding: 18px;
+    font-size: 13px;
+    margin-top: auto;
+}
