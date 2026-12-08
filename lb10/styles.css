@@ -19,7 +19,28 @@ body {
   border: 1px solid #fff;
 }
 
-.block-1 { background: #74a6d1; }
+.block-1 {
+  position: relative;
+  background: #74a6d1;
+}
+
+.registration-link {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  padding: 7px 10px;
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.18);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.registration-link:hover,
+.registration-link:focus-visible {
+  background: rgba(0, 0, 0, 0.32);
+  text-decoration: underline;
+}
 .block-2 { background: #9edfe0; }
 .block-3 { background: #f7aeb5; }
 .block-4 { background: #ffd24a; }
