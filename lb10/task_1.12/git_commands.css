@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+.site-shell {
+  display: flex;
+  width: 95%;
+  min-height: 100vh;
+  margin: 0 auto;
+  flex-direction: column;
+}
+
+.site-header {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 20px;
+  border-bottom: 2px solid #e64b45;
+  background: #399fe8;
+  color: #fff;
+}
+
+.brand h1,
+.brand p,
+.site-footer p {
+  margin: 0;
+}
+
+.brand h1 {
+  font-size: 19px;
+}
+
+.brand p {
+  margin-top: 1px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #123b55;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.site-nav a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  text-decoration: underline;
+}
+
+.commands-grid {
+  display: grid;
+  flex: 1;
+  padding: 8px 9% 12px;
+  align-content: start;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 34px;
+}
+
+.command-column {
+  min-width: 0;
+}
+
+.command-group {
+  margin-bottom: 12px;
+}
+
+.command-group h2 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  line-height: 1.2;
+}
+
+.create h2,
+.observe h2 {
+  color: #428aa0;
+}
+
+.branches h2,
+.changes h2 {
+  color: #78a849;
+}
+
+.synchronize h2,
+.finally h2 {
+  color: #d96f45;
+}
+
+.command-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.command-list li {
+  margin-bottom: 9px;
+}
+
+.command-list p {
+  margin: 0 0 2px;
+  color: #444;
+  font-size: 10px;
+  line-height: 1.25;
+}
+
+.command-list code {
+  display: block;
+  color: #171717;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 10px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.command-list .warning {
+  color: #8b4e14;
+}
+
+.help-link {
+  color: #287eaa;
+}
+
+.site-footer {
+  display: flex;
+  min-height: 82px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 3px;
+  background: #263238;
+  color: #d5dcdf;
+  font-size: 10px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .commands-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 520px) {
+  .site-header {
+    align-items: flex-start;
+    padding: 8px 12px;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .commands-grid {
+    padding: 14px 12px;
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
