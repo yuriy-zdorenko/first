@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Реєстрація користувача</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="logo">
+        <h1>Мій особистий блог</h1>
+        <span class="author">Владислав Бублик</span>
+    </div>
+    <nav class="top-nav">
+        <a href="#">Вхід</a>
+        <a href="index.html">Реєстрація</a>
+    </nav>
+</header>
+
+<main class="register-wrap">
+    <form class="register-form" action="#" method="post">
+        <h2>Реєстрація користувача</h2>
+
+        <label for="surname">Прізвище</label>
+        <input type="text" id="surname" name="surname">
+
+        <label for="name">Ім'я</label>
+        <input type="text" id="name" name="name">
+
+        <label for="login">Логин</label>
+        <input type="text" id="login" name="login">
+
+        <label for="group">Навчальна група</label>
+        <select id="group" name="group">
+            <option value="281">281</option>
+            <option value="282">282</option>
+            <option value="283">283</option>
+        </select>
+
+        <label for="password">Пароль</label>
+        <input type="password" id="password" name="password">
+
+        <label for="password2">Підтвердження паролю</label>
+        <input type="password" id="password2" name="password2">
+
+        <div class="form-actions">
+            <button type="submit">Зареєструватись</button>
+        </div>
+    </form>
+</main>
+
+<footer class="site-footer">
+    <p>© Всі права захищені.</p>
+</footer>
+
+</body>
+</html>
