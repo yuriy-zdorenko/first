@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кінотеатр - Gulp Project</title>
+    <link rel="stylesheet" href="dist/css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">KINO<span>UROK</span></div>
+        <nav class="top-nav">
+            <ul>
+                <li><a href="#">ФІЛЬМИ</a></li>
+                <li><a href="#">СЕРІАЛИ</a></li>
+                <li><a href="#">МУЛЬТФІЛЬМИ</a></li>
+                <li><a href="#">ПІДБІРКИ</a></li>
+                <li><a href="#">СПИЛЬНОТА</a></li>
+                <li><a href="#">АНОНСИ</a></li>
+            </ul>
+        </nav>
+        <div class="user-actions">
+            <a href="#">Авторизація</a>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <!-- Секція 1 -->
+        <section class="movie-section">
+            <div class="section-header">
+                <h2><a href="#">Найкращі мультфільми</a></h2>
+                <a href="#" class="view-all">Всі мультфільми &rarr;</a>
+            </div>
+            <div class="movie-grid">
+                <!-- Картка 1 -->
+                <div class="movie-card">
+                    <a href="#">
+                        <div class="poster">
+                            <!-- Тут має бути зображення, для прикладу ставимо фон -->
+                            <img src="app/images/poster1.jpg" alt="Моя незграбна фея" onerror="this.style.display='none'; this.parentNode.classList.add('placeholder')">
+                        </div>
+                        <h3>Моя незграбна фея</h3>
+                    </a>
+                </div>
+                <!-- Картка 2 -->
+                <div class="movie-card">
+                    <a href="#">
+                        <div class="poster">
+                            <img src="app/images/poster2.jpg" alt="Полум'яне серце" onerror="this.style.display='none'; this.parentNode.classList.add('placeholder')">
+                        </div>
+                        <h3>Полум'яне серце / Вогняне серце</h3>
+                    </a>
+                </div>
+                <!-- Картка 3 -->
+                <div class="movie-card">
+                    <a href="#">
+                        <div class="poster">
+                            <img src="app/images/poster3.jpg" alt="Базз Рятівник" onerror="this.style.display='none'; this.parentNode.classList.add('placeholder')">
+                        </div>
+                        <h3>Базз Рятівник</h3>
+                    </a>
+                </div>
+                <!-- Картка 4 -->
+                <div class="movie-card">
+                    <a href="#">
+                        <div class="poster">
+                            <img src="app/images/poster4.jpg" alt="Вовча ватага" onerror="this.style.display='none'; this.parentNode.classList.add('placeholder')">
+                        </div>
+                        <h3>Вовча ватага</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="movie-section">
+            <div class="section-header">
+                <h2><a href="#">Мультсеріали</a></h2>
+                <a href="#" class="view-all">Всі мультсеріали &rarr;</a>
+            </div>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <a href="#">
+                        <div class="poster">
+                            <img src="app/images/serial1.jpg" alt="Совайний Дім" onerror="this.style.display='none'; this.parentNode.classList.add('placeholder')">
+                        </div>
+                        <h3>Совайний Дім</h3>
+                    </a>
+                </div>
+                <div class="movie-card">
+                    <a href="#">
+                        <div class="poster">
+                            <img src="app/images/serial2.jpg" alt="Дрони вбивці" onerror="this.style.display='none'; this.parentNode.classList.add('placeholder')">
+                        </div>
+                        <h3>Дрони вбивці</h3>
+                    </a>
+                </div>
+                <div class="movie-card">
+                    <a href="#">
+                        <div class="poster">
+                            <img src="app/images/serial3.jpg" alt="Лего Ніндзяго" onerror="this.style.display='none'; this.parentNode.classList.add('placeholder')">
+                        </div>
+                        <h3>Лего Ніндзяго: Майстри Спінжитсу</h3>
+                    </a>
+                </div>
+                <div class="movie-card">
+                    <a href="#">
+                        <div class="poster">
+                            <img src="app/images/serial4.jpg" alt="My Little Pony" onerror="this.style.display='none'; this.parentNode.classList.add('placeholder')">
+                        </div>
+                        <h3>My Little Pony: Залиш свою</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-nav">
+            <a href="#">Новини</a>
+            <a href="#">Всі новини &rarr;</a>
+            <a href="#">Кращі коментарі</a>
+        </div>
+    </footer>
+
+</body>
+</html>
