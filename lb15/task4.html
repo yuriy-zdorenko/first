@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 4</title>
+</head>
+<body>
+    <h2>Завдання 4. Визначення пори року та назви місяця</h2>
+    <p>Оновіть сторінку, щоб ввести число ще раз.</p>
+
+    <script>
+        let month = parseInt(prompt("Введіть число від 1 до 12:"));
+
+        if (month >= 1 && month <= 12) {
+            let season = "";
+            let monthName = "";
+
+            if (month === 12 || month === 1 || month === 2) season = "Зима";
+            else if (month >= 3 && month <= 5) season = "Весна";
+            else if (month >= 6 && month <= 8) season = "Літо";
+            else season = "Осінь";
+
+            switch (month) {
+                case 1: monthName = "Січень"; break;
+                case 2: monthName = "Лютий"; break;
+                case 3: monthName = "Березень"; break;
+                case 4: monthName = "Квітень"; break;
+                case 5: monthName = "Травень"; break;
+                case 6: monthName = "Червень"; break;
+                case 7: monthName = "Липень"; break;
+                case 8: monthName = "Серпень"; break;
+                case 9: monthName = "Вересень"; break;
+                case 10: monthName = "Жовтень"; break;
+                case 11: monthName = "Листопад"; break;
+                case 12: monthName = "Грудень"; break;
+            }
+            alert(`Місяць: ${monthName}. Пора року: ${season}.`);
+        } else {
+            alert("Некоректне число. Введіть від 1 до 12.");
+        }
+    </script>
+</body>
+</html>

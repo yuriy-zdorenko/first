@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 3</title>
+</head>
+<body>
+    <h2>Завдання 3. Ділення числа 10000 на 2</h2>
+    <div id="result"></div>
+
+    <script>
+        let numb = 10000;
+        let result = numb;
+        let counter = 0;
+
+        while (result >= 50) {
+            result = result / 2;
+            counter++;
+        }
+
+        let text = `Початкове число: ${numb}<br>Результат (result): ${result}<br>Кількість ітерацій (counter): ${counter}`;
+        document.getElementById('result').innerHTML = text;
+
+        console.log("Результат:", result);
+        console.log("Кількість ітерацій:", counter);
+    </script>
+</body>
+</html>
