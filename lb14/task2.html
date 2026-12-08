@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Заняття 14 — Завдання 2 (Bootstrap)</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .main-wrapper {
+      width: 100%;
+      min-height: 100vh;
+      background-color: #e5e5e5;
+    }
+
+    .grid-block {
+      border: 1px solid #b5b5b5;
+      min-height: 220px;
+      color: #ffffff;
+      font-size: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .block-1 {
+      background-color: #4f81bd;
+    }
+
+    .block-2 {
+      background-color: #ffc000;
+    }
+
+    .block-3 {
+      background-color: #c00000;
+    }
+
+    /* Пользовательские @media правила под размеры экранов */
+    @media (max-width: 1199.98px) {
+      .grid-block {
+        min-height: 180px;
+      }
+    }
+
+    @media (min-width: 768px) and (max-width: 991.98px) {
+      .grid-block {
+        font-size: 42px;
+      }
+    }
+
+    @media (max-width: 767.98px) {
+      .grid-block {
+        min-height: 140px;
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container-fluid p-0 main-wrapper">
+    <div class="row g-0">
+      <div class="col-12 col-md-12 col-lg-8 col-xl-6 grid-block block-1">#1</div>
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3 grid-block block-2">#2</div>
+      <div class="col-12 col-md-6 col-lg-12 col-xl-3 grid-block block-3">#3</div>
+    </div>
+  </div>
+</body>
+</html>
