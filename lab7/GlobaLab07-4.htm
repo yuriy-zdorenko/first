@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №7 — Замовлення товару (Завдання 4)</title>
+</head>
+<body bgcolor="#F8FAFC" text="#0F172A">
+    <h2>Завдання 4. Форма замовлення товару</h2>
+    <form action="GlobaLab07-result.htm" method="get" target="_blank">
+        <table border="1" cellpadding="8" cellspacing="0" bgcolor="#FFFFFF" width="680">
+            <tr>
+                <td width="250"><b>Номер банківського рахунку:</b></td>
+                <td><input type="text" name="bank_account" size="35" placeholder="UA00 0000 0000 0000 0000 0000 00000"></td>
+            </tr>
+            <tr>
+                <td><b>Особистий номер користувача:</b></td>
+                <td><input type="text" name="user_id" size="25" value="USR-303-05"></td>
+            </tr>
+            <tr>
+                <td valign="top"><b>Список товарів<br><small>(Ctrl + клік для вибору кількох):</small></b></td>
+                <td>
+                    <select name="products" size="5" multiple style="width: 320px;">
+                        <option value="laptop" selected>Ноутбук Lenovo IdeaPad 5</option>
+                        <option value="monitor">Монітор Dell 27" IPS</option>
+                        <option value="mouse" selected>Бездротова миша Logitech</option>
+                        <option value="keyboard">Механічна клавіатура Keychron</option>
+                        <option value="ssd">Зовнішній SSD Samsung 1TB</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td valign="top"><b>Коментарі до замовлення:</b></td>
+                <td><textarea name="comments" rows="4" cols="45" placeholder="Вкажіть зручний час доставки або побажання..."></textarea></td>
+            </tr>
+            <tr>
+                <td><b>Вид оплати:</b></td>
+                <td>
+                    <input type="radio" name="payment" value="cash"> Готівковий розрахунок<br>
+                    <input type="radio" name="payment" value="cashless" checked> Безготівковий розрахунок
+                </td>
+            </tr>
+            <tr>
+                <td><b>Додаткова інформація у відповіді:</b></td>
+                <td>
+                    <input type="checkbox" name="balance" value="yes" checked> Дані про залишки на рахунку<br>
+                    <input type="checkbox" name="payments_list" value="yes"> Список останніх виплат по рахунку
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Оформити замовлення">
+                    &nbsp;&nbsp;
+                    <input type="reset" value="Очистити форму">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

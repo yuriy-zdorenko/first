@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №7 — Анкета (Завдання 3)</title>
+    <style>
+        body { font-family: "Times New Roman", serif; background: #ffffff; margin: 20px; }
+        table.anketa { border-collapse: separate; border-spacing: 3px; background: #e0ffff; border: 2px solid #7f9db9; width: 620px; }
+        table.anketa td { border: 1px solid #8faec7; padding: 6px 8px; vertical-align: middle; font-size: 16px; }
+        table.anketa td.title-cell { text-align: center; color: #ff0000; font-size: 28px; font-weight: bold; padding: 10px; }
+        .num-cell { width: 32px; text-align: center; }
+        .label-cell { width: 240px; }
+        input[type="text"], input[type="email"] { width: 290px; height: 22px; border: 1px solid #cbd5e1; padding: 2px 5px; }
+        .interests ol { margin: 2px 0; padding-left: 26px; }
+        .interests li { margin-bottom: 4px; }
+        .interests input[type="text"] { width: 250px; }
+        .btn-row input { display: block; margin: 6px 4px; padding: 3px 10px; font-size: 13px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h2>Завдання 3. Форма для заповнення анкети за зразком</h2>
+    <form action="GlobaLab07-result.htm" method="get" target="_blank">
+        <table class="anketa">
+            <tr>
+                <td colspan="3" class="title-cell">Анкета</td>
+            </tr>
+            <tr>
+                <td class="num-cell">1.</td>
+                <td class="label-cell">Прізвище</td>
+                <td><input type="text" name="surname" value="Глоба"></td>
+            </tr>
+            <tr>
+                <td class="num-cell">2.</td>
+                <td class="label-cell">Ім'я, по батькові</td>
+                <td><input type="text" name="firstname" value="Андрій Павлович"></td>
+            </tr>
+            <tr>
+                <td class="num-cell">3.</td>
+                <td class="label-cell">Число і рік народження</td>
+                <td><input type="text" name="birthdate" placeholder="ДД.ММ.РРРР"></td>
+            </tr>
+            <tr>
+                <td class="num-cell">4.</td>
+                <td class="label-cell">Домашня адреса</td>
+                <td><input type="text" name="address" value="м. Полтава"></td>
+            </tr>
+            <tr>
+                <td class="num-cell">5.</td>
+                <td class="label-cell">Місце навчання (роботи)</td>
+                <td><input type="text" name="study_place" value="НУПП ім. Ю. Кондратюка, гр. 303-ТН"></td>
+            </tr>
+            <tr>
+                <td class="num-cell">6.</td>
+                <td class="label-cell">Домашній (робочий) телефон</td>
+                <td><input type="text" name="phone" placeholder="+38 (0__) ___-__-__"></td>
+            </tr>
+            <tr>
+                <td class="num-cell">7.</td>
+                <td class="label-cell">E-mail</td>
+                <td><input type="email" name="email" value="globaa399@gmail.com"></td>
+            </tr>
+            <tr>
+                <td class="num-cell" style="vertical-align: top;">8.</td>
+                <td class="label-cell" style="vertical-align: top;">Область наукових інтересів</td>
+                <td class="interests">
+                    <ol>
+                        <li><input type="text" name="int1" value="Веб-програмування"></li>
+                        <li><input type="text" name="int2" value="Комп'ютерні мережі"></li>
+                        <li><input type="text" name="int3" value="Бази даних"></li>
+                        <li><input type="text" name="int4" value="Теорія прийняття рішень"></li>
+                        <li><input type="text" name="int5" value="Штучний інтелект"></li>
+                        <li><input type="text" name="int6" value="Кібербезпека"></li>
+                    </ol>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="3" class="btn-row">
+                    <input type="reset" value="Відмінити введення">
+                    <input type="submit" value="Надіслати дані та перейти до 2 етапу реєстрації">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
