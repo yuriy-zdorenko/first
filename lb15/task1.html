@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 1</title>
+</head>
+<body>
+    <h2>Завдання 1. Прості числа від 0 до 100 (цикл while)</h2>
+    <p>Результат також виведено в консоль (F12).</p>
+    <div id="result"></div>
+
+    <script>
+        let num = 2;
+        let primes = [];
+
+        while (num <= 100) {
+            let isPrime = true;
+            let divisor = 2;
+            while (divisor < num) {
+                if (num % divisor === 0) {
+                    isPrime = false;
+                    break;
+                }
+                divisor++;
+            }
+            if (isPrime) {
+                primes.push(num);
+            }
+            num++;
+        }
+
+        document.getElementById('result').innerText = primes.join(', ');
+        console.log("Прості числа:", primes);
+    </script>
+</body>
+</html>
