@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота 1.17 — Date, рядки та гра «Вгадай число»</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Лабораторна робота 1.17 — Робота з рядками, Date та Math</h1>
+        <div class="sub">Виконав: Глоба Андрій Павлович, група 303-ТН</div>
+
+        <div class="card">
+            <h2>Завдання 1. Форматоване виведення поточної дати й часу (об'єкт Date)</h2>
+            <div class="time-box" id="timeBox"></div>
+            <button onclick="showTimeOnPage()">Оновити час і вивести в консоль</button>
+        </div>
+
+        <div class="card">
+            <h2>Завдання 2. Гра «Вгадай число» (0..100, prompt / alert / confirm / Math)</h2>
+            <p>Програма загадує випадкове число від 0 до 100, дає підказки («дуже холодно», «холодно», «тепліше», «гаряче», «дуже гаряче») та веде журнал кожної спроби у консолі.</p>
+            <button onclick="startGuessGame()">Почати гру «Вгадай число»</button>
+            <div class="console-log" id="gameLog"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

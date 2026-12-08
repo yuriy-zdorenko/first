@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №7 — Завдання 2</title>
+</head>
+<body bgcolor="#F0F9FF" text="#0F172A">
+    <h2>Завдання 2. Форма з усіма розглянутими елементами керування</h2>
+    <form action="GlobaLab07-result.htm" method="get" target="_blank">
+        <table border="1" cellpadding="8" cellspacing="0" bgcolor="#FFFFFF" width="760">
+            <tr>
+                <td width="260"><b>Логін (text):</b></td>
+                <td><input type="text" name="login" size="35" maxlength="30" value="globa_303tn"></td>
+            </tr>
+            <tr>
+                <td><b>Пароль (password):</b></td>
+                <td><input type="password" name="pwd" size="35" maxlength="20" value="12345678"></td>
+            </tr>
+            <tr>
+                <td><b>Форма навчання (radio):</b></td>
+                <td>
+                    <input type="radio" name="study" value="day" checked> Денна
+                    <input type="radio" name="study" value="ext"> Заочна
+                </td>
+            </tr>
+            <tr>
+                <td><b>Улюблені технології (checkbox):</b></td>
+                <td>
+                    <input type="checkbox" name="t_html" value="1" checked> HTML5
+                    <input type="checkbox" name="t_css" value="1" checked> CSS3
+                    <input type="checkbox" name="t_js" value="1" checked> JavaScript
+                    <input type="checkbox" name="t_py" value="1"> Python
+                </td>
+            </tr>
+            <tr>
+                <td><b>Одиночний список (select):</b></td>
+                <td>
+                    <select name="group">
+                        <option value="301">301-ТН</option>
+                        <option value="302">302-ТН</option>
+                        <option value="303" selected>303-ТН</option>
+                        <option value="304">304-ТН</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Множинний список (select multiple):</b></td>
+                <td>
+                    <select name="tools" size="4" multiple>
+                        <option value="vscode" selected>Visual Studio Code</option>
+                        <option value="git" selected>Git / GitHub</option>
+                        <option value="figma">Figma</option>
+                        <option value="nodejs">Node.js</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Коментар (textarea):</b></td>
+                <td><textarea name="comment" rows="4" cols="45">Усі елементи HTML-форми коректно налаштовані та готові до передачі.</textarea></td>
+            </tr>
+            <tr>
+                <td><b>Прикріпити файл (file):</b></td>
+                <td><input type="file" name="attachment" accept=".pdf,.doc,.docx,.zip"></td>
+            </tr>
+            <tr>
+                <td><b>Кнопки керування:</b></td>
+                <td>
+                    <input type="submit" value="Відправити форму">
+                    <input type="reset" value="Очистити">
+                    <input type="button" value="Показати дату (JS)" onclick="alert('Поточна дата: ' + new Date().toLocaleString('uk-UA'))">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

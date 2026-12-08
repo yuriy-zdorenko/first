@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота 1.16 — Події та DOM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Лабораторна робота 1.16 — Події та об’єктна модель документа (DOM)</h1>
+        <div class="sub">Виконав: Глоба Андрій Павлович, група 303-ТН</div>
+
+        <section>
+            <h2>Завдання 1.1. Три рисунки 200&times;300 px (elem.onclick &rarr; alert src)</h2>
+            <div class="img-row">
+                <img class="task1-img" src="image/pic1.jpg" width="200" height="300" alt="HTML5">
+                <img class="task1-img" src="image/pic2.jpg" width="200" height="300" alt="CSS3">
+                <img class="task1-img" src="image/pic3.jpg" width="200" height="300" alt="JavaScript">
+            </div>
+        </section>
+
+        <section>
+            <h2>Завдання 1.2. Наведення на посилання записує текст у title</h2>
+            <div class="links-row">
+                <a class="task2-link" href="https://nupp.edu.ua/" target="_blank">Полтавська політехніка</a>
+                <a class="task2-link" href="https://developer.mozilla.org/" target="_blank">Документація MDN</a>
+                <a class="task2-link" href="https://github.com/" target="_blank">Платформа GitHub</a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Завдання 1.3 та 1.4. Дописування (href) при наведенні (постійно / один раз через removeEventListener)</h2>
+            <p><b>1.3 (кожне наведення):</b></p>
+            <div class="links-row">
+                <a class="task3-link" href="https://google.com" onclick="return false;">Google</a>
+                <a class="task3-link" href="https://w3.org" onclick="return false;">W3C</a>
+                <a class="task3-link" href="https://github.com" onclick="return false;">GitHub</a>
+            </div>
+            <p><b>1.4 (лише перше наведення — removeEventListener):</b></p>
+            <div class="links-row">
+                <a class="task4-link" href="https://google.com" onclick="return false;">Google</a>
+                <a class="task4-link" href="https://w3.org" onclick="return false;">W3C</a>
+                <a class="task4-link" href="https://github.com" onclick="return false;">GitHub</a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Завдання 1.5. Подія blur виводить value input в абзац #demo</h2>
+            <div class="inputs-row">
+                <input class="task5-input" type="text" value="Глоба Андрій" placeholder="Поле 1">
+                <input class="task5-input" type="text" value="Група 303-ТН" placeholder="Поле 2">
+                <input class="task5-input" type="text" value="Веб-програмування" placeholder="Поле 3">
+            </div>
+            <p id="demo">Результат blur з'явиться тут після втрати фокусу...</p>
+        </section>
+
+        <section>
+            <h2>Завдання 1.6. Одноразовий click по input виводить value через alert (removeEventListener)</h2>
+            <div class="inputs-row">
+                <input class="task6-input" type="text" value="Перше значення" placeholder="Поле 1">
+                <input class="task6-input" type="text" value="Друге значення" placeholder="Поле 2">
+                <input class="task6-input" type="text" value="Третє значення" placeholder="Поле 3">
+            </div>
+        </section>
+
+        <section>
+            <h2>Завдання 1.7. Клік по параграфу підносить число до квадрата</h2>
+            <p class="num-p">3</p>
+            <p class="num-p">5</p>
+            <p class="num-p">9</p>
+        </section>
+
+        <section>
+            <h2>Завдання 1.8. Перевірка кількості символів (data-length) на blur</h2>
+            <div class="inputs-row">
+                <input class="task8-input" type="text" data-length="4" placeholder="Рівно 4 символи">
+                <input class="task8-input" type="text" data-length="6" placeholder="Рівно 6 символів">
+                <input class="task8-input" type="text" data-length="8" placeholder="Рівно 8 символів">
+            </div>
+        </section>
+
+        <section>
+            <h2>Завдання 2.1. Чергування кольору div (червоний / зелений через removeEventListener)</h2>
+            <div class="toggle-row">
+                <div class="color-box">Блок 1 (клік)</div>
+                <div class="color-box">Блок 2 (клік)</div>
+                <div class="color-box">Блок 3 (клік)</div>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
