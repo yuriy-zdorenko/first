@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 5</title>
+</head>
+<body>
+    <h2>Завдання 5. Переведення температури</h2>
+    <p>Оновіть сторінку, щоб ввести температуру ще раз.</p>
+
+    <script>
+        let tc = parseFloat(prompt("Введіть температуру в градусах Цельсія:"));
+
+        if (!isNaN(tc)) {
+            let tf = (9 / 5) * tc + 32;
+            alert(`Температура за Фаренгейтом: ${tf}`);
+        } else {
+            alert("Ви ввели не число!");
+        }
+    </script>
+</body>
+</html>
