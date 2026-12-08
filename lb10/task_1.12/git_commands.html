@@ -108,6 +108,35 @@
         </li>
       </ul>
     </section>
+    <section class="command-group" aria-labelledby="make-change">
+      <h2 id="make-change">Make a change</h2>
+      <ul class="command-list">
+        <li>
+          <code>git add [file]</code>
+          <p>Додати вибраний файл до індексу.</p>
+        </li>
+        <li>
+          <code>git add --all</code>
+          <p>Додати всі зміни до індексу.</p>
+        </li>
+        <li>
+          <code>git commit -m "commit message"</code>
+          <p>Створити коміт із файлами, доданими до індексу.</p>
+        </li>
+        <li>
+          <code>git commit -am "commit message"</code>
+          <p>Додати та зафіксувати відстежувані файли одним комітом.</p>
+        </li>
+        <li>
+          <code>git reset [file]</code>
+          <p>Прибрати файл з індексу, зберігши зміни у робочому каталозі.</p>
+        </li>
+        <li>
+          <code>git reset --hard</code>
+          <p class="warning">Скасувати зміни та повернути файли до останнього коміту. Незбережені зміни буде втрачено.</p>
+        </li>
+      </ul>
+    </section>
   </main>
 </body>
 </html>
