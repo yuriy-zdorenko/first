@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 2</title>
+</head>
+<body>
+    <h2>Завдання 2. Числа від 0 до 10 (цикл do...while)</h2>
+    <div id="result"></div>
+
+    <script>
+        function printNumbers() {
+            let i = 0;
+            let output = "";
+            do {
+                if (i === 0) {
+                    output += `${i} - це нуль<br>`;
+                } else if (i % 2 === 0) {
+                    output += `${i} - парне число<br>`;
+                } else {
+                    output += `${i} - непарне число<br>`;
+                }
+                i++;
+            } while (i <= 10);
+            return output;
+        }
+
+        document.getElementById('result').innerHTML = printNumbers();
+        console.log("Завдання 2 виконано.");
+    </script>
+</body>
+</html>
