@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторна робота №15</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Лабораторна робота №15</h1>
+    <p>Практика з циклами та умовами JavaScript</p>
+  </header>
+
+  <main>
+    <p class="intro">Натисніть кнопку, щоб виконати завдання. Деякі вправи попросять ввести дані у вікні браузера.</p>
+
+    <section class="task-list" aria-label="Завдання">
+      <article class="task">
+        <h2><span>01</span> Прості числа</h2>
+        <p>Вивести прості числа від 0 до 100 за допомогою циклу <code>while</code>.</p>
+        <button type="button" id="run-primes">Показати числа</button>
+        <pre id="primes-output" class="result" aria-live="polite">Результат з’явиться тут</pre>
+      </article>
+
+      <article class="task">
+        <h2><span>02</span> Парні й непарні</h2>
+        <p>Для чисел від 0 до 10 показати, чи є кожне число парним або непарним.</p>
+        <button type="button" id="run-parity">Показати результат</button>
+        <pre id="parity-output" class="result" aria-live="polite">Результат з’явиться тут</pre>
+      </article>
+
+      <article class="task">
+        <h2><span>03</span> Ділення на два</h2>
+        <p>Ділити 10000 на 2, поки результат не стане меншим за 50.</p>
+        <button type="button" id="run-division">Порахувати</button>
+        <pre id="division-output" class="result" aria-live="polite">Результат з’явиться тут</pre>
+      </article>
+
+      <article class="task">
+        <h2><span>04</span> Місяць року</h2>
+        <p>Введіть номер місяця, щоб дізнатись його назву та пору року.</p>
+        <button type="button" id="run-month">Визначити місяць</button>
+        <output id="month-output" class="result" aria-live="polite">Результат з’явиться тут</output>
+      </article>
+
+      <article class="task">
+        <h2><span>05</span> Переведення температури</h2>
+        <p>Перевести градуси Цельсія у Фаренгейти за формулою <code>Tf = (9/5) × Tc + 32</code>.</p>
+        <button type="button" id="run-temperature">Порахувати</button>
+        <output id="temperature-output" class="result" aria-live="polite">Результат з’явиться тут</output>
+      </article>
+
+      <article class="task">
+        <h2><span>06</span> День тижня</h2>
+        <p>Введіть число від 1 до 7, щоб побачити відповідний день тижня.</p>
+        <button type="button" id="run-weekday">Показати день</button>
+        <output id="weekday-output" class="result" aria-live="polite">Результат з’явиться тут</output>
+      </article>
+    </section>
+  </main>
+
+  <footer>Лабораторна робота з JavaScript</footer>
+</body>
+</html>

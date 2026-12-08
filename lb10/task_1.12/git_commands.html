@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Git commands — Мій особистий блог</title>
+  <link rel="stylesheet" href="git_commands.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="brand">
+        <h1>Мій особистий блог</h1>
+        <p>Владислав Бублик</p>
+      </div>
+      <nav class="site-nav" aria-label="Основна навігація">
+        <span>Вхід</span>
+        <a href="register.html">Реєстрація</a>
+      </nav>
+    </header>
+    <main class="commands-grid">
+      <div class="command-column">
+        <section class="command-group create" aria-labelledby="create-repository">
+          <h2 id="create-repository">Create a Repository</h2>
+          <ul class="command-list">
+            <li>
+              <code>git init [project name]</code>
+              <p>Створити новий локальний репозиторій.</p>
+            </li>
+            <li>
+              <code>git clone my_url</code>
+              <p>Клонувати віддалений репозиторій на комп’ютер.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="command-group observe" aria-labelledby="observe-repository">
+          <h2 id="observe-repository">Observe your Repository</h2>
+          <ul class="command-list">
+            <li>
+              <code>git status</code>
+              <p>Показати змінені файли, які ще не зафіксовані.</p>
+            </li>
+            <li>
+              <code>git diff</code>
+              <p>Показати зміни, які ще не додані до індексу.</p>
+            </li>
+            <li>
+              <code>git diff --cached</code>
+              <p>Показати зміни, додані до індексу.</p>
+            </li>
+            <li>
+              <code>git diff HEAD</code>
+              <p>Показати всі зміни: додані та ще не додані до індексу.</p>
+            </li>
+            <li>
+              <code>git diff commit1 commit2</code>
+              <p>Порівняти зміни між двома комітами.</p>
+            </li>
+            <li>
+              <code>git blame [file]</code>
+              <p>Показати авторів і дати змін для рядків файлу.</p>
+            </li>
+            <li>
+              <code>git show [commit]:[file]</code>
+              <p>Показати вміст файлу у вказаному коміті.</p>
+            </li>
+            <li>
+              <code>git log</code>
+              <p>Показати історію комітів.</p>
+            </li>
+            <li>
+              <code>git log -p [file/directory]</code>
+              <p>Показати історію змін файлу або каталогу з деталями.</p>
+            </li>
+          </ul>
+        </section>
+      </div>
+      <div class="command-column">
+        <section class="command-group branches" aria-labelledby="working-branches">
+          <h2 id="working-branches">Working with Branches</h2>
+          <ul class="command-list">
+            <li>
+              <code>git branch</code>
+              <p>Показати локальні гілки.</p>
+            </li>
+            <li>
+              <code>git branch -av</code>
+              <p>Показати локальні та віддалені гілки.</p>
+            </li>
+            <li>
+              <code>git checkout my_branch</code>
+              <p>Перейти на гілку та оновити робочий каталог.</p>
+            </li>
+            <li>
+              <code>git checkout -b new_branch</code>
+              <p>Створити нову гілку й одразу перейти на неї.</p>
+            </li>
+            <li>
+              <code>git branch new_branch</code>
+              <p>Створити нову гілку без перемикання на неї.</p>
+            </li>
+            <li>
+              <code>git branch -d my_branch</code>
+              <p>Видалити гілку, яку вже злито.</p>
+            </li>
+            <li>
+              <code>git checkout branch_b</code>
+              <p>Перейти на гілку, у яку потрібно злити зміни.</p>
+            </li>
+            <li>
+              <code>git merge branch_a</code>
+              <p>Злити зміни з branch_a у поточну гілку.</p>
+            </li>
+            <li>
+              <code>git tag my_tag</code>
+              <p>Додати тег до поточного коміту.</p>
+            </li>
+          </ul>
+        </section>
+      </div>
+      <div class="command-column">
+        <section class="command-group changes" aria-labelledby="make-change">
+          <h2 id="make-change">Make a change</h2>
+          <ul class="command-list">
+            <li>
+              <code>git add [file]</code>
+              <p>Додати вибраний файл до індексу.</p>
+            </li>
+            <li>
+              <code>git add --all</code>
+              <p>Додати всі зміни до індексу.</p>
+            </li>
+            <li>
+              <code>git commit -m "commit message"</code>
+              <p>Створити коміт із файлами, доданими до індексу.</p>
+            </li>
+            <li>
+              <code>git commit -am "commit message"</code>
+              <p>Додати та зафіксувати відстежувані файли одним комітом.</p>
+            </li>
+            <li>
+              <code>git reset [file]</code>
+              <p>Прибрати файл з індексу, зберігши зміни у робочому каталозі.</p>
+            </li>
+            <li>
+              <code>git reset --hard</code>
+              <p class="warning">Скасувати зміни та повернути файли до останнього коміту. Незбережені зміни буде втрачено.</p>
+            </li>
+          </ul>
+        </section>
+      </div>
+      <div class="command-column">
+        <section class="command-group synchronize" aria-labelledby="synchronize">
+          <h2 id="synchronize">Synchronize</h2>
+          <ul class="command-list">
+            <li>
+              <code>git fetch</code>
+              <p>Отримати останні зміни з віддаленого репозиторію без злиття.</p>
+            </li>
+            <li>
+              <code>git pull</code>
+              <p>Отримати та злити останні зміни з віддаленої гілки.</p>
+            </li>
+            <li>
+              <code>git pull --rebase</code>
+              <p>Отримати зміни та перенести локальні коміти поверх них.</p>
+            </li>
+            <li>
+              <code>git push</code>
+              <p>Надіслати локальні коміти до віддаленого репозиторію.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="command-group finally" aria-labelledby="help">
+          <h2 id="help">Finally!</h2>
+          <ul class="command-list">
+            <li>
+              <code>git command --help</code>
+              <p>Показати довідку з використання вибраної команди Git.</p>
+            </li>
+            <li>
+              <p>Офіційне навчання GitHub:
+                <a class="help-link" href="https://training.github.com/" target="_blank" rel="noopener noreferrer">training.github.com</a>
+              </p>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>© Всі права захищені.</p>
+      <p>Розробник: студент групи 302-ТН Кулик М.Р.</p>
+    </footer>
+  </div>
+</body>
+</html>

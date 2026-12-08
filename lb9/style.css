@@ -1,0 +1,106 @@
+body {
+  color: #263238;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+nav {
+  margin: 20px 0;
+  text-align: center;
+}
+
+nav a {
+  color: #1d4f91;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.h2-blue {
+  color: #1769aa;
+  border-bottom: 2px solid #8fc1e8;
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: 1px;
+}
+
+.h2-green {
+  color: #287a43;
+  background: #edf7f0;
+  border-left: 5px solid #287a43;
+  padding: 6px 12px;
+  font-style: italic;
+}
+
+.h2-purple {
+  color: #6b3fa0;
+  text-align: right;
+  text-decoration: underline;
+  text-transform: uppercase;
+}
+
+.section-name {
+  color: #8b2d2d;
+  border-bottom: 1px dashed #bd7474;
+  font-size: 22pt;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.main-text {
+  margin: 12px 3%;
+  color: #343434;
+  font-family: "Times New Roman", serif;
+  font-size: 14pt;
+  text-align: justify;
+  text-indent: 5%;
+}
+
+.important-text {
+  margin: 16px 2%;
+  padding: 12px 18px;
+  color: #153d75;
+  background: #eaf2ff;
+  border: 2px solid #83aee7;
+  font-size: 15pt;
+  font-style: italic;
+  font-weight: bold;
+  text-align: justify;
+  text-indent: 4%;
+}
+
+.footnote {
+  margin: 14px 4%;
+  padding-left: 10px;
+  color: #666666;
+  border-left: 3px solid #aaaaaa;
+  font-size: 10pt;
+  font-style: italic;
+}
+
+.menu {
+  display: inline-block;
+  margin: 4px;
+  padding: 8px 14px;
+  color: #ffffff;
+  background: #355a84;
+  font-family: Arial, sans-serif;
+  font-size: 12pt;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+}
+
+.small {
+  color: #737373;
+  font-family: "Courier New", monospace;
+  font-size: 9pt;
+  line-height: 1.3;
+}
+
+.small-bordered {
+  margin: 18px 0 4px;
+  padding-top: 8px;
+  border-top: 1px solid #cccccc;
+  color: #737373;
+  font-size: 9pt;
+  text-align: center;
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Геометрична карта посилань</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="topline">
+      <a class="brand" href="index1.html"><span class="brand-mark">П</span><span><strong>Полтава</strong></span></a>
+      <nav class="main-nav" aria-label="Навігація сторінками">
+        <a href="index1.html">Головна</a>
+        <a href="KulykLab05-3.html">Гіперпосилання</a>
+        <a href="index1.html#city">Місто</a>
+        <a href="KulykLab06-6.html">Мої друзі</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow eyebrow-dark">Карта-зображення</p>
+        <h2>Оберіть фігуру</h2>
+        <p class="section-summary">Кожна фігура веде до сторінки. Наведіть курсор для підказки.</p>
+      </div>
+      <div class="table-scroll">
+        <div class="image-map-container">
+          <img class="image-map" src="Image/lab06-geometric-map.png" width="900" height="380" usemap="#shape-map" alt="Фонове зображення кола, прямокутника та многокутника з посиланнями">
+          <a class="image-map-label map-label-home" href="index1.html">Головна</a>
+          <a class="image-map-label map-label-links" href="KulykLab05-3.html">Посилання</a>
+          <a class="image-map-label map-label-town" href="index1.html#city">Місто</a>
+        </div>
+        <map name="shape-map">
+          <area shape="circle" coords="165,180,112" href="index1.html" title="Головна сторінка про Полтаву" alt="Головна сторінка">
+          <area shape="rect" coords="335,80,565,280" href="KulykLab05-3.html" title="Мої гіперпосилання" alt="Гіперпосилання">
+          <area shape="poly" coords="735,62,850,280,620,280" href="index1.html#city" title="Інформація про місто на головній сторінці" alt="Місто">
+        </map>
+      </div>
+      <p><a href="index1.html">Головна</a> · <a href="KulykLab05-3.html">Гіперпосилання</a> · <a href="index1.html#city">Місто</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="footer-home" href="#top"><img src="Image/home.svg" alt="На початок сторінки"></a>
+    <a class="back-top" href="#top">На початок <span>↑</span></a>
+  </footer>
+</body>
+</html>

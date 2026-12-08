@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Замовлення товару</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  <nav class="lab-nav" aria-label="Файли лабораторної роботи №7">
+    <a href="KulykLab07-2.htm">Завдання №2</a>
+    <a href="KulykLab07-4.htm">Замовлення товару</a>
+  </nav>
+  <main>
+    <section class="register-section" id="order">
+      <div class="register-copy">
+        <p class="eyebrow">Лабораторна робота №7</p>
+        <h2>Замовлення товару</h2>
+        <p>Заповніть реквізити рахунку та виберіть товари й способи оплати.</p>
+      </div>
+
+      <form class="register-form" action="#" method="post">
+        <div class="form-title">
+          <span>Форма замовлення</span>
+          <span>Завдання №4</span>
+        </div>
+
+        <div class="form-grid">
+          <label>Номер банківського рахунку
+            <input name="account-number" type="text" inputmode="numeric" pattern="[0-9]{20}" maxlength="20" placeholder="20 цифр" required>
+          </label>
+          <label>Особистий номер користувача
+            <input name="personal-number" type="text" inputmode="numeric" placeholder="Наприклад, 3021" required>
+          </label>
+
+          <label class="form-wide">Товари
+            <select name="products" multiple size="5" required>
+              <option value="laptop">Ноутбук</option>
+              <option value="printer">Принтер</option>
+              <option value="monitor">Монітор</option>
+              <option value="keyboard">Клавіатура</option>
+              <option value="mouse">Миша</option>
+            </select>
+          </label>
+
+          <fieldset class="form-wide choice-group">
+            <legend>Вид оплати</legend>
+            <label><input type="radio" name="payment" value="cash" required> Готівковий розрахунок</label>
+            <label><input type="radio" name="payment" value="cashless"> Безготівковий розрахунок</label>
+          </fieldset>
+
+          <fieldset class="form-wide choice-group">
+            <legend>Додатково отримати</legend>
+            <label><input type="checkbox" name="extra-info" value="balance"> Дані про залишки на рахунку</label>
+            <label><input type="checkbox" name="extra-info" value="payments"> Список останніх виплат по рахунку</label>
+          </fieldset>
+
+          <label class="form-wide">Коментар до замовлення
+            <textarea name="comment" rows="4" placeholder="Укажіть довільні побажання"></textarea>
+          </label>
+        </div>
+
+        <div class="form-actions">
+          <button class="button button-dark" type="submit">Надіслати замовлення <span>↗</span></button>
+          <button class="reset-button" type="reset">Очистити поля</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

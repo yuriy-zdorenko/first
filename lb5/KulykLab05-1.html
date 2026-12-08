@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="про себе, хобі, програмування, HTML, CSS, веб-розробка">
+    <title>Про себе та моє хобі</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <section aria-labelledby="about-title">
+            <h1 id="about-title">Про себе</h1>
+            <p>
+                Я студент Національного університету "Полтавська політехніка імені Юрія Кондратюка"
+                за спеціальністю <strong>Комп’ютерні науки</strong>.
+                Мені подобається вивчати нові технології та застосовувати їх на практиці.
+                В навчанні я ціную <strong>наполегливість, уважність і бажання</strong> розібратися в новому.
+            </p>
+            <p>
+                У вільний час я люблю займатися музикою, яка допомагає відпочити
+                й водночас розвиватися.
+                Я вважаю, що <em>регулярна практика</em> допомагає впевненіше рухатися до мети.
+            </p>
+            <p><a href="KulykLab05-3.html">Мої гіперпосилання</a></p>
+        </section>
+
+        <section aria-labelledby="hobby-title">
+            <h1 id="hobby-title">Моє хобі</h1>
+            <p>
+                Одне з моїх захоплень — музика. Вона допомагає відпочити,
+                зосередитися та надихнутися під час навчання.
+                Також мені подобається вивчати мови, адже це розширює коло спілкування
+                і дає змогу краще розуміти інші культури.
+            </p>
+            <p>
+                Під час практики я вчуся <u>розбивати</u> складну задачу на прості кроки,
+                <u>перевіряти</u> результат і виправляти помилки.
+                Програмування для мене — ще одне захоплення та спосіб перетворювати ідеї
+                на корисні програми.
+            </p>
+
+            <h2>Програмування</h2>
+            <p>Наприклад, невелика програма мовою Go може привітати користувача:</p>
+            <pre><code>package main
+
+import "fmt"
+
+func main() {
+    var name string
+    fmt.Print("Як тебе звати? ")
+    fmt.Scan(&amp;name)
+    fmt.Printf("Привіт, %s!\n", name)
+
+    for number := 1; number &lt;= 3; number++ {
+        fmt.Printf("Крок %d: продовжуй навчатися!\n", number)
+    }
+}</code></pre>
+        </section>
+
+        <footer class="signature">
+            Студент групи <strong>302-ТН</strong>
+            <span><a href="mailto:getmax@gmail.com">Кулик М.Р.</a></span>
+        </footer>
+    </main>
+</body>
+</html>
