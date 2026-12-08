@@ -1,0 +1,92 @@
+/* Зовнішня таблиця стилів для ЛР №10 (Глоба А.П., 303-ТН) */
+body {
+    background-image: url("image/bg_pattern.jpg");
+    background-repeat: repeat;
+    margin-left: 8%;
+    margin-right: 8%;
+    margin-top: 20px;
+    margin-bottom: 24px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14pt;
+    font-style: italic;
+    color: #1e293b;
+}
+
+h1 {
+    font-weight: bold;
+    text-align: center;
+    color: #1e3a8a;
+    font-style: normal;
+    font-size: 24pt;
+    margin-bottom: 14px;
+}
+
+.nav-bar {
+    text-align: center;
+    background-color: #ffffff;
+    border: 1px solid #93c5fd;
+    padding: 10px;
+    margin-bottom: 18px;
+    font-style: normal;
+}
+
+p {
+    text-indent: 3%;
+    text-align: justify;
+    line-height: 1.55;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 10px 14px;
+    border-radius: 4px;
+}
+
+.pic-left {
+    float: left;
+    margin: 0 18px 10px 0;
+    border: 2px solid #3b82f6;
+}
+
+.pic-right {
+    float: right;
+    margin: 0 0 10px 18px;
+    border: 2px solid #0f766e;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Оформлення станів посилань */
+a {
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+}
+
+a:link {
+    color: #1d4ed8;
+}
+
+a:visited {
+    color: #6d28d9;
+}
+
+a:hover {
+    color: #dc2626;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #ea580c;
+}
+
+.footer {
+    clear: both;
+    margin-top: 22px;
+    text-align: right;
+    font-size: 11pt;
+    color: #475569;
+    border-top: 1px solid #94a3b8;
+    padding-top: 8px;
+}
