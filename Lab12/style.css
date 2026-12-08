@@ -1,0 +1,186 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: Arial, sans-serif;
+	background-color: #f2f2f2;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+/* Верхня частина сторінки */
+header {
+	background-color: #34495e;
+	color: white;
+	padding: 20px 40px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.logo h1 {
+	margin: 0;
+	font-size: 26px;
+}
+
+.logo span {
+	font-size: 14px;
+}
+
+nav a {
+	color: white;
+	text-decoration: none;
+	margin-left: 20px;
+}
+
+nav a:hover {
+	text-decoration: underline;
+}
+
+/* Основна частина */
+main {
+	flex: 1;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 30px 15px;
+}
+
+/* Блок реєстрації */
+.registration {
+	background-color: white;
+	width: 450px;
+	padding: 30px;
+	border: 1px solid #cccccc;
+	border-radius: 5px;
+}
+
+.registration h2 {
+	text-align: center;
+	margin-top: 0;
+	color: #34495e;
+}
+
+/* Форма */
+form {
+	display: flex;
+	flex-direction: column;
+}
+
+label {
+	margin-bottom: 5px;
+	font-weight: bold;
+}
+
+input,
+select {
+	width: 100%;
+	padding: 10px;
+	margin-bottom: 15px;
+	border: 1px solid #aaaaaa;
+	border-radius: 4px;
+	font-size: 16px;
+}
+
+input:focus,
+select:focus {
+	outline: none;
+	border-color: #3498db;
+}
+
+/* Кнопка реєстрації */
+button {
+	background-color: #3498db;
+	color: white;
+	border: none;
+	padding: 12px;
+	border-radius: 4px;
+	font-size: 16px;
+	cursor: pointer;
+}
+
+button:hover {
+	background-color: #2980b9;
+}
+
+/* Нижня частина сторінки */
+footer {
+	background-color: #34495e;
+	color: white;
+	text-align: center;
+	padding: 20px;
+}
+
+/* Адаптивність */
+@media (max-width: 500px) {
+	header {
+		flex-direction: column;
+		text-align: center;
+		gap: 15px;
+	}
+
+	.registration {
+		width: 100%;
+	}
+}
+/* Сторінка команд Git */
+
+.git-container {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	align-items: start;
+	gap: 20px;
+	padding: 30px;
+}
+
+.git-column {
+	background-color: white;
+	border: 1px solid #cccccc;
+	border-radius: 5px;
+	padding: 20px;
+	min-width: 0;
+}
+
+.git-column h2 {
+	background-color: #34495e;
+	color: white;
+	padding: 12px;
+	margin-top: 0;
+	font-size: 20px;
+}
+
+.git-column p {
+	margin-bottom: 5px;
+	font-size: 15px;
+}
+
+.git-column code {
+	display: block;
+	background-color: #eeeeee;
+	color: #c0392b;
+	padding: 8px;
+	border-radius: 4px;
+	overflow-wrap: anywhere;
+}
+
+.git-column a {
+	color: #2980b9;
+}
+
+/* Адаптивність сторінки Git */
+
+@media (max-width: 950px) {
+	.git-container {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media (max-width: 600px) {
+	.git-container {
+		grid-template-columns: 1fr;
+		padding: 15px;
+	}
+}

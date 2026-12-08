@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="uk">
+	<head>
+		<meta charset="UTF-8" />
+		<title>Лабораторна робота №15. Завдання 6</title>
+	</head>
+	<body>
+		<h1>Визначення дня тижня</h1>
+
+		<script>
+			let day = Number(prompt('Введіть число від 1 до 7:'))
+			let result
+
+			switch (day) {
+				case 1:
+					result = 'Понеділок'
+					break
+				case 2:
+					result = 'Вівторок'
+					break
+				case 3:
+					result = 'Середа'
+					break
+				case 4:
+					result = 'Четвер'
+					break
+				case 5:
+					result = "П'ятниця"
+					break
+				case 6:
+					result = 'Субота'
+					break
+				case 7:
+					result = 'Неділя'
+					break
+				default:
+					result = 'Введено неправильне число!'
+			}
+
+			document.write('<h2>' + result + '</h2>')
+		</script>
+
+		<p>Тищенко Карина Олексіївна, 302ТН</p>
+	</body>
+</html>

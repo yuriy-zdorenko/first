@@ -1,0 +1,173 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Адаптивна розмітка Flexbox</title>
+
+		<style>
+			* {
+				box-sizing: border-box;
+			}
+
+			body {
+				margin: 0;
+				background-color: white;
+			}
+
+			.wrapper {
+				display: flex;
+				flex-direction: column;
+				min-height: 100vh;
+			}
+
+			.main,
+			.left,
+			.middle,
+			.small,
+			.pair {
+				display: flex;
+				flex-direction: column;
+				flex: 1;
+			}
+
+			.block {
+				margin: 3px;
+				border: 1px solid #eeeeee;
+				min-height: 80px;
+				flex: 1;
+			}
+
+			.blue {
+				background-color: #4472c4;
+			}
+
+			.gray {
+				background-color: #6e7d82;
+			}
+
+			.cyan {
+				background-color: #5bd1d1;
+			}
+
+			.red {
+				background-color: #e16b6b;
+			}
+
+			.yellow {
+				background-color: #ffc000;
+			}
+
+			.green {
+				background-color: #31a475;
+			}
+
+			.orange {
+				background-color: #c55a11;
+			}
+
+			/* Екрани від 500px */
+			@media (min-width: 500px) {
+				.pair {
+					flex-direction: row;
+				}
+
+				.middle {
+					flex-direction: row;
+				}
+			}
+
+			/* Екрани від 750px */
+			@media (min-width: 750px) {
+				.main {
+					flex-direction: row;
+				}
+
+				.left {
+					flex: 7;
+				}
+
+				.gray {
+					flex: 3;
+				}
+
+				.middle {
+					flex: 2;
+				}
+			}
+
+			/* Екрани від 950px */
+			@media (min-width: 950px) {
+				.left {
+					flex: 3;
+				}
+
+				.gray {
+					flex: 1;
+				}
+
+				.small {
+					flex: 3;
+				}
+
+				.yellow {
+					flex: 2;
+				}
+
+				.main {
+					flex: 4;
+				}
+			}
+
+			/* Екрани від 1200px */
+			@media (min-width: 1200px) {
+				.left {
+					flex: 4;
+				}
+
+				.gray {
+					flex: 1;
+				}
+
+				.main {
+					flex: 4.5;
+				}
+
+				.blue {
+					flex: 1.3;
+				}
+
+				.middle {
+					flex: 2;
+				}
+			}
+		</style>
+	</head>
+
+	<body>
+		<div class="wrapper">
+			<div class="main">
+				<div class="left">
+					<div class="block blue"></div>
+
+					<div class="middle">
+						<div class="small">
+							<div class="pair">
+								<div class="block cyan"></div>
+								<div class="block red"></div>
+							</div>
+
+							<div class="block green"></div>
+						</div>
+
+						<div class="block yellow"></div>
+					</div>
+				</div>
+
+				<div class="block gray"></div>
+			</div>
+
+			<div class="block orange"></div>
+		</div>
+	</body>
+</html>

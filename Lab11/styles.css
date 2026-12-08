@@ -1,0 +1,109 @@
+body {
+	background-image: url('images/background.jpg');
+	background-size: cover;
+	background-attachment: fixed;
+	background-color: #f0f4f8;
+
+	font-family: Arial, sans-serif;
+	font-size: 18px;
+	font-style: italic;
+	color: #333333;
+}
+
+/* Заголовок першого рівня */
+h1 {
+	text-align: center;
+	font-weight: bold;
+	font-style: normal;
+	color: #244a73;
+	font-size: 36px;
+}
+
+h2 {
+	text-align: center;
+	font-style: normal;
+	color: #365f85;
+}
+
+/* Форматування абзаців */
+p {
+	text-indent: 40px;
+	text-align: justify;
+	margin-left: 5%;
+	margin-right: 5%;
+	line-height: 1.8;
+}
+
+/* Навігаційне меню */
+nav {
+	text-align: center;
+	background-color: #e0eaf5;
+	padding: 20px;
+	margin: 20px 5%;
+	border-radius: 10px;
+	font-style: normal;
+}
+
+/* Невідвідане посилання */
+a:link {
+	color: green;
+	text-decoration: none;
+}
+
+/* Відвідане посилання */
+a:visited {
+	color: darkblue;
+	text-decoration: none;
+}
+
+/* Наведення курсора */
+a:hover {
+	color: red;
+	text-decoration: underline;
+}
+
+/* Активне посилання */
+a:active {
+	color: blue;
+	text-decoration: none;
+}
+
+/* Зображення ліворуч */
+.photo-left {
+	float: left;
+	width: 300px;
+	margin: 10px 25px 15px 5%;
+	border-radius: 10px;
+}
+
+/* Зображення праворуч */
+.photo-right {
+	float: right;
+	width: 300px;
+	margin: 10px 5% 15px 25px;
+	border-radius: 10px;
+}
+
+/* Зображення по центру */
+.photo-center {
+	display: block;
+	width: 350px;
+	margin: 20px auto;
+	border-radius: 10px;
+}
+
+img {
+	max-width: 90%;
+}
+
+/* Нижня частина сторінки */
+footer {
+	clear: both;
+	text-align: center;
+	background-color: #e0eaf5;
+	padding: 20px;
+	margin: 30px 5%;
+	border-radius: 10px;
+	font-style: normal;
+	color: #244a73;
+}
