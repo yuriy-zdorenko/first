@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя перша гра — ЛР 1.18 (jQuery)</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <div class="start-screen">
+        <h1>Моя перша гра</h1>
+        <p style="color:#475569; margin:0;">Послідовно оберіть числа від 1 до 20 за 60 секунд</p>
+        <a href="game.html" id="startBtn" class="btn-primary">Почати гру</a>
+        <p style="color:#64748b; font-size:13px;">ЛР 1.18 (jQuery) — Глоба Андрій Павлович, група 303-ТН</p>
+    </div>
+    <script>
+        $(function () {
+            $("#startBtn").hide().fadeIn(500);
+        });
+    </script>
+</body>
+</html>

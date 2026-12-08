@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ігрове поле — Моя перша гра (jQuery)</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <div class="game-wrap">
+        <div class="top-bar">
+            <span class="next-num">Наступна цифра: <span id="expectedNum">1</span> / 20</span>
+            <span class="timer">Залишилось: <span id="timerVal">60</span></span>
+        </div>
+
+        <div class="board" id="board"></div>
+
+        <button class="btn-restart" id="restartBtn">Почати з початку</button>
+
+        <h3 style="margin: 6px 0;">Статистика спроб</h3>
+        <table class="stats" id="statsTable">
+            <thead>
+                <tr>
+                    <th>Назва гри</th>
+                    <th>Час</th>
+                </tr>
+            </thead>
+            <tbody id="statsBody"></tbody>
+        </table>
+    </div>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-box" id="modalBox">
+            <h3 id="modalTitle">Не вірна цифра</h3>
+            <p id="modalText">Оберіть правильне наступне число по порядку.</p>
+            <button class="btn-restart" id="modalCloseBtn" style="margin-bottom:0;">OK</button>
+        </div>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>
