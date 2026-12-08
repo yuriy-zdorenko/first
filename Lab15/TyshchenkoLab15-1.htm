@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="uk">
+	<head>
+		<meta charset="UTF-8" />
+		<title>Лабораторна робота №15. Завдання 1</title>
+	</head>
+	<body>
+		<h1>Прості числа від 0 до 100</h1>
+
+		<script>
+			let number = 2
+
+			while (number <= 100) {
+				let divisor = 2
+				let isPrime = true
+
+				while (divisor < number) {
+					if (number % divisor === 0) {
+						isPrime = false
+						break
+					}
+
+					divisor++
+				}
+
+				if (isPrime) {
+					document.write(number + ' ')
+				}
+
+				number++
+			}
+		</script>
+
+		<p>Тищенко Карина Олексіївна, 302ТН</p>
+	</body>
+</html>

@@ -1,0 +1,101 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="UTF-8" />
+		<title>Реєстрація студента</title>
+	</head>
+
+	<body bgcolor="#F3E8FF" text="#333333">
+		<h2 align="center">
+			<font color="#7B1FA2"> Завдання №2. Реєстрація студента </font>
+		</h2>
+
+		<form action="result.htm" method="get" target="_blank">
+			<p>
+				Прізвище, ім'я та по батькові:
+				<input type="text" name="fio" size="40" maxlength="60" />
+			</p>
+
+			<p>
+				Ім'я користувача:
+				<input type="text" name="login" size="25" />
+			</p>
+
+			<p>
+				Пароль:
+				<input type="password" size="20" maxlength="20" />
+			</p>
+
+			<p>
+				Ваша стать:
+				<input type="radio" name="gender" value="male" />
+				Чоловіча
+
+				<input type="radio" name="gender" value="female" />
+				Жіноча
+			</p>
+
+			<p>
+				Оберіть курс:
+				<select name="course">
+					<option value="1">Перший</option>
+					<option value="2">Другий</option>
+					<option value="3">Третій</option>
+					<option value="4">Четвертий</option>
+				</select>
+			</p>
+
+			<p>Ваші навички:</p>
+
+			<input type="checkbox" name="skill" value="html" />
+			HTML<br />
+
+			<input type="checkbox" name="skill" value="css" />
+			CSS<br />
+
+			<input type="checkbox" name="skill" value="python" />
+			Python<br />
+
+			<input type="checkbox" name="skill" value="java" />
+			Java<br />
+
+			<p>Оберіть цікаві для Вас дисципліни:</p>
+
+			<select name="subjects" size="4" multiple>
+				<option value="web">WEB-програмування</option>
+				<option value="database">Бази даних</option>
+				<option value="network">Комп'ютерні мережі</option>
+				<option value="design">Вебдизайн</option>
+			</select>
+
+			<p>Додаткова інформація про себе:</p>
+
+			<textarea name="about" rows="5" cols="50"></textarea>
+
+			<p>
+				Прикріпіть фотографію:
+				<input type="file" name="photo" accept="image/*" />
+			</p>
+
+			<p>
+				<input
+					type="button"
+					value="Показати поточну дату"
+					onclick="alert(Date())"
+				/>
+			</p>
+
+			<hr />
+
+			<input type="submit" value="Зареєструватися" />
+
+			<input type="reset" value="Очистити форму" />
+		</form>
+
+		<br />
+
+		<p align="right">
+			<i>Студентка групи 302ТН Тищенко К.О.</i>
+		</p>
+	</body>
+</html>

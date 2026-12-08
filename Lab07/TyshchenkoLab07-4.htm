@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="UTF-8" />
+		<title>Замовлення товарів</title>
+	</head>
+
+	<body bgcolor="#FFF3E0" text="#333333">
+		<h2 align="center">
+			<font color="#E65100"> Завдання №4. Форма замовлення товарів </font>
+		</h2>
+
+		<form action="result.htm" method="get" target="_blank">
+			<table
+				align="center"
+				border="1"
+				cellpadding="15"
+				cellspacing="3"
+				bgcolor="#FFE0B2"
+				width="650"
+			>
+				<tr>
+					<th colspan="2">
+						<h2>Інтернет-магазин техніки</h2>
+					</th>
+				</tr>
+
+				<tr>
+					<td>Номер банківського рахунку:</td>
+					<td>
+						<input type="text" size="30" maxlength="34" />
+					</td>
+				</tr>
+
+				<tr>
+					<td>Особистий номер користувача:</td>
+					<td>
+						<input type="text" size="30" maxlength="20" />
+					</td>
+				</tr>
+
+				<tr>
+					<td>Оберіть товари:</td>
+					<td>
+						<select name="products" size="6" multiple>
+							<option value="laptop">Ноутбук</option>
+							<option value="phone">Смартфон</option>
+							<option value="tablet">Планшет</option>
+							<option value="headphones">Навушники</option>
+							<option value="keyboard">Клавіатура</option>
+							<option value="mouse">Комп'ютерна миша</option>
+						</select>
+
+						<p>
+							<small>
+								Для вибору декількох товарів утримуйте клавішу Ctrl.
+							</small>
+						</p>
+					</td>
+				</tr>
+
+				<tr>
+					<td>Коментарі до замовлення:</td>
+					<td>
+						<textarea name="comments" rows="5" cols="35"></textarea>
+					</td>
+				</tr>
+
+				<tr>
+					<td>Спосіб оплати:</td>
+					<td>
+						<input type="radio" name="payment" value="cash" checked />
+						Готівковий розрахунок<br />
+
+						<input type="radio" name="payment" value="cashless" />
+						Безготівковий розрахунок
+					</td>
+				</tr>
+
+				<tr>
+					<td>Додаткова інформація:</td>
+					<td>
+						<input type="checkbox" name="balance" value="yes" />
+						Дані про залишки на рахунку<br />
+
+						<input type="checkbox" name="payments" value="yes" />
+						Список останніх виплат по рахунку
+					</td>
+				</tr>
+
+				<tr align="center">
+					<td colspan="2">
+						<input type="submit" value="Оформити замовлення" />
+
+						<input type="reset" value="Очистити форму" />
+					</td>
+				</tr>
+			</table>
+		</form>
+
+		<br />
+
+		<p align="right">
+			<i>Студентка групи 302ТН Тищенко К.О.</i>
+		</p>
+	</body>
+</html>

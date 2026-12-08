@@ -1,0 +1,139 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Адаптивна розмітка Grid Layout</title>
+
+		<style>
+			* {
+				box-sizing: border-box;
+			}
+
+			body {
+				margin: 0;
+				background-color: white;
+			}
+
+			.wrapper {
+				display: grid;
+				min-height: 100vh;
+
+				grid-template-columns: 1fr;
+				grid-template-rows: repeat(7, minmax(80px, 1fr));
+
+				grid-template-areas:
+					'blue'
+					'cyan'
+					'red'
+					'green'
+					'yellow'
+					'gray'
+					'orange';
+			}
+
+			.block {
+				margin: 3px;
+				border: 1px solid #eeeeee;
+			}
+
+			.blue {
+				background-color: #4472c4;
+				grid-area: blue;
+			}
+
+			.gray {
+				background-color: #6e7d82;
+				grid-area: gray;
+			}
+
+			.cyan {
+				background-color: #5bd1d1;
+				grid-area: cyan;
+			}
+
+			.red {
+				background-color: #e16b6b;
+				grid-area: red;
+			}
+
+			.yellow {
+				background-color: #ffc000;
+				grid-area: yellow;
+			}
+
+			.green {
+				background-color: #31a475;
+				grid-area: green;
+			}
+
+			.orange {
+				background-color: #c55a11;
+				grid-area: orange;
+			}
+
+			/* Екрани від 500px */
+			@media (min-width: 500px) {
+				.wrapper {
+					grid-template-columns: 1fr 1fr;
+					grid-template-rows: repeat(5, 1fr);
+
+					grid-template-areas:
+						'blue blue'
+						'cyan red'
+						'green yellow'
+						'gray gray'
+						'orange orange';
+				}
+			}
+
+			/* Екрани від 750px */
+			@media (min-width: 750px) {
+				.wrapper {
+					grid-template-columns: 35fr 35fr 30fr;
+					grid-template-rows: repeat(4, 1fr);
+
+					grid-template-areas:
+						'blue blue blue'
+						'cyan red gray'
+						'green yellow gray'
+						'orange orange orange';
+				}
+			}
+
+			/* Екрани від 950px */
+			@media (min-width: 950px) {
+				.wrapper {
+					grid-template-columns: 22.5fr 22.5fr 30fr 25fr;
+					grid-template-rows: 30fr 22fr 28fr 20fr;
+
+					grid-template-areas:
+						'blue blue blue gray'
+						'cyan red yellow gray'
+						'green green yellow gray'
+						'orange orange orange orange';
+				}
+			}
+
+			/* Екрани від 1200px */
+			@media (min-width: 1200px) {
+				.wrapper {
+					grid-template-columns: 24fr 24fr 32fr 20fr;
+					grid-template-rows: 32fr 22fr 28fr 18fr;
+				}
+			}
+		</style>
+	</head>
+
+	<body>
+		<div class="wrapper">
+			<div class="block blue"></div>
+			<div class="block gray"></div>
+			<div class="block cyan"></div>
+			<div class="block red"></div>
+			<div class="block yellow"></div>
+			<div class="block green"></div>
+			<div class="block orange"></div>
+		</div>
+	</body>
+</html>

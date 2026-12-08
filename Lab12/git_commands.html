@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="uk">
+	<head>
+		<meta charset="UTF-8" />
+		<title>Основні команди Git</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+
+	<body>
+		<header>
+			<div class="logo">
+				<h1>Мій особистий блог</h1>
+				<span>Карина Тищенко</span>
+			</div>
+
+			<nav>
+				<a href="TyshchenkoLab10-1.htm">Головна</a>
+				<a href="register.html">Реєстрація</a>
+				<a href="git_commands.html">Команди Git</a>
+			</nav>
+		</header>
+
+		<main class="git-container">
+			<section class="git-column">
+				<h2>Create a Repository</h2>
+
+				<p>Створення нового локального репозиторію</p>
+				<code>git init [project name]</code>
+
+				<p>Клонування існуючого репозиторію</p>
+				<code>git clone my_url</code>
+			</section>
+			<section class="git-column">
+				<h2>Observe your Repository</h2>
+
+				<p>Перегляд стану репозиторію</p>
+				<code>git status</code>
+
+				<p>Перегляд незбережених в індексі змін</p>
+				<code>git diff</code>
+
+				<p>Перегляд змін в індексі</p>
+				<code>git diff --cached</code>
+
+				<p>Перегляд усіх змін відносно HEAD</p>
+				<code>git diff HEAD</code>
+
+				<p>Порівняння двох комітів</p>
+				<code>git diff commit1 commit2</code>
+
+				<p>Перегляд авторів змін файлу</p>
+				<code>git blame [file]</code>
+
+				<p>Перегляд вмісту файлу в коміті</p>
+				<code>git show [commit]:[file]</code>
+
+				<p>Перегляд історії комітів</p>
+				<code>git log</code>
+
+				<p>Історія змін файлу або папки</p>
+				<code>git log -p [file/directory]</code>
+			</section>
+			<section class="git-column">
+				<h2>Working with Branches</h2>
+
+				<p>Перегляд локальних гілок</p>
+				<code>git branch</code>
+
+				<p>Перегляд локальних та віддалених гілок</p>
+				<code>git branch -av</code>
+
+				<p>Перехід до іншої гілки</p>
+				<code>git checkout my_branch</code>
+
+				<p>Створення нової гілки</p>
+				<code>git branch new_branch</code>
+
+				<p>Видалення гілки</p>
+				<code>git branch -d my_branch</code>
+
+				<p>Об'єднання гілок</p>
+				<code>git checkout branch_b</code><br />
+				<code>git merge branch_a</code>
+
+				<p>Створення тегу поточного коміту</p>
+				<code>git tag my_tag</code>
+			</section>
+			<section class="git-column">
+				<h2>Make a change</h2>
+
+				<p>Додавання файлу до індексу</p>
+				<code>git add [file]</code>
+
+				<p>Додавання всіх змін</p>
+				<code>git add .</code>
+
+				<p>Створення коміту</p>
+				<code>git commit -m "commit message"</code>
+
+				<p>Збереження змін відстежуваних файлів</p>
+				<code>git commit -am "commit message"</code>
+
+				<p>Видалення файлу з індексу без втрати змін</p>
+				<code>git reset [file]</code>
+
+				<p>Скасування незбережених змін відстежуваних файлів</p>
+				<code>git reset --hard</code>
+			</section>
+			<section class="git-column">
+				<h2>Synchronize</h2>
+
+				<p>Отримання змін без об'єднання</p>
+				<code>git fetch</code>
+
+				<p>Отримання та об'єднання змін</p>
+				<code>git pull</code>
+
+				<p>Отримання змін із перебазуванням</p>
+				<code>git pull --rebase</code>
+
+				<p>Завантаження локальних змін</p>
+				<code>git push</code>
+			</section>
+			<section class="git-column">
+				<h2>Finally!</h2>
+
+				<p>Отримання довідки щодо команд Git</p>
+				<code>git command --help</code>
+
+				<p>Додаткові навчальні матеріали:</p>
+
+				<a href="https://training.github.com/"> GitHub Training </a>
+			</section>
+		</main>
+
+		<footer>
+			© Всі права захищені.<br />
+			Тищенко Карина Олексіївна, 302ТН
+		</footer>
+	</body>
+</html>

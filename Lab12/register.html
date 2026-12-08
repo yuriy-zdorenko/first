@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="uk">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Реєстрація користувача</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+
+	<body>
+		<header>
+			<div class="logo">
+				<h1>Мій особистий блог</h1>
+				<span>Карина Тищенко</span>
+			</div>
+
+			<nav>
+				<a href="TyshchenkoLab10-1.htm">Головна</a>
+				<a href="register.html">Реєстрація</a>
+				<a href="git_commands.html">Команди Git</a>
+			</nav>
+		</header>
+
+		<main>
+			<div class="registration">
+				<h2>Реєстрація користувача</h2>
+
+				<form>
+					<label for="surname">Прізвище</label>
+					<input type="text" id="surname" name="surname" required />
+					<label for="firstname">Ім'я</label>
+					<input type="text" id="firstname" name="firstname" required />
+					<label for="login">Логін</label>
+					<input type="text" id="login" name="login" required />
+					<label for="group">Навчальна група</label>
+
+					<select id="group" name="group" required>
+						<option value="301ТН">301ТН</option>
+						<option value="302ТН" selected>302ТН</option>
+						<option value="303ТН">303ТН</option>
+					</select>
+					<label for="password">Пароль</label>
+					<input type="password" id="password" name="password" required />
+					<label for="confirmPassword">Підтвердження пароля</label>
+					<input
+						type="password"
+						id="confirmPassword"
+						name="confirmPassword"
+						required
+					/>
+					<button type="submit">Зареєструватись</button>
+				</form>
+			</div>
+		</main>
+
+		<footer>
+			© Всі права захищені.<br />
+			Тищенко Карина Олексіївна, 302ТН
+		</footer>
+	</body>
+</html>

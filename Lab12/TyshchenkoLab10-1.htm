@@ -1,0 +1,181 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Адаптивна розмітка Float</title>
+
+		<style>
+			* {
+				box-sizing: border-box;
+			}
+
+			body {
+				margin: 0;
+				background-color: white;
+			}
+
+			.wrapper {
+				width: 100%;
+				min-height: 100vh;
+				overflow: hidden;
+			}
+
+			.block {
+				float: left;
+				border: 1px solid #eeeeee;
+				margin: 3px;
+				width: calc(100% - 6px);
+				height: calc(100vh / 7 - 6px);
+			}
+
+			.blue {
+				background-color: #4472c4;
+			}
+
+			.gray {
+				background-color: #6e7d82;
+			}
+
+			.cyan {
+				background-color: #5bd1d1;
+			}
+
+			.red {
+				background-color: #e16b6b;
+			}
+
+			.yellow {
+				background-color: #ffc000;
+			}
+
+			.green {
+				background-color: #31a475;
+			}
+
+			.orange {
+				background-color: #c55a11;
+				clear: both;
+			}
+
+			/* Екрани від 500px */
+			@media (min-width: 500px) {
+				.block {
+					height: calc(25vh - 6px);
+					width: calc(50% - 6px);
+				}
+
+				.orange {
+					width: calc(100% - 6px);
+				}
+			}
+
+			/* Екрани від 750px */
+			@media (min-width: 750px) {
+				.block {
+					height: calc(25vh - 6px);
+				}
+
+				.blue,
+				.orange {
+					width: calc(100% - 6px);
+				}
+
+				.gray {
+					float: right;
+					width: calc(30% - 6px);
+					height: calc(50vh - 6px);
+				}
+
+				.cyan,
+				.red,
+				.yellow,
+				.green {
+					width: calc(35% - 6px);
+				}
+			}
+
+			/* Екрани від 950px */
+			@media (min-width: 950px) {
+				.blue {
+					width: calc(75% - 6px);
+					height: calc(30vh - 6px);
+				}
+
+				.gray {
+					width: calc(25% - 6px);
+					height: calc(80vh - 6px);
+				}
+
+				.cyan,
+				.red {
+					width: calc(22.5% - 6px);
+					height: calc(22vh - 6px);
+				}
+
+				.yellow {
+					float: right;
+					width: calc(30% - 6px);
+					height: calc(50vh - 6px);
+				}
+
+				.green {
+					width: calc(45% - 6px);
+					height: calc(28vh - 6px);
+				}
+
+				.orange {
+					height: calc(20vh - 6px);
+				}
+			}
+
+			/* Екрани від 1200px */
+			@media (min-width: 1200px) {
+				.blue {
+					width: calc(80% - 6px);
+					height: calc(32vh - 6px);
+				}
+
+				.gray {
+					width: calc(20% - 6px);
+					height: calc(82vh - 6px);
+				}
+
+				.cyan,
+				.red {
+					width: calc(24% - 6px);
+					height: calc(22vh - 6px);
+				}
+
+				.yellow {
+					width: calc(32% - 6px);
+					height: calc(50vh - 6px);
+				}
+
+				.green {
+					width: calc(48% - 6px);
+					height: calc(28vh - 6px);
+				}
+
+				.orange {
+					height: calc(18vh - 6px);
+				}
+			}
+		</style>
+	</head>
+
+	<body>
+		<nav style="padding: 10px; text-align: center">
+			<a href="register.html">Реєстрація користувача</a>
+		</nav>
+		<div class="wrapper">
+			<div class="block gray"></div>
+			<div class="block blue"></div>
+			<div class="block cyan"></div>
+			<div class="block red"></div>
+			<div class="block yellow"></div>
+			<div class="block green"></div>
+			<div class="block orange"></div>
+		</div>
+	</body>
+</html>
