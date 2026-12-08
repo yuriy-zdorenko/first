@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git команди</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="logo">
+        <h1>Мій особистий блог</h1>
+        <span class="author">Владислав Бублик</span>
+    </div>
+    <nav class="top-nav">
+        <a href="index.html">Головна</a>
+        <a href="register.html">Реєстрація</a>
+    </nav>
+</header>
+
+<main>
+    <h1 class="git-title">Довідник команд Git</h1>
+
+    <section class="git-section">
+        <h2>Create a Repository</h2>
+        <div class="cmd-row"><span class="cmd-desc">From scratch -- Create a new local repository</span><span class="cmd-code">git init</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Download from an existing repository</span><span class="cmd-code">git clone my_url</span></div>
+    </section>
+
+    <section class="git-section">
+        <h2>Observe your Repository</h2>
+        <div class="cmd-row"><span class="cmd-desc">List new or modified files not yet committed</span><span class="cmd-code">git status</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Show the changes to files not yet staged</span><span class="cmd-code">git diff</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Show the changes to staged files</span><span class="cmd-code">git diff --cached</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Show all staged and unstaged file changes</span><span class="cmd-code">git diff HEAD</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Show the changes between two commit ids</span><span class="cmd-code">git diff commit1 commit2</span></div>
+        <div class="cmd-row"><span class="cmd-desc">List the change dates and authors for a file</span><span class="cmd-code">git blame [file]</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Show the file changes for a commit id and/or file</span><span class="cmd-code">git show [commit]:[file]</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Show full change history</span><span class="cmd-code">git log</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Show change history for file/directory including diffs</span><span class="cmd-code">git log -p [file/directory]</span></div>
+    </section>
+
+    <section class="git-section">
+        <h2>Working with Branches</h2>
+        <div class="cmd-row"><span class="cmd-desc">List all local branches</span><span class="cmd-code">git branch</span></div>
+        <div class="cmd-row"><span class="cmd-desc">List all branches, local and remote</span><span class="cmd-code">git branch -av</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Switch to a branch, my_branch, and update working directory</span><span class="cmd-code">git checkout my_branch</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Create a new branch called new_branch</span><span class="cmd-code">git branch new_branch</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Delete the branch called my_branch</span><span class="cmd-code">git branch -d my_branch</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Merge branch_a into branch_b</span><span class="cmd-code">git checkout branch_b && git merge branch_a</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Tag the current commit</span><span class="cmd-code">git tag my_tag</span></div>
+    </section>
+
+    <section class="git-section">
+        <h2>Make a change</h2>
+        <div class="cmd-row"><span class="cmd-desc">Stages the file, ready for commit</span><span class="cmd-code">git add [file]</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Stage all changed files, ready for commit</span><span class="cmd-code">git add .</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Commit all staged files to versioned history</span><span class="cmd-code">git commit -m "commit message"</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Commit all your tracked files to versioned history</span><span class="cmd-code">git commit -am "commit message"</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Unstages file, keeping the file changes</span><span class="cmd-code">git reset [file]</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Revert everything to the last commit</span><span class="cmd-code">git reset --hard</span></div>
+    </section>
+
+    <section class="git-section">
+        <h2>Synchronize</h2>
+        <div class="cmd-row"><span class="cmd-desc">Get the latest changes from origin (no merge)</span><span class="cmd-code">git fetch</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Fetch the latest changes from origin and merge</span><span class="cmd-code">git pull</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Fetch the latest changes from origin and rebase</span><span class="cmd-code">git pull --rebase</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Push local changes to the origin</span><span class="cmd-code">git push</span></div>
+    </section>
+
+    <section class="git-section">
+        <h2>Finally!</h2>
+        <div class="cmd-row"><span class="cmd-desc">When in doubt, use git help</span><span class="cmd-code">git command --help</span></div>
+        <div class="cmd-row"><span class="cmd-desc">Or visit official GitHub training</span><span class="cmd-code">https://training.github.com/</span></div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© Всі права захищені.</p>
+</footer>
+
+</body>
+</html>
