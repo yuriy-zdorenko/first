@@ -1,0 +1,49 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f1f5f9;
+    color: #0f172a;
+    margin: 0;
+    padding: 24px;
+}
+.container { max-width: 860px; margin: 0 auto; }
+h1 { text-align: center; color: #1e3a8a; margin-bottom: 4px; }
+.sub { text-align: center; color: #475569; margin-bottom: 20px; }
+.card {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 18px 20px;
+    margin-bottom: 16px;
+}
+.card h2 { margin: 0 0 10px; font-size: 17px; color: #1d4ed8; }
+.time-box {
+    font-size: 20px;
+    font-weight: bold;
+    color: #0f766e;
+    background: #f0fdfa;
+    border: 1px solid #99f6e4;
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin: 10px 0;
+}
+button {
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 16px;
+    font-size: 14px;
+    cursor: pointer;
+}
+button:hover { background: #1d4ed8; }
+.console-log {
+    background: #0f172a;
+    color: #e2e8f0;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    padding: 12px 14px;
+    border-radius: 6px;
+    margin-top: 12px;
+    min-height: 110px;
+    white-space: pre-wrap;
+}
