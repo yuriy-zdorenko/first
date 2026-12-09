@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мої друзі</title>
+<style>
+body { font-family: Arial, sans-serif; line-height: 1.55; margin: 2em auto; padding: 0 1em; max-width: 950px; color: #262b30; background: #f8f8f4; }
+.photo { overflow-x: auto; }
+.photo img { display: block; width: 600px; height: auto; max-width: none; }
+</style>
+</head>
+<body>
+<h1>Мої друзі</h1>
+<p>На цій фотографії я з друзями. Наведіть вказівник на обличчя, щоб побачити ім’я, або натисніть на нього, щоб перейти до підпису.</p>
+<div class="photo"><img src="druzi.jpg" width="600" height="798" usemap="#friends" alt="Володимир із друзями Санею і Тимом"></div>
+<map name="friends">
+<area shape="rect" coords="325,90,490,260" href="#tym" alt="Тим" title="Тим">
+<area shape="rect" coords="275,275,440,435" href="#sania" alt="Саня" title="Саня">
+<area shape="rect" coords="300,440,525,625" href="#volodymyr" alt="Володимир" title="Володимир">
+</map>
+<h2 id="tym">Тим</h2><p>Тим на фотографії вгорі.</p>
+<h2 id="sania">Саня</h2><p>Саня на фотографії посередині.</p>
+<h2 id="volodymyr">Володимир</h2><p>Я на фотографії внизу.</p>
+</body>
+</html>
