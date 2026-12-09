@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Горизонтальні рухомі рядки</title>
+  <style>
+    body { margin: 24px; background: #f7f7ef; color: #20303a; font-family: Arial, sans-serif; }
+    main { max-width: 850px; margin: auto; }
+    marquee { display: block; margin-bottom: 12px; }
+    .vertical { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); }
+    .vertical marquee { text-align: center; }
+    .vertical img { display: block; margin: 3px auto; }
+  </style>
+</head>
+<body><main>
+  <h1>Горизонтальні рухомі рядки</h1>
+  <marquee width="100%" height="50" bgcolor="#f9e3a5" behavior="alternate" direction="left" scrolldelay="85" scrollamount="5" style="font: bold 19px Arial; line-height: 50px">У бібліотеці з’явилися нові книжки.</marquee>
+<marquee width="100%" height="50" bgcolor="#d9ecf7" behavior="scroll" direction="left" scrolldelay="85" scrollamount="5" style="font: italic 17px Georgia; line-height: 50px">Зустріч читацького клубу почнеться о 15:00.</marquee>
+<marquee width="100%" height="50" bgcolor="#e2f0da" behavior="slide" direction="right" scrolldelay="85" scrollamount="5" style="font: bold 18px Verdana; line-height: 50px">Запис на екскурсію відкрито.</marquee>
+<marquee width="100%" height="50" bgcolor="#f4dce8" behavior="scroll" direction="left" scrolldelay="120" scrollamount="5" style="font: 18px Georgia; line-height: 50px">У читальній залі працює книжкова виставка.</marquee>
+<marquee width="100%" height="50" bgcolor="#e8dff7" behavior="scroll" direction="left" scrolldelay="250" scrollamount="5" style="font: italic 18px Verdana; line-height: 50px">Повертайте книжки вчасно.</marquee>
+</main></body>
+</html>

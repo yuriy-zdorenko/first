@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вертикальні рухомі рядки</title>
+  <style>
+    body { margin: 24px; background: #f7f7ef; color: #20303a; font-family: Arial, sans-serif; }
+    main { max-width: 850px; margin: auto; }
+    marquee { display: block; margin-bottom: 12px; }
+    .vertical { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); }
+    .vertical marquee { text-align: center; }
+    .vertical img { display: block; margin: 3px auto; }
+  </style>
+</head>
+<body><main>
+  <h1>Вертикальні рухомі рядки</h1>
+  <div class="vertical">
+<marquee width="100%" height="230" bgcolor="#f9e3a5" behavior="alternate" direction="up" scrolldelay="85" scrollamount="4" style="font: bold 18px Arial">Сонячний ранок<img src="sun.svg" alt="Сонце" width="48" height="48"></marquee>
+<marquee width="100%" height="230" bgcolor="#d9ecf7" behavior="scroll" direction="up" scrolldelay="85" scrollamount="4" style="font: 17px Georgia"><img src="sun.svg" alt="Сонце" width="48" height="48"><img src="cloud.svg" alt="Хмара" width="48" height="48"><img src="rain.svg" alt="Дощ" width="48" height="48"></marquee>
+<marquee width="100%" height="230" bgcolor="#e2f0da" behavior="slide" direction="down" scrolldelay="85" scrollamount="4" style="font: 18px Verdana"><img src="rain.svg" alt="Дощ" width="48" height="48"><img src="cloud.svg" alt="Хмара" width="48" height="48"><img src="sun.svg" alt="Сонце" width="48" height="48"></marquee>
+<marquee width="100%" height="230" bgcolor="#f4dce8" behavior="scroll" direction="up" scrolldelay="120" scrollamount="4" style="font: italic 18px Georgia">Удень мінлива хмарність.</marquee>
+<marquee width="100%" height="230" bgcolor="#e8dff7" behavior="scroll" direction="down" scrolldelay="250" scrollamount="4" style="font: bold 17px Verdana">Увечері можливий дощ.</marquee>
+</div>
+</main></body>
+</html>
