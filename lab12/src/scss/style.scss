@@ -1,0 +1,83 @@
+@import 'variables';
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: $bg;
+    color: $text;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+a {
+    color: $text;
+    text-decoration: none;
+    &:hover { color: $hover; }
+}
+
+ul { list-style: none; margin: 0; padding: 0; }
+
+.wrapper {
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.top {
+    background: #12151b;
+    .wrapper {
+        display: flex;
+        align-items: center;
+        height: 50px;
+    }
+    .logo {
+        color: $accent;
+        font-size: 24px;
+        font-weight: bold;
+        margin-right: 30px;
+    }
+    .menu {
+        display: flex;
+        li { margin-right: 18px; }
+        a { text-transform: uppercase; font-size: 12px; }
+    }
+    .auth { margin-left: auto; }
+}
+
+.block {
+    background: $block;
+    margin-top: 15px;
+    padding: 15px;
+    .block-head {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 15px;
+        h2 { margin: 0; font-size: 16px; }
+        h2 a { color: #fff; }
+        .all { font-size: 12px; }
+    }
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    .card {
+        width: 110px;
+        text-align: center;
+        img { width: 100%; height: 150px; display: block; margin-bottom: 8px; }
+        a { font-size: 12px; }
+    }
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    .news, .comments {
+        width: 49%;
+        background: $block;
+        padding: 15px;
+        h2 { margin: 0 0 10px; font-size: 16px; }
+        li { margin-bottom: 8px; }
+    }
+}
