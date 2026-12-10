@@ -1,0 +1,58 @@
+<html>
+  <head>
+    <title>Замовлення товару</title>
+    <meta charset="utf-8">
+  </head>
+  <body bgcolor="#F8FAFC" text="#1F2933">
+    <h2 align="center"><font face="Arial" color="#0F4C81">Форма заповнення замовлення на товар</font></h2>
+
+    <form action="thanks.html" method="post" target="_blank">
+      <table border="1" cellpadding="8" cellspacing="0" bgcolor="#FFFFFF" align="center" width="600">
+        <tr>
+          <td><b>Номер банківського рахунку:</b></td>
+          <td><input type="text" name="bank_account" size="35" placeholder="UA000000000000000000000000000"></td>
+        </tr>
+        <tr>
+          <td><b>Особистий номер користувача:</b></td>
+          <td><input type="text" name="user_id" size="35" placeholder="USR-1042"></td>
+        </tr>
+        <tr>
+          <td><b>Список товарів (можна обрати кілька):</b></td>
+          <td>
+            <select name="products" size="5" multiple>
+              <option value="book_html" selected>Книга з HTML та CSS</option>
+              <option value="board_game">Настільна гра «Стратегія»</option>
+              <option value="backpack">Міський рюкзак</option>
+              <option value="notebook">Блокнот у крапку</option>
+              <option value="lamp">Настільна лампа</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><b>Довільні коментарі:</b></td>
+          <td><textarea name="notes" rows="4" cols="36" placeholder="Побажання щодо доставки або комплектації..."></textarea></td>
+        </tr>
+        <tr>
+          <td><b>Вид оплати:</b></td>
+          <td>
+            <input type="radio" name="payment" value="cash" checked> Готівковий розрахунок<br>
+            <input type="radio" name="payment" value="cashless"> Безготівковий розрахунок
+          </td>
+        </tr>
+        <tr>
+          <td><b>Додаткова інформація у відповіді:</b></td>
+          <td>
+            <input type="checkbox" name="opt_balance" value="yes"> Дані про залишки на рахунку<br>
+            <input type="checkbox" name="opt_payments" value="yes"> Список останніх виплат по рахунку
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" align="center">
+            <input type="submit" value="Оформити замовлення">
+            <input type="reset" value="Очистити">
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>
