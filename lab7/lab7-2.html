@@ -1,0 +1,43 @@
+<html>
+  <head>
+    <title>Усі елементи HTML-форми</title>
+    <meta charset="utf-8">
+  </head>
+  <body bgcolor="#F8FAFC" text="#1F2933">
+    <h2 align="center"><font face="Arial" color="#0F4C81">Демонстрація всіх елементів форми</font></h2>
+
+    <form action="thanks.html" method="post" target="_blank">
+      <p><font face="Arial"><b>Текстове поле (text):</b> <input type="text" name="fio" value="Іваненко Олексій" size="30" maxlength="50"></font></p>
+      <p><font face="Arial"><b>Пароль (password):</b> <input type="password" name="pass" size="20" maxlength="16"></font></p>
+
+      <p><font face="Arial"><b>Текстова область (textarea):</b></font><br>
+      <textarea name="comment" rows="4" cols="45" wrap="virtual">Короткий абстрактний коментар до заявки.</textarea></p>
+
+      <p><font face="Arial"><b>Список (select):</b></font><br>
+      <select name="days" size="4" multiple>
+        <option value="mon" selected>Понеділок</option>
+        <option value="tue">Вівторок</option>
+        <option value="wed">Середа</option>
+        <option value="thu">Четвер</option>
+      </select></p>
+
+      <p><font face="Arial"><b>Прапорці (checkbox):</b></font><br>
+      <input type="checkbox" name="hobby" value="chess" checked> Шахи<br>
+      <input type="checkbox" name="hobby" value="photo"> Фотографія<br>
+      <input type="checkbox" name="hobby" value="books"> Читання</p>
+
+      <p><font face="Arial"><b>Перемикачі (radio):</b></font><br>
+      <input type="radio" name="level" value="basic" checked> Базовий<br>
+      <input type="radio" name="level" value="medium"> Середній<br>
+      <input type="radio" name="level" value="advanced"> Просунутий</p>
+
+      <p><font face="Arial"><b>Прикріплення файлу (file):</b> <input type="file" name="docfile" size="35"></font></p>
+
+      <p>
+        <input type="button" name="infoBtn" value="Показати дату" onclick="alert(new Date().toLocaleDateString());">
+        <input type="reset" name="resetBtn" value="Очистити">
+        <input type="submit" name="submitBtn" value="Відправити дані">
+      </p>
+    </form>
+  </body>
+</html>

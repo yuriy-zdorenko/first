@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №11 — Адаптивність, Flexbox та Grid</title>
+    <link rel="stylesheet" href="style/adaptive.css">
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="brand">Lab 11 • Adaptive UI</div>
+      <div class="nav-links">
+        <a href="lab11-1.html">Картки (Grid)</a>
+        <a href="lab11-2.html">Двоколонковий макет</a>
+      </div>
+    </nav>
+
+    <div class="page-wrap">
+      <section class="hero">
+        <h1>Адаптивна верстка та сучасні розкладки</h1>
+        <div>
+          Зміни ширину вікна браузера або відкрий інструменти розробника, щоб побачити перебудову меню й карток через медіа-запити.
+        </div>
+      </section>
+
+      <section class="cards-grid">
+        <article class="card">
+          <div>
+            <h2>Flexbox для навігації</h2>
+            <p>
+              Гнучке вирівнювання елементів по горизонталі та вертикалі з автоматичним переносом на вузьких екранах.
+            </p>
+          </div>
+          <span class="tag">display: flex</span>
+        </article>
+
+        <article class="card">
+          <div>
+            <h2>CSS Grid для сіток</h2>
+            <p>
+              Зручний розподіл блоків на колонки й рядки з однаковими проміжками без ручного розрахунку відступів.
+            </p>
+          </div>
+          <span class="tag">display: grid</span>
+        </article>
+
+        <article class="card">
+          <div>
+            <h2>Медіа-запити (@media)</h2>
+            <p>
+              Правила адаптації під різні розміри екрана: три колонки на десктопі, дві на планшеті та одна на смартфоні.
+            </p>
+          </div>
+          <span class="tag">@media queries</span>
+        </article>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      Навчальний проєкт • Лабораторна робота №11
+    </footer>
+  </body>
+</html>

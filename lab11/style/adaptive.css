@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #F4F6F9;
+  color: #1F2933;
+  line-height: 1.5;
+}
+
+/* Навігаційна панель на Flexbox */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  background-color: #0F4C81;
+  color: #FFFFFF;
+  padding: 14px 24px;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.nav-links a {
+  color: #E0F2FE;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+
+/* Головний контейнер */
+.page-wrap {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 20px;
+}
+
+.hero {
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  margin: 0 0 8px 0;
+  color: #0F4C81;
+  font-size: 26px;
+}
+
+/* Сітка карток на CSS Grid */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  padding: 18px;
+}
+
+.card h2 {
+  margin: 0 0 8px 0;
+  font-size: 19px;
+  color: #1E3A8A;
+}
+
+.card p {
+  margin: 0 0 14px 0;
+  color: #334155;
+}
+
+.tag {
+  align-self: flex-start;
+  background-color: #DBEAFE;
+  color: #1E3A8A;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.site-footer {
+  margin-top: 32px;
+  background-color: #1E293B;
+  color: #E2E8F0;
+  text-align: center;
+  padding: 14px 20px;
+  font-size: 14px;
+}
+
+/* Планшети */
+@media (max-width: 900px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Мобільні екрани */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 22px;
+  }
+}
