@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <title>Лабораторна робота №10 — Макетування та позиціонування</title>
+    <link rel="stylesheet" href="style/layout.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Макетування сторінок та позиціонування елементів</h1>
+      <div>Навчальний приклад блочної структури документа</div>
+    </header>
+
+    <div class="container">
+      <aside class="sidebar">
+        <b>Навігація</b>
+        <ul>
+          <li><a href="#intro">Загальна структура</a></li>
+          <li><a href="#positioning">Режими позиціонування</a></li>
+          <li><a href="lab10-2.html">Картки та шари (z-index)</a></li>
+        </ul>
+      </aside>
+
+      <main class="content">
+        <section id="intro">
+          <h2>Загальна структура сторінки</h2>
+          <div class="pos-box">
+            Сторінка поділена на логічні області: верхню шапку, бічну панель навігації, основний зміст і нижній колонтитул. Такий підхід дозволяє легко масштабувати розділи без хаотичних таблиць.
+          </div>
+        </section>
+
+        <section id="positioning">
+          <h2>Режими позиціонування</h2>
+          <div class="pos-relative-parent">
+            <div class="pos-relative-item">
+              Зсунутий елемент (position: relative)
+            </div>
+            <div class="pos-absolute-badge">
+              Мітка у правому верхньому куті (position: absolute)
+            </div>
+          </div>
+          <div class="pos-box">
+            Нижній інформаційний блок залишається у звичайному потоці документа та не перекривається сусідніми елементами.
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="pos-fixed-badge">Lab 10 • CSS Layout</div>
+
+    <footer class="site-footer">
+      Навчальний проєкт • Лабораторна робота №10
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <title>Шари та z-index — Лабораторна робота №10</title>
+    <link rel="stylesheet" href="style/layout.css">
+    <style type="text/css">
+      .layer-stage {
+        position: relative;
+        height: 220px;
+        background-color: #F1F5F9;
+        border: 1px solid #CBD5E1;
+        margin: 16px 0;
+      }
+      .layer-card {
+        position: absolute;
+        width: 220px;
+        padding: 14px;
+        border: 2px solid #334155;
+      }
+      .layer-1 {
+        top: 20px;
+        left: 20px;
+        background-color: #DBEAFE;
+        z-index: 1;
+      }
+      .layer-2 {
+        top: 55px;
+        left: 110px;
+        background-color: #DCFCE7;
+        z-index: 2;
+      }
+      .layer-3 {
+        top: 90px;
+        left: 200px;
+        background-color: #FEF3C7;
+        z-index: 3;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Керування шарами (z-index)</h1>
+      <div>Приклад перекриття блоків при абсолютному позиціонуванні</div>
+    </header>
+
+    <div class="container">
+      <aside class="sidebar">
+        <b>Меню</b>
+        <ul>
+          <li><a href="lab10-1.html">Повернутися до основного макета</a></li>
+          <li><a href="lab10-2.html">Поточна сторінка</a></li>
+        </ul>
+      </aside>
+
+      <main class="content">
+        <h2>Порядок шарів</h2>
+        <p>
+          Блок із більшим значенням <b>z-index</b> розташовується вище над сусідніми елементами, які перетинаються з ним у просторі.
+        </p>
+
+        <div class="layer-stage">
+          <div class="layer-card layer-1"><b>Шар 1</b><br>z-index: 1</div>
+          <div class="layer-card layer-2"><b>Шар 2</b><br>z-index: 2</div>
+          <div class="layer-card layer-3"><b>Шар 3</b><br>z-index: 3</div>
+        </div>
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      Навчальний проєкт • Лабораторна робота №10
+    </footer>
+  </body>
+</html>
