@@ -1,0 +1,70 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="description" content="Вертикальні рядки, що біжать">
+    <title>Вертикальні рядки, що біжать</title>
+  </head>
+  <body bgcolor="#F8FAFC" text="#1F2933">
+    <h2 align="center"><font face="Arial" color="#0F4C81">Вертикальні рядки, що біжать</font></h2>
+
+    <table width="95%" align="center" cellpadding="8">
+      <tr align="center">
+        <!-- 1. Коливання по вертикалі -->
+        <td>
+          <marquee direction="up" behavior="alternate" width="180" height="220" bgcolor="#DBEAFE">
+            <p align="center">
+              <font face="Arial" size="3" color="#1E3A8A"><b>Коливання вгору-вниз</b></font><br><br>
+              <img src="image/clock.jpg" width="80" height="60" alt="Годинник"><br><br>
+              <font face="Arial" size="2">Цінуємо час на підготовку</font>
+            </p>
+          </marquee>
+        </td>
+
+        <!-- 2. Знизу догори по колу -->
+        <td>
+          <marquee direction="up" behavior="scroll" width="180" height="220" bgcolor="#DCFCE7">
+            <p align="center">
+              <font face="Verdana" size="3" color="#14532D"><i>Рух знизу догори</i></font><br><br>
+              <img src="image/emblem.jpg" width="80" height="60" alt="Емблема"><br><br>
+              <font face="Verdana" size="2">Творчий підхід до завдань</font>
+            </p>
+          </marquee>
+        </td>
+
+        <!-- 3. Згори донизу із зупинкою -->
+        <td>
+          <marquee direction="down" behavior="slide" width="180" height="220" bgcolor="#FEF3C7">
+            <p align="center">
+              <font face="Georgia" size="3" color="#78350F"><u>Зупинка біля межі</u></font><br><br>
+              <img src="image/friend1.jpg" width="80" height="60" alt="Фото 1"><br><br>
+              <font face="Georgia" size="2">Плавний фініш рядка</font>
+            </p>
+          </marquee>
+        </td>
+
+        <!-- 4. Повільна затримка -->
+        <td>
+          <marquee direction="up" behavior="scroll" scrolldelay="170" scrollamount="3" width="180" height="220" bgcolor="#FCE7F3">
+            <p align="center">
+              <font face="Tahoma" size="3" color="#831843"><b>Повільний темп</b></font><br><br>
+              <img src="image/friend2.jpg" width="80" height="60" alt="Фото 2"><br><br>
+              <font face="Tahoma" size="2">Збільшений інтервал scrolldelay</font>
+            </p>
+          </marquee>
+        </td>
+
+        <!-- 5. Швидка затримка -->
+        <td>
+          <marquee direction="down" behavior="scroll" scrolldelay="35" scrollamount="9" width="180" height="220" bgcolor="#EDE9FE">
+            <p align="center">
+              <font face="Courier New" size="3" color="#4C1D95"><b>Швидкий темп</b></font><br><br>
+              <img src="image/friend3.jpg" width="80" height="60" alt="Фото 3"><br><br>
+              <font face="Courier New" size="2">Мінімальна затримка руху</font>
+            </p>
+          </marquee>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
