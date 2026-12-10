@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адаптивний макет — Лабораторна робота №11</title>
+    <link rel="stylesheet" href="style/adaptive.css">
+    <style type="text/css">
+      .split-layout {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 20px;
+      }
+      .panel {
+        background-color: #FFFFFF;
+        border: 1px solid #CBD5E1;
+        padding: 20px;
+      }
+      .panel h2 {
+        margin-top: 0;
+        color: #0F4C81;
+      }
+      @media (max-width: 768px) {
+        .split-layout {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="brand">Lab 11 • Split Layout</div>
+      <div class="nav-links">
+        <a href="lab11-1.html">Картки (Grid)</a>
+        <a href="lab11-2.html">Двоколонковий макет</a>
+      </div>
+    </nav>
+
+    <div class="page-wrap">
+      <section class="hero">
+        <h1>Адаптивний розподіл основного змісту та бічного блока</h1>
+        <div>На широкому екрані блоки стоять поруч, а на вузькому стають один під одним.</div>
+      </section>
+
+      <div class="split-layout">
+        <main class="panel">
+          <h2>Основний розділ</h2>
+          <p>
+            У цьому блоці розміщується головний текстовий матеріал сторінки. Використання відносної одиниці <b>fr</b> дозволяє гнучко ділити доступний простір контейнера.
+          </p>
+          <p>
+            Метатег <b>viewport</b> гарантує, що мобільні браузери коректно масштабують сторінку відповідно до ширини екрана пристрою.
+          </p>
+        </main>
+
+        <aside class="panel">
+          <h2>Додатковий блок</h2>
+          <p>
+            Короткі нотатки, контрольні пункти перевірки та швидкі переходи між сторінками лабораторної роботи.
+          </p>
+          <span class="tag">Responsive</span>
+        </aside>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      Навчальний проєкт • Лабораторна робота №11
+    </footer>
+  </body>
+</html>
