@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторна робота №8 — Властивості тексту</title>
+</head>
+<body style="margin: 0; padding: 20px; background-color: #f4f4f4; color: #222; font-family: Arial, sans-serif;">
+  <main style="max-width: 900px; margin: 0 auto;">
+    <h1 style="color: #244b70; font-family: Georgia, 'Times New Roman', serif; text-align: center;">
+      Як створити корисну звичку
+    </h1>
+
+    <p style="font-size: 18px; font-weight: bold; color: #214f7a; text-align: justify; text-indent: 25px; background-color: #e7f2ff; padding: 12px;">
+      Корисні звички допомагають перетворювати важливі наміри на регулярні дії. Читання, прогулянки або планування дня стають простішими, якщо виділити для них постійний час.
+    </p>
+
+    <p style="font-family: Georgia, 'Times New Roman', serif; font-size: 17px; font-style: italic; color: #4a3c68; text-align: left; text-indent: 40px;">
+      Почніть із невеликого кроку: прочитайте кілька сторінок, пройдіть короткий маршрут або запишіть три справи на день. Помірний темп легше підтримувати, ніж надто складний план.
+    </p>
+
+    <p style="font-family: Verdana, sans-serif; font-size: 16px; font-weight: bold; color: #356047; text-align: right; text-decoration: underline; text-transform: capitalize;">
+      Послідовність Важливіша За Ідеальність: Повертайтеся До Звички Навіть Після Перерви.
+    </p>
+
+    <p style="font-family: 'Courier New', monospace; font-size: 16px; color: #6a4545; text-align: justify; text-decoration: overline; text-indent: 25px;">
+      Записуйте свій поступ у календарі або нотатнику. Видимий результат додає мотивації, а короткі підсумки допомагають зрозуміти, що працює саме для вас.
+    </p>
+
+    <h2 style="color: #244b70;">Три прості кроки</h2>
+    <ol style="font-size: 16px; line-height: 1.6; list-style-type: upper-roman;">
+      <li>Оберіть одну конкретну дію.</li>
+      <li>Прив’яжіть її до зручного часу або події.</li>
+      <li>Відзначайте виконання та поступово закріплюйте звичку.</li>
+    </ol>
+
+    <p style="font-size: 14px; color: #536273; text-align: center;">
+      Лабораторна робота №8 · Внутрішні стильові призначення
+    </p>
+    <nav aria-label="Сторінки лабораторної роботи">
+      <a href="KulykLab08-2.html">Світ відеоігор</a> ·
+      <a href="KulykLab08-3.html">Багаторічні квіти</a>
+    </nav>
+  </main>
+</body>
+</html>
