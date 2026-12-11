@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <circle cx="160" cy="160" r="146" fill="#f1f1f1"/>
+  <circle cx="160" cy="160" r="126" fill="#fff" stroke="#222" stroke-width="5"/>
+  <circle cx="160" cy="160" r="112" fill="none" stroke="#ddd" stroke-width="1.5"/>
+  <g stroke="#222" stroke-linecap="round">
+    <path d="M160 45v13M160 262v13M45 160h13M262 160h13" stroke-width="4"/>
+    <path d="m79 79 9 9m153 153 9 9M241 79l-9 9M88 232l-9 9" stroke-width="3"/>
+  </g>
+  <g fill="#222" font-family="Georgia,serif" font-size="21" text-anchor="middle">
+    <text x="160" y="91">XII</text>
+    <text x="222" y="167">III</text>
+    <text x="160" y="244">VI</text>
+    <text x="99" y="167">IX</text>
+  </g>
+  <path d="M160 160V98M160 160l42 27" fill="none" stroke="#202b28" stroke-linecap="round" stroke-width="6"/>
+  <circle cx="160" cy="160" r="8" fill="#222"/>
+</svg>

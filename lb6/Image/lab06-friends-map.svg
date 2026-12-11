@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="200" viewBox="0 0 780 200">
+  <rect width="780" height="200" fill="#fffefa"/>
+  <circle cx="130" cy="95" r="68" fill="#d7ed9f"/>
+  <text x="130" y="103" text-anchor="middle" fill="#172a26" font-family="Arial, sans-serif" font-size="22">Андрій</text>
+  <rect x="278" y="28" width="224" height="136" fill="#245c4b"/>
+  <text x="390" y="103" text-anchor="middle" fill="#fffefa" font-family="Arial, sans-serif" font-size="22">Максим</text>
+  <polygon points="649,25 730,95 649,165 568,95" fill="#d7ed9f"/>
+  <text x="649" y="103" text-anchor="middle" fill="#172a26" font-family="Arial, sans-serif" font-size="22">Михайло</text>
+</svg>
