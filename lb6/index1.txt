@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Полтава: історія міста, його університети та коротка розповідь про автора сторінки.">
+  <meta name="keywords" content="Полтава, Полтавщина, університети, Україна">
+  <title>Полтава</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="topline">
+      <a class="brand" href="#top">
+        <span class="brand-mark">П</span>
+        <span><strong>Полтава</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Основна навігація">
+        <a href="#city">Моє місто</a>
+        <a href="#universities">Університети</a>
+        <a href="#about">Про автора</a>
+        <a href="KulykLab05-3.html">Посилання</a>
+        <a href="KulykLab06-6.html">Мої друзі</a>
+      </nav>
+    </div>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Полтавщина · Україна</p>
+        <h1>Полтава —<br>місто ідей.</h1>
+        <p class="hero-lede">Затишні вулиці, багата історія та університети — усе це Полтава.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#city">Дізнатися про місто <span>↓</span></a>
+          <a class="text-link" href="#universities">Університети <span>↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span>Три розділи про Полтаву</span></div>
+      </div>
+      <div class="hero-index">01 <span>/</span> 03</div>
+    </section>
+  </header>
+
+  <main>
+    <section class="intro-strip" aria-label="Коротко про Полтаву">
+      <div class="intro-label"><span class="tiny-star">✳</span> Місто для відкриттів</div>
+      <p>Історія, освіта<br>та простір для нового.</p>
+      <div class="quick-facts">
+        <div><strong>1100+</strong><span>років історії</span></div>
+        <div><strong>3</strong><span>університети</span></div>
+        <div><strong>Ворскла</strong><span>річка міста</span></div>
+      </div>
+    </section>
+
+    <section class="section city-section" id="city">
+      <div class="section-heading">
+        <p class="eyebrow eyebrow-dark">01 / Моє місто</p>
+        <h2>Полтава — місто з історією.</h2>
+        <p class="section-summary">Місто розташоване на берегах Ворскли й відоме зеленими вулицями та гостинністю.</p>
+      </div>
+      <div class="city-story">
+        <figure class="story-image">
+          <img src="Image/backgrnd.jpg" alt="Панорамний краєвид Полтави" title="Панорамний краєвид Полтави">
+          <figcaption>Полтава з висоти</figcaption>
+        </figure>
+        <div class="story-copy">
+          <h3>Затишне місто</h3>
+          <p>Історичний центр зберігає пам’ять про минуле, а культурні простори й університети надають місту сучасного звучання.</p>
+          <p>У Полтаві можна відвідати музеї, прогулятися зеленими вулицями та відпочити біля річки.</p>
+          <a class="arrow-link" href="#universities">Освіта в Полтаві <span>→</span></a>
+        </div>
+        <aside class="history-note">
+          <p><strong>Історія</strong><br>Полтава розвивалася протягом століть, зберігаючи українські традиції та відкритість до нового.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="university-section" id="universities">
+      <div class="section university-heading">
+        <div>
+          <p class="eyebrow eyebrow-dark">02 / Освіта</p>
+          <h2>Університети Полтави</h2>
+        </div>
+        <p class="section-summary">У місті працюють заклади вищої освіти з різними напрямами навчання.</p>
+      </div>
+      <div class="university-grid">
+        <article class="university-card">
+          <figure class="university-photo">
+            <img src="Image/pedagog.jpg" alt="Полтавський педагогічний університет" title="Полтавський національний педагогічний університет імені В. Г. Короленка">
+            <figcaption>Педагогічний університет</figcaption>
+          </figure>
+          <div class="university-info">
+            <span class="card-kicker">Педагогіка</span>
+            <h3>Полтавський національний педагогічний університет імені В. Г. Короленка</h3>
+            <p>Готує фахівців у галузях освіти та гуманітарних наук.</p>
+            <a class="arrow-link" href="https://pnpu.edu.ua/" target="_blank" rel="noopener noreferrer">Офіційний сайт <span>↗</span></a>
+          </div>
+        </article>
+        <article class="university-card">
+          <figure class="university-photo">
+            <img src="Image/polytechnic.jpg" alt="Полтавська політехніка" title="Національний університет «Полтавська політехніка імені Юрія Кондратюка»">
+            <figcaption>Полтавська політехніка</figcaption>
+          </figure>
+          <div class="university-info">
+            <span class="card-kicker">Технології</span>
+            <h3>Національний університет «Полтавська політехніка імені Юрія Кондратюка»</h3>
+            <p>Навчання за напрямами інженерії, ІТ, архітектури та економіки.</p>
+            <a class="arrow-link" href="https://nupp.edu.ua/" target="_blank" rel="noopener noreferrer">Офіційний сайт <span>↗</span></a>
+          </div>
+        </article>
+        <article class="university-card">
+          <figure class="university-photo">
+            <img src="Image/medical.jpg" alt="Полтавський державний медичний університет" title="Полтавський державний медичний університет">
+            <figcaption>Медичний університет</figcaption>
+          </figure>
+          <div class="university-info">
+            <span class="card-kicker">Медицина</span>
+            <h3>Полтавський державний медичний університет</h3>
+            <p>Заклад готує медичних фахівців і розвиває наукову практику.</p>
+            <a class="arrow-link" href="https://pdmu.edu.ua/" target="_blank" rel="noopener noreferrer">Офіційний сайт <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-side">
+        <p class="eyebrow">03 / Автор сторінки</p>
+        <h2>Привіт, я Максим.</h2>
+        <p>Я навчаюся в Полтаві та цікавлюся інформаційними технологіями.</p>
+        <div class="signature">Студент групи 302-ТН <span>·</span> Кулик М. Р.</div>
+        <div class="contact-links">
+          <a href="tel:+380991112233">+380 99 111 22 33</a>
+          <a href="mailto:getmax@gmail.com">getmax@gmail.com</a>
+        </div>
+        <div class="social-links" aria-label="Соціальні мережі">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><img src="Image/facebook.svg" alt="">Facebook</a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><img src="Image/instagram.svg" alt="">Instagram</a>
+          <a href="https://web.telegram.org/" target="_blank" rel="noopener noreferrer"><img src="Image/telegram.svg" alt="">Telegram</a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><img src="Image/youtube.svg" alt="">YouTube</a>
+        </div>
+      </div>
+      <div class="about-content">
+        <article class="about-card">
+          <span class="about-index">01</span>
+          <div>
+            <h3>Навчання</h3>
+            <p>Я студент групи 302-ТН Національного університету «Полтавська політехніка імені Юрія Кондратюка». Вивчаю вебтехнології та програмування.</p>
+          </div>
+        </article>
+        <article class="about-card">
+          <span class="about-index">02</span>
+          <div>
+            <h3>Інтереси</h3>
+            <p>У вільний час вивчаю мови, займаюся музикою та програмуванням.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-home" href="#top"><img src="Image/home.svg" alt="На початок сторінки"></a>
+    <a class="back-top" href="#top">На початок <span>↑</span></a>
+    <small class="copyright">Сторінка про Полтаву.</small>
+  </footer>
+</body>
+</html>

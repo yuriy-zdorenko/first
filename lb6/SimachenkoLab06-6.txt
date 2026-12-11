@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мої друзі</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="topline">
+      <a class="brand" href="index1.html"><span class="brand-mark">П</span><span><strong>Полтава</strong></span></a>
+      <nav class="main-nav" aria-label="Навігація сторінками">
+        <a href="index1.html">Головна</a>
+        <a href="index1.html#city">Місто</a>
+        <a href="KulykLab06-4.html">Карта посилань</a>
+        <a href="KulykLab06-5.html">Навігаційна карта</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow eyebrow-dark">Друзі та одногрупники</p>
+        <h2>Друзі</h2>
+      </div>
+      <div class="table-scroll">
+        <img class="image-map" src="Image/lab06-friends-map.svg" width="780" height="200" usemap="#friends-map" alt="Карта друзів: Андрій, Максим і Михайло">
+        <map name="friends-map">
+          <area shape="circle" coords="130,95,68" href="#andrew" alt="Андрій">
+          <area shape="rect" coords="278,28,502,164" href="#maxym" alt="Максим">
+          <area shape="poly" coords="649,25,730,95,649,165,568,95" href="#michael" alt="Михайло">
+        </map>
+      </div>
+    </section>
+    <section class="university-section">
+      <div class="section university-heading">
+        <div><p class="eyebrow eyebrow-dark">Фото</p><h2>Моя компанія</h2></div>
+      </div>
+      <div class="university-grid">
+        <article class="university-card" id="andrew">
+          <figure class="university-photo"><img src="Image/andrew.jpg" alt="Андрій, друг Максима"></figure>
+          <div class="university-info"><h3>Андрій</h3><p>Друг та одногрупник Максима.</p></div>
+        </article>
+        <article class="university-card" id="maxym">
+          <figure class="university-photo"><img src="Image/maxym.jpg" alt="Максим грає на гітарі"></figure>
+          <div class="university-info"><h3>Максим</h3><p>Студент Полтавської політехніки, цікавиться ІТ та музикою.</p></div>
+        </article>
+        <article class="university-card" id="michael">
+          <figure class="university-photo"><img src="Image/michael.jpg" alt="Михайло з другом грають на гітарах"></figure>
+          <div class="university-info"><h3>Михайло</h3><p>Друг та одногрупник Максима.</p></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="footer-home" href="#top"><img src="Image/home.svg" alt="На початок сторінки"></a>
+    <a class="back-top" href="#top">На початок <span>↑</span></a>
+  </footer>
+</body>
+</html>
